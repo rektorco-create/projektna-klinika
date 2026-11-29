@@ -1,5 +1,5 @@
 URL: https://mdu.gov.hr/vijesti-4693/4693
-Snimljeno: 2026-11-28T09:30:34+00:00
+Snimljeno: 2026-11-29T05:59:42+00:00
 Naslov: Ministarstvo demografije i useljeništva - Vijesti
 
 Ministarstvo demografije i useljeništva - Vijesti
@@ -29,7 +29,8 @@ Svi tipovi
 Sve teme
 Od:
 Do:
-Pronađeno 1943 vijesti.
+Pronađeno 1944 vijesti.
+Ministar Šipić na krštenju malene Rafaele Papik u Siveriću 28.11.2026. | Pisane vijesti
 BIRAM OTOK – Ministarstvo demografije i useljeništva pokreće kampanju koja poziva na život na hrvatskim otocima 27.11.2026. | Pisane vijesti
 Ministarstvo nastavlja jačati potporu obiteljima: Jednokratna naknada za novorođeno dijete raste na 803 eura! 25.11.2026. | Pisane vijesti
 Izaslanstvo iz Sjeverne Makedonije u posjetu Ministarstvu demografije i useljeništva: Razmjena iskustava o povratku i suradnji s iseljeništvom 25.11.2026. | Pisane vijesti
@@ -39,7 +40,6 @@ Stradanja mještana Nadina nikad se ne smiju zaboraviti 19.11.2026. | Pisane vij
 Ministarstvo nastavlja jačati veze s hrvatskim iseljeništvom u Južnoj Americi: Susret s predsjednikom najstarije hrvatske udruge u Brazilu 19.11.2026. | Pisane vijesti
 Žrtve Vukovara i Škabrnje naša su obveza čuvanja Lijepe Naše 18.11.2026. | Pisane vijesti
 Sjećanje koje ne blijedi: Vukovar i Škabrnja – simboli hrvatske hrabrosti, žrtve i slobode 17.11.2026. | Pisane vijesti
-Ministar Šipić u Općini Ružić: otvoreno novouređeno dječje igralište u Mirlović Polju 17.11.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -92,6 +92,7 @@ Podrška roditeljstvu | https://mdu.gov.hr/podrska-roditeljstvu-5912/5912
 Javni pozivi | https://mdu.gov.hr/javni-pozivi/5923
 Pristup informacijama | https://mdu.gov.hr/pristup-informacijama-16/16
 Kontakti | https://mdu.gov.hr/kontakti/978
+Ministar Šipić na krštenju malene Rafaele Papik u Siveriću | https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-krstenju-malene-rafaele-papik-u-sivericu/7718
 BIRAM OTOK – Ministarstvo demografije i useljeništva pokreće kampanju koja poziva na život na hrvatskim otocima | https://mdu.gov.hr/vijesti-4693/biram-otok-ministarstvo-demografije-i-useljenistva-pokrece-kampanju-koja-poziva-na-zivot-na-hrvatskim-otocima/7716
 Ministarstvo nastavlja jačati potporu obiteljima: Jednokratna naknada za novorođeno dijete raste na 803 eura! | https://mdu.gov.hr/vijesti-4693/ministarstvo-nastavlja-jacati-potporu-obiteljima-jednokratna-naknada-za-novorodjeno-dijete-raste-na-803-eura/7713
 Izaslanstvo iz Sjeverne Makedonije u posjetu Ministarstvu demografije i useljeništva: Razmjena iskustava o povratku i suradnji s iseljeništvom | https://mdu.gov.hr/vijesti-4693/izaslanstvo-iz-sjeverne-makedonije-u-posjetu-ministarstvu-demografije-i-useljenistva-razmjena-iskustava-o-povratku-i-suradnji-s-iseljenistvom/7712
@@ -101,7 +102,6 @@ Stradanja mještana Nadina nikad se ne smiju zaboraviti | https://mdu.gov.hr/vij
 Ministarstvo nastavlja jačati veze s hrvatskim iseljeništvom u Južnoj Americi: Susret s predsjednikom najstarije hrvatske udruge u Brazilu | https://mdu.gov.hr/vijesti-4693/ministarstvo-nastavlja-jacati-veze-s-hrvatskim-iseljenistvom-u-juznoj-americi-susret-s-predsjednikom-najstarije-hrvatske-udruge-u-brazilu/7708
 Žrtve Vukovara i Škabrnje naša su obveza čuvanja Lijepe Naše | https://mdu.gov.hr/vijesti-4693/zrtve-vukovara-i-skabrnje-nasa-su-obveza-cuvanja-lijepe-nase/7707
 Sjećanje koje ne blijedi: Vukovar i Škabrnja – simboli hrvatske hrabrosti, žrtve i slobode | https://mdu.gov.hr/vijesti-4693/sjecanje-koje-ne-blijedi-vukovar-i-skabrnja-simboli-hrvatske-hrabrosti-zrtve-i-slobode/7705
-Ministar Šipić u Općini Ružić: otvoreno novouređeno dječje igralište u Mirlović Polju | https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-opcini-ruzic-otvoreno-novouredjeno-djecje-igraliste-u-mirlovic-polju/7706
 1 | https://mdu.gov.hr/vijesti-4693/4693?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mdu.gov.hr/vijesti-4693/4693?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mdu.gov.hr/vijesti-4693/4693?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3
