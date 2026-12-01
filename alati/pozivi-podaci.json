@@ -1,173 +1,368 @@
 {
-  "provjereno": "2026-12-01",
-  "pozivi": [
-    {
-      "slug": "appf-natjecaj-srednje-skole-trgovinski-sporazumi-eu",
-      "podrucje": "teal",
-      "kratko": "APPF – natječaj za srednje škole: trgovinski sporazumi EU-a i demokratske vrijednosti",
-      "naziv": "Natječaj za srednje škole iz cijele EU: Kako trgovinski sporazumi EU-a mogu promicati demokratske vrijednosti?",
-      "davatelj": "Tijelo za europske političke stranke i europske političke zaklade (APPF); objava AMPEU",
-      "rok": "2026-12-15",
-      "rok_tekst": "predbilježba do 15. 11. 2026.; radovi do 15. 12. 2026.",
-      "iznos": "nagrada: posjet sjedištu Europskog parlamenta (Bruxelles ili Strasbourg) za do 30 učenika i 2 nastavnika – putni troškovi, smještaj i dnevnice",
-      "prijavitelji": "cijeli razred srednje škole (učenici od 16 godina), uz 1–2 nastavnika; jedna prijava po školi",
-      "prijava": "prema uputama u objavi AMPEU",
-      "financira": [
-        "esej razreda (do 5 stranica / 15.000 znakova) i video (do 3 minute) o tome kako trgovinski sporazumi EU-a promiču ljudska prava, vladavinu prava i dobro upravljanje"
-      ],
-      "izvor": "https://www.ampeu.hr/novosti/natjecaj-za-srednje-skole-iz-cijele-eu-kako-trgovinski-sporazumi-eu-a-mogu-promicati-demokratske-vrijednosti",
-      "provjereno": "2026-12-01"
-    },
-    {
-      "slug": "esf-izvannastavne-aktivnosti-cjelodnevna-skola-ii",
-      "podrucje": "teal",
-      "kratko": "ESF+ – izvannastavne aktivnosti, cjelodnevna škola II",
-      "naziv": "Podrška osnovnim školama za provedbu izvannastavnih aktivnosti kao pripreme za program cjelodnevne škole (CDŠ) II. – SF.2.4.06.14",
-      "davatelj": "Ministarstvo znanosti, obrazovanja i mladih; Europski socijalni fond plus (Program Učinkoviti ljudski potencijali 2021.–2027.)",
-      "rok": "2026-12-01",
-      "rok_tekst": "1. 12. 2026. do 16:00 (produljeno 1. izmjenom Poziva od 11. 11. 2026.; prvotni rok 23. 11. 2026.)",
-      "iznos": "ukupno 20.000.000 € (ESF+ 85 %, nacionalno 15 %); najmanji i najveći iznos po projektu nisu navedeni na stranici objave",
-      "prijavitelji": "osnivač osnovne škole (RH ili jedinica lokalne/regionalne samouprave) u partnerstvu sa svim svojim jednosmjenskim osnovnim školama čiji učenici sudjeluju, ili sama osnovna škola s nastavom u jednoj smjeni ako sudjeluju samo njezini učenici",
-      "prijava": "elektronički, putem sustava eKohezija (ekohezija.gov.hr)",
-      "financira": [
-        "izvannastavni programi kao priprema za cjelodnevnu školu: sportski i tjelesni razvoj, kreativne i umjetničke kompetencije, digitalne i informatičke kompetencije",
-        "osobni i socijalni razvoj, dodatna pomoć u učenju, intelektualni napredak i razvoj specifičnih kompetencija"
-      ],
-      "izvor": "https://esf.hr/esfplus/natjecaji/obrazovanje/podrska-osnovnim-skolama-za-provedbu-izvannastavnih-aktivnosti-kao-pripreme-za-program-cjelodnevne-skole-ii/",
-      "provjereno": "2026-12-01"
-    },
-    {
-      "slug": "mzozt-klimatski-projekti-bih-2026",
-      "podrucje": "red",
-      "kratko": "MZOZT – klimatski projekti lokalnih zajednica u BiH",
-      "naziv": "Poziv za dodjelu bespovratnih sredstava za projekte ublažavanja i prilagodbe klimatskim promjenama u Bosni i Hercegovini za 2026. godinu",
-      "davatelj": "Ministarstvo zaštite okoliša i zelene tranzicije",
-      "rok": "2026-11-30",
-      "rok_tekst": "30. 11. 2026. do 23:59",
-      "iznos": "75.000 – 1.000.000 € po projektu (provjerite u Uputama za prijavitelje)",
-      "prijavitelji": "županije, općine, gradovi i distrikt u Bosni i Hercegovini te javne ustanove kojima su oni osnivači",
-      "prijava": "prema Uputama za prijavitelje i obrascima 1–6 na stranici ministarstva; pitanja na RH-BIH@mzozt.hr",
-      "financira": [
-        "akcijski planovi energetski održivog razvitka i prilagodbe klimatskim promjenama",
-        "energetska obnova zgrada (izolacija, stolarija, rasvjeta)",
-        "fotonaponske elektrane s baterijama, solarni kolektori, kotlovi na biomasu i dizalice topline",
-        "punionice i električna vozila; zelena infrastruktura, skloništa od toplinskih valova i javne slavine",
-        "upravljanje projektom, dokumentacija za nabavu i promidžba projekta"
-      ],
-      "izvor": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
-      "provjereno": "2026-11-25"
-    },
-    {
-      "slug": "mzom-pk-1-1-20-potporna-infrastruktura-studenti-istrazivaci",
-      "podrucje": "teal",
-      "kratko": "MZOM PK.1.1.20 – potporna infrastruktura za studente i mlade istraživače",
-      "naziv": "Potporna infrastruktura za operaciju „Jačanje kompetencija studenata i mladih istraživača za pametnu specijalizaciju i industrijsku tranziciju“ – PK.1.1.20",
-      "davatelj": "Ministarstvo znanosti, obrazovanja i mladih; Program Konkurentnost i kohezija 2021.–2027. (EFRR)",
-      "rok": "2026-12-30",
-      "rok_tekst": "od 9. 11. 2026. u 11:00 do iskorištenja sredstava, najkasnije 30. 12. 2026. u 11:00",
-      "iznos": "do 700.000 € po projektu; ukupno 5.882.353 €",
-      "prijavitelji": "samo korisnici koji su potpisali ugovor o dodjeli bespovratnih sredstava u sklopu poziva PK.1.4.02; partnerstvo nije dopušteno",
-      "prijava": "isključivo elektronički, putem sustava eKohezija",
-      "financira": [
-        "rekonstrukcija, dogradnja, nadogradnja i prilagodba postojećih prostora za programe razvoja vještina iz poziva PK.1.4.02",
-        "opremanje objekata u kojima se ti programi provode"
-      ],
-      "izvor": "https://mzom.gov.hr/natjecaji-196/objavljen-poziv-potporna-infrastruktura-za-operaciju-jacanje-kompetencija-studenata-i-mladih-istrazivaca-za-pametnu-specijalizaciju-i-industrijsku-tranziciju-kod-poziva-pk-1-1-20/8080",
-      "provjereno": "2026-12-01"
-    },
-    {
-      "slug": "fulbright-specialist-2027-2028",
-      "podrucje": "teal",
-      "kratko": "MZOM / Veleposlanstvo SAD-a – Fulbright Specialist 2027.–2028.",
-      "naziv": "Program „Fulbright Specialist“ u 2027. i 2028. godini",
-      "davatelj": "Veleposlanstvo SAD-a u Zagrebu, u suradnji s MZOM-om i AMPEU",
-      "rok": "2027-01-31",
-      "rok_tekst": "31. 1. 2027. (sat nije naveden)",
-      "iznos": "nije navedeno",
-      "prijavitelji": "akademske i znanstvene institucije, kulturne ustanove, ustanove strukovnog obrazovanja i obrazovanja odraslih, državne institucije, javne zdravstvene ustanove, nevladine organizacije i udruge",
-      "prijava": "prema uputama u objavi MZOM-a",
-      "financira": [
-        "gostovanje američkih profesora, predavača, znanstvenika i stručnjaka u ustanovi domaćinu na 2 do 6 tjedana",
-        "boravci u razdoblju od 1. 5. 2027. do 30. 9. 2028."
-      ],
-      "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/program-fulbright-specialist-u-2027-i-2028-godini/8136",
-      "provjereno": "2026-12-01"
-    },
-    {
-      "slug": "mingo-kompetencije-nastavnika-mentora-strukovno-obrazovanje",
-      "podrucje": "teal",
-      "kratko": "MINGO – kompetencije nastavnika i mentora u strukovnim školama",
-      "naziv": "Javni poziv „Jačanje stručnih kompetencija nastavnika i mentora iz gospodarstva“",
-      "davatelj": "Ministarstvo gospodarstva; projekt „Poticanje strukovnog obrazovanja – učenje temeljeno na radu“ (ESF+)",
-      "rok": "2028-06-30",
-      "rok_tekst": "od 6. 2. 2026. do iskorištenja sredstava, najkasnije 30. 6. 2028.",
-      "iznos": "1.000 – 20.000 € po prijavitelju",
-      "prijavitelji": "ustanove za strukovno obrazovanje i regionalni centri kompetencija",
-      "prijava": "na propisanim obrascima, neposredno ili poštom na adresu Ministarstva gospodarstva, Ulica grada Vukovara 78, 10000 Zagreb (ne e-poštom); pitanja na mentori@mingo.hr",
-      "financira": [
-        "stručno usavršavanje nastavnika strukovnih predmeta i mentora iz gospodarstva"
-      ],
-      "izvor": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
-      "provjereno": "2026-12-01"
-    },
-    {
-      "slug": "mzom-obrazovanje-nacionalnih-manjina-2026-2027",
-      "podrucje": "teal",
-      "kratko": "MZOM – projekti poticanja obrazovanja nacionalnih manjina 2026./2027. (zimske škole, kompetencije ravnatelja)",
-      "naziv": "Javni poziv za sufinanciranje projekata poticanja obrazovanja nacionalnih manjina u Republici Hrvatskoj u 2026./2027. školskoj godini",
-      "davatelj": "Ministarstvo znanosti, obrazovanja i mladih (Uprava za nacionalne manjine)",
-      "rok": "2026-12-08",
-      "rok_tekst": "8. prosinca 2026. (sat nije naveden; mjerodavan je poštanski žig ili datum zaprimanja e-pošte)",
-      "iznos": "ukupno 62.000 € (indikativno): grupa a) 7.000 €, grupa b) 55.000 €; najmanji i najveći iznos po projektu nije naveden",
-      "prijavitelji": "udruge čije je djelovanje usmjereno na odgoj i obrazovanje djece i mladih pripadnika nacionalnih manjina i/ili na stručno usavršavanje odgojitelja, učitelja, nastavnika, stručnih suradnika i ravnatelja (upis u Registar udruga i Registar neprofitnih organizacija, najmanje godinu dana aktivnog djelovanja); jedan projekt unutar jedne grupe",
-      "prijava": "preporučenom poštom, dostavljačem ili osobno na adresu MZOM, Uprava za nacionalne manjine, Donje Svetice 38, 10000 Zagreb (s naznakom „PRIJAVA NA JAVNI POZIV…“) ili e-poštom na posebni-programi@mzom.hr; obrasci popunjeni računalom, potpisani i ovjereni",
-      "financira": [
-        "grupa a) program razvoja upravljačkih kompetencija ravnatelja ustanova s nastavom na jeziku i pismu nacionalnih manjina (model A, B ili C)",
-        "grupa b) posebni oblici nastave – zimske škole za učenike pripadnike nacionalnih manjina",
-        "honorari predavača i stručnih pratitelja, prijevoz, prehrana, smještaj",
-        "nabava/izrada radnih materijala i najam prostora (ako nije u vlasništvu prijavitelja)",
-        "aktivnosti od 1. 9. 2026. do 31. 8. 2027."
-      ],
-      "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-sufinanciranje-projekata-poticanja-obrazovanja-nacionalnih-manjina-u-republici-hrvatskoj-u-2026-2027-skolskoj-godini/8173",
-      "provjereno": "2026-12-01"
-    },
-    {
-      "slug": "mzom-esa-pecs-4-nacionalni-poziv-2026",
-      "podrucje": "teal",
-      "kratko": "MZOM / ESA – 4. nacionalni PECS poziv (svemirski projekti, sveučilišni predmeti i doktorski radovi)",
-      "naziv": "Poziv na podnošenje projektnih prijedloga u sklopu ESA natječaja (četvrti nacionalni PECS poziv)",
-      "davatelj": "Europska svemirska agencija (ESA) u suradnji s Ministarstvom znanosti, obrazovanja i mladih",
-      "rok": "2026-11-30",
-      "rok_tekst": "30. 11. 2026. (sat nije naveden)",
-      "iznos": "nije navedeno",
-      "prijavitelji": "znanstvene organizacije i hrvatske tvrtke",
-      "prijava": "nije navedeno – za više informacija objava MZOM-a upućuje na ESA-inu stranicu",
-      "financira": [
-        "Tip A: istraživačke i pripremne aktivnosti",
-        "Tip B: razvoj proizvoda ili usluga",
-        "Tip D: znanstvene aktivnosti u svemirskom području",
-        "Tip F: svemirske primjene",
-        "Tip G1: sveučilišni kolegiji i moduli; Tip G2: doktorski radovi"
-      ],
-      "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-podnosenje-projektnih-prijedloga-u-sklopu-esa-natjecaja-8127/8127",
-      "provjereno": "2026-11-25"
-    },
-    {
-      "slug": "erasmus-europska-diploma-eued-2027",
-      "podrucje": "teal",
-      "kratko": "EACEA – Erasmus+ europska diploma (EUED): zajednički studijski programi",
-      "naziv": "European Degree Exploratory Action (ERASMUS-EDU-2026-EUED)",
-      "davatelj": "Europska komisija – Erasmus+ (Portal za financiranje i natječaje)",
-      "rok": "2027-02-18",
-      "rok_tekst": "18. 2. 2027. (sat nije naveden u objavi)",
-      "iznos": "14 mil. € ukupno; iznos po projektu nije navedeno",
-      "prijavitelji": "visoka učilišta (detaljni uvjeti prihvatljivosti i sastav konzorcija navedeni su u dokumentaciji poziva)",
-      "prijava": "elektronički, putem Portala za financiranje i natječaje Europske komisije (Funding & Tenders Portal)",
-      "financira": [
-        "oblikovanje, prilagodba i provedba inovativnih i uključivih transnacionalnih zajedničkih studijskih programa (preddiplomska, diplomska ili doktorska razina) u skladu s kriterijima oznake zajedničke europske diplome"
-      ],
-      "izvor": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-EUED",
-      "provjereno": "2026-12-01"
-    }
-  ]
+ "provjereno": "2026-12-01",
+ "pozivi": [
+  {
+   "slug": "appf-natjecaj-srednje-skole-trgovinski-sporazumi-eu",
+   "podrucje": "teal",
+   "kratko": "APPF – natječaj za srednje škole: trgovinski sporazumi EU-a i demokratske vrijednosti",
+   "naziv": "Natječaj za srednje škole iz cijele EU: Kako trgovinski sporazumi EU-a mogu promicati demokratske vrijednosti?",
+   "davatelj": "Tijelo za europske političke stranke i europske političke zaklade (APPF); objava AMPEU",
+   "rok": "2026-12-15",
+   "rok_tekst": "predbilježba do 15. 11. 2026.; radovi do 15. 12. 2026.",
+   "iznos": "nagrada: posjet sjedištu Europskog parlamenta (Bruxelles ili Strasbourg) za do 30 učenika i 2 nastavnika – putni troškovi, smještaj i dnevnice",
+   "prijavitelji": "cijeli razred srednje škole (učenici od 16 godina), uz 1–2 nastavnika; jedna prijava po školi",
+   "prijava": "prema uputama u objavi AMPEU",
+   "financira": [
+    "esej razreda (do 5 stranica / 15.000 znakova) i video (do 3 minute) o tome kako trgovinski sporazumi EU-a promiču ljudska prava, vladavinu prava i dobro upravljanje"
+   ],
+   "izvor": "https://www.ampeu.hr/novosti/natjecaj-za-srednje-skole-iz-cijele-eu-kako-trgovinski-sporazumi-eu-a-mogu-promicati-demokratske-vrijednosti",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "esf-izvannastavne-aktivnosti-cjelodnevna-skola-ii",
+   "podrucje": "teal",
+   "kratko": "ESF+ – izvannastavne aktivnosti, cjelodnevna škola II",
+   "naziv": "Podrška osnovnim školama za provedbu izvannastavnih aktivnosti kao pripreme za program cjelodnevne škole (CDŠ) II. – SF.2.4.06.14",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih; Europski socijalni fond plus (Program Učinkoviti ljudski potencijali 2021.–2027.)",
+   "rok": "2026-12-01",
+   "rok_tekst": "1. 12. 2026. do 16:00 (produljeno 1. izmjenom Poziva od 11. 11. 2026.; prvotni rok 23. 11. 2026.)",
+   "iznos": "ukupno 20.000.000 € (ESF+ 85 %, nacionalno 15 %); najmanji i najveći iznos po projektu nisu navedeni na stranici objave",
+   "prijavitelji": "osnivač osnovne škole (RH ili jedinica lokalne/regionalne samouprave) u partnerstvu sa svim svojim jednosmjenskim osnovnim školama čiji učenici sudjeluju, ili sama osnovna škola s nastavom u jednoj smjeni ako sudjeluju samo njezini učenici",
+   "prijava": "elektronički, putem sustava eKohezija (ekohezija.gov.hr)",
+   "financira": [
+    "izvannastavni programi kao priprema za cjelodnevnu školu: sportski i tjelesni razvoj, kreativne i umjetničke kompetencije, digitalne i informatičke kompetencije",
+    "osobni i socijalni razvoj, dodatna pomoć u učenju, intelektualni napredak i razvoj specifičnih kompetencija"
+   ],
+   "izvor": "https://esf.hr/esfplus/natjecaji/obrazovanje/podrska-osnovnim-skolama-za-provedbu-izvannastavnih-aktivnosti-kao-pripreme-za-program-cjelodnevne-skole-ii/",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzozt-klimatski-projekti-bih-2026",
+   "podrucje": "red",
+   "kratko": "MZOZT – klimatski projekti lokalnih zajednica u BiH",
+   "naziv": "Poziv za dodjelu bespovratnih sredstava za projekte ublažavanja i prilagodbe klimatskim promjenama u Bosni i Hercegovini za 2026. godinu",
+   "davatelj": "Ministarstvo zaštite okoliša i zelene tranzicije",
+   "rok": "2026-11-30",
+   "rok_tekst": "30. 11. 2026. do 23:59",
+   "iznos": "75.000 – 1.000.000 € po projektu (provjerite u Uputama za prijavitelje)",
+   "prijavitelji": "županije, općine, gradovi i distrikt u Bosni i Hercegovini te javne ustanove kojima su oni osnivači",
+   "prijava": "prema Uputama za prijavitelje i obrascima 1–6 na stranici ministarstva; pitanja na RH-BIH@mzozt.hr",
+   "financira": [
+    "akcijski planovi energetski održivog razvitka i prilagodbe klimatskim promjenama",
+    "energetska obnova zgrada (izolacija, stolarija, rasvjeta)",
+    "fotonaponske elektrane s baterijama, solarni kolektori, kotlovi na biomasu i dizalice topline",
+    "punionice i električna vozila; zelena infrastruktura, skloništa od toplinskih valova i javne slavine",
+    "upravljanje projektom, dokumentacija za nabavu i promidžba projekta"
+   ],
+   "izvor": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
+   "provjereno": "2026-11-25"
+  },
+  {
+   "slug": "mzom-pk-1-1-20-potporna-infrastruktura-studenti-istrazivaci",
+   "podrucje": "teal",
+   "kratko": "MZOM PK.1.1.20 – potporna infrastruktura za studente i mlade istraživače",
+   "naziv": "Potporna infrastruktura za operaciju „Jačanje kompetencija studenata i mladih istraživača za pametnu specijalizaciju i industrijsku tranziciju“ – PK.1.1.20",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih; Program Konkurentnost i kohezija 2021.–2027. (EFRR)",
+   "rok": "2026-12-30",
+   "rok_tekst": "od 9. 11. 2026. u 11:00 do iskorištenja sredstava, najkasnije 30. 12. 2026. u 11:00",
+   "iznos": "do 700.000 € po projektu; ukupno 5.882.353 €",
+   "prijavitelji": "samo korisnici koji su potpisali ugovor o dodjeli bespovratnih sredstava u sklopu poziva PK.1.4.02; partnerstvo nije dopušteno",
+   "prijava": "isključivo elektronički, putem sustava eKohezija",
+   "financira": [
+    "rekonstrukcija, dogradnja, nadogradnja i prilagodba postojećih prostora za programe razvoja vještina iz poziva PK.1.4.02",
+    "opremanje objekata u kojima se ti programi provode"
+   ],
+   "izvor": "https://mzom.gov.hr/natjecaji-196/objavljen-poziv-potporna-infrastruktura-za-operaciju-jacanje-kompetencija-studenata-i-mladih-istrazivaca-za-pametnu-specijalizaciju-i-industrijsku-tranziciju-kod-poziva-pk-1-1-20/8080",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "fulbright-specialist-2027-2028",
+   "podrucje": "teal",
+   "kratko": "MZOM / Veleposlanstvo SAD-a – Fulbright Specialist 2027.–2028.",
+   "naziv": "Program „Fulbright Specialist“ u 2027. i 2028. godini",
+   "davatelj": "Veleposlanstvo SAD-a u Zagrebu, u suradnji s MZOM-om i AMPEU",
+   "rok": "2027-01-31",
+   "rok_tekst": "31. 1. 2027. (sat nije naveden)",
+   "iznos": "nije navedeno",
+   "prijavitelji": "akademske i znanstvene institucije, kulturne ustanove, ustanove strukovnog obrazovanja i obrazovanja odraslih, državne institucije, javne zdravstvene ustanove, nevladine organizacije i udruge",
+   "prijava": "prema uputama u objavi MZOM-a",
+   "financira": [
+    "gostovanje američkih profesora, predavača, znanstvenika i stručnjaka u ustanovi domaćinu na 2 do 6 tjedana",
+    "boravci u razdoblju od 1. 5. 2027. do 30. 9. 2028."
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/program-fulbright-specialist-u-2027-i-2028-godini/8136",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mingo-kompetencije-nastavnika-mentora-strukovno-obrazovanje",
+   "podrucje": "teal",
+   "kratko": "MINGO – kompetencije nastavnika i mentora u strukovnim školama",
+   "naziv": "Javni poziv „Jačanje stručnih kompetencija nastavnika i mentora iz gospodarstva“",
+   "davatelj": "Ministarstvo gospodarstva; projekt „Poticanje strukovnog obrazovanja – učenje temeljeno na radu“ (ESF+)",
+   "rok": "2028-06-30",
+   "rok_tekst": "od 6. 2. 2026. do iskorištenja sredstava, najkasnije 30. 6. 2028.",
+   "iznos": "1.000 – 20.000 € po prijavitelju",
+   "prijavitelji": "ustanove za strukovno obrazovanje i regionalni centri kompetencija",
+   "prijava": "na propisanim obrascima, neposredno ili poštom na adresu Ministarstva gospodarstva, Ulica grada Vukovara 78, 10000 Zagreb (ne e-poštom); pitanja na mentori@mingo.hr",
+   "financira": [
+    "stručno usavršavanje nastavnika strukovnih predmeta i mentora iz gospodarstva"
+   ],
+   "izvor": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzom-obrazovanje-nacionalnih-manjina-2026-2027",
+   "podrucje": "teal",
+   "kratko": "MZOM – projekti poticanja obrazovanja nacionalnih manjina 2026./2027. (zimske škole, kompetencije ravnatelja)",
+   "naziv": "Javni poziv za sufinanciranje projekata poticanja obrazovanja nacionalnih manjina u Republici Hrvatskoj u 2026./2027. školskoj godini",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih (Uprava za nacionalne manjine)",
+   "rok": "2026-12-08",
+   "rok_tekst": "8. prosinca 2026. (sat nije naveden; mjerodavan je poštanski žig ili datum zaprimanja e-pošte)",
+   "iznos": "ukupno 62.000 € (indikativno): grupa a) 7.000 €, grupa b) 55.000 €; najmanji i najveći iznos po projektu nije naveden",
+   "prijavitelji": "udruge čije je djelovanje usmjereno na odgoj i obrazovanje djece i mladih pripadnika nacionalnih manjina i/ili na stručno usavršavanje odgojitelja, učitelja, nastavnika, stručnih suradnika i ravnatelja (upis u Registar udruga i Registar neprofitnih organizacija, najmanje godinu dana aktivnog djelovanja); jedan projekt unutar jedne grupe",
+   "prijava": "preporučenom poštom, dostavljačem ili osobno na adresu MZOM, Uprava za nacionalne manjine, Donje Svetice 38, 10000 Zagreb (s naznakom „PRIJAVA NA JAVNI POZIV…“) ili e-poštom na posebni-programi@mzom.hr; obrasci popunjeni računalom, potpisani i ovjereni",
+   "financira": [
+    "grupa a) program razvoja upravljačkih kompetencija ravnatelja ustanova s nastavom na jeziku i pismu nacionalnih manjina (model A, B ili C)",
+    "grupa b) posebni oblici nastave – zimske škole za učenike pripadnike nacionalnih manjina",
+    "honorari predavača i stručnih pratitelja, prijevoz, prehrana, smještaj",
+    "nabava/izrada radnih materijala i najam prostora (ako nije u vlasništvu prijavitelja)",
+    "aktivnosti od 1. 9. 2026. do 31. 8. 2027."
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-sufinanciranje-projekata-poticanja-obrazovanja-nacionalnih-manjina-u-republici-hrvatskoj-u-2026-2027-skolskoj-godini/8173",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzom-esa-pecs-4-nacionalni-poziv-2026",
+   "podrucje": "teal",
+   "kratko": "MZOM / ESA – 4. nacionalni PECS poziv (svemirski projekti, sveučilišni predmeti i doktorski radovi)",
+   "naziv": "Poziv na podnošenje projektnih prijedloga u sklopu ESA natječaja (četvrti nacionalni PECS poziv)",
+   "davatelj": "Europska svemirska agencija (ESA) u suradnji s Ministarstvom znanosti, obrazovanja i mladih",
+   "rok": "2026-11-30",
+   "rok_tekst": "30. 11. 2026. (sat nije naveden)",
+   "iznos": "nije navedeno",
+   "prijavitelji": "znanstvene organizacije i hrvatske tvrtke",
+   "prijava": "nije navedeno – za više informacija objava MZOM-a upućuje na ESA-inu stranicu",
+   "financira": [
+    "Tip A: istraživačke i pripremne aktivnosti",
+    "Tip B: razvoj proizvoda ili usluga",
+    "Tip D: znanstvene aktivnosti u svemirskom području",
+    "Tip F: svemirske primjene",
+    "Tip G1: sveučilišni kolegiji i moduli; Tip G2: doktorski radovi"
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-podnosenje-projektnih-prijedloga-u-sklopu-esa-natjecaja-8127/8127",
+   "provjereno": "2026-11-25"
+  },
+  {
+   "slug": "erasmus-europska-diploma-eued-2027",
+   "podrucje": "teal",
+   "kratko": "EACEA – Erasmus+ europska diploma (EUED): zajednički studijski programi",
+   "naziv": "European Degree Exploratory Action (ERASMUS-EDU-2026-EUED)",
+   "davatelj": "Europska komisija – Erasmus+ (Portal za financiranje i natječaje)",
+   "rok": "2027-02-18",
+   "rok_tekst": "18. 2. 2027. (sat nije naveden u objavi)",
+   "iznos": "14 mil. € ukupno; iznos po projektu nije navedeno",
+   "prijavitelji": "visoka učilišta (detaljni uvjeti prihvatljivosti i sastav konzorcija navedeni su u dokumentaciji poziva)",
+   "prijava": "elektronički, putem Portala za financiranje i natječaje Europske komisije (Funding & Tenders Portal)",
+   "financira": [
+    "oblikovanje, prilagodba i provedba inovativnih i uključivih transnacionalnih zajedničkih studijskih programa (preddiplomska, diplomska ili doktorska razina) u skladu s kriterijima oznake zajedničke europske diplome"
+   ],
+   "izvor": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026-EUED",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "erasmus-2027-mobilnost-ka1",
+   "podrucje": "teal",
+   "kratko": "Erasmus+ 2027 – mobilnost (KA1): škole, strukovno, odrasli, visoko obrazovanje, mladi",
+   "naziv": "Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu – Ključna aktivnost 1: mobilnost u svrhu učenja",
+   "davatelj": "Europska komisija; u Hrvatskoj provodi Agencija za mobilnost i programe EU (AMPEU)",
+   "rok": "2027-02-18",
+   "rok_tekst": "18. 2. 2027. u 12:00 (mobilnost u školskom, strukovnom, obrazovanju odraslih i visokom obrazovanju); mobilnost mladih i DiscoverEU uključivanje 11. 2. 2027. u 12:00 (drugi rok za mladi 5. 10. 2027.); reakreditacija 30. 9. 2027.",
+   "iznos": "za hrvatske korisnike ukupno 53.978.671 € (obrazovanje i osposobljavanje 45,4 mil. €, mladi 8,3 mil. €); po projektu prema Vodiču za program",
+   "prijavitelji": "škole, ustanove za strukovno obrazovanje i obrazovanje odraslih, visoka učilišta, organizacije mladih i neformalne skupine mladih",
+   "prijava": "elektronički, prijavnim obrascima Europske komisije; decentralizirane aktivnosti predaju se AMPEU",
+   "financira": [
+    "mobilnost učenika, nastavnika i osoblja (školsko, strukovno obrazovanje, obrazovanje odraslih)",
+    "mobilnost studenata i osoblja u visokom obrazovanju",
+    "razmjene mladih, mobilnost djelatnika s mladima i aktivnosti sudjelovanja mladih"
+   ],
+   "izvor": "https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "erasmus-2027-partnerstva-ka2",
+   "podrucje": "teal",
+   "kratko": "Erasmus+ 2027 – suradnička i mala partnerstva (KA2) u obrazovanju i mladima",
+   "naziv": "Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu – Ključna aktivnost 2: suradnja među organizacijama i ustanovama",
+   "davatelj": "Europska komisija; decentralizirane aktivnosti provodi AMPEU",
+   "rok": "2027-03-09",
+   "rok_tekst": "9. 3. 2027. u 12:00 (suradnička i mala partnerstva u obrazovanju, osposobljavanju i mladima; europska partnerstva školskih ustanova); Akademije za nastavnike 23. 2. 2027. u 17:00; Erasmus Mundus 16. 2. 2027.; izgradnja kapaciteta u visokom obrazovanju 9. 2. 2027.",
+   "iznos": "ovisno o aktivnosti (paušalni iznosi prema Vodiču za program Erasmus+ 2027.)",
+   "prijavitelji": "javna i privatna tijela aktivna u obrazovanju, osposobljavanju, mladima i sportu; za aktivnosti mladih i neformalne skupine mladih",
+   "prijava": "elektronički; decentralizirana partnerstva predaju se AMPEU, centralizirana Europskoj izvršnoj agenciji (EACEA)",
+   "financira": [
+    "suradnička partnerstva i mala partnerstva u školskom, strukovnom obrazovanju, obrazovanju odraslih i mladima",
+    "europska partnerstva školskih ustanova",
+    "Akademije za nastavnike, Erasmus Mundus, izgradnja kapaciteta"
+   ],
+   "izvor": "https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "erasmus-2027-sport",
+   "podrucje": "orange",
+   "kratko": "Erasmus+ 2027 – sport: lokalna sportska događanja, mobilnost osoblja, partnerstva",
+   "naziv": "Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu – sport",
+   "davatelj": "Europska komisija; mobilnost sportskog osoblja provodi AMPEU, ostalo Europska izvršna agencija (EACEA)",
+   "rok": "2027-01-19",
+   "rok_tekst": "europska lokalna sportska događanja i velika europska događanja 19. 1. 2027. u 17:00; mobilnost sportskog osoblja 11. 2. 2027. u 12:00; suradnička i mala partnerstva u sportu te izgradnja kapaciteta u sportu 9. 3. 2027. u 17:00",
+   "iznos": "za hrvatske korisnike u sportu (AMPEU) 285.922 €; ostalo prema Vodiču za program Erasmus+ 2027.",
+   "prijavitelji": "sportske organizacije, klubovi, savezi i druga javna i privatna tijela aktivna u sportu",
+   "prijava": "elektronički; mobilnost osoblja AMPEU, partnerstva i događanja preko Portala za financiranje i natječaje EK",
+   "financira": [
+    "neprofitna europska lokalna sportska događanja",
+    "mobilnost trenera i osoblja u sportu",
+    "suradnička i mala partnerstva u sportu",
+    "izgradnja kapaciteta u sportu"
+   ],
+   "izvor": "https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "aem-medijska-pismenost-2027",
+   "podrucje": "teal",
+   "kratko": "AEM – projekti medijske pismenosti u 2027.",
+   "naziv": "Javni poziv za sufinanciranje projekata na temu poticanja medijske pismenosti u 2027. godini",
+   "davatelj": "Agencija za elektroničke medije (AEM)",
+   "rok": "2026-12-18",
+   "rok_tekst": "18. 12. 2026. do 12:00",
+   "iznos": "1.000 – 6.000 € po projektu; ukupno 54.000 €",
+   "prijavitelji": "fakulteti, instituti, obrazovne ustanove, knjižnice, udruge i druge pravne osobe koje razvijaju projekte medijske pismenosti (ne trgovačka društva)",
+   "prijava": "elektronički, kroz informacijski sustav Agencije (ISA)",
+   "financira": [
+    "edukativni materijali o medijskoj pismenosti",
+    "manifestacije, seminari, konferencije, radionice, predavanja i istraživanja"
+   ],
+   "izvor": "https://aem.hr/blog/2026/11/16/javni-poziv-za-sufinanciranje-projekata-medijske-pismenosti/",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzom-hrvatsko-madarski-projekti-2027-2029",
+   "podrucje": "teal",
+   "kratko": "MZOM – hrvatsko-mađarski znanstveni projekti 2027.–2029.",
+   "naziv": "Natječaj za sufinanciranje znanstveno-istraživačkih projekata u sklopu zajedničke hrvatsko-mađarske suradnje (1. 9. 2027. – 31. 8. 2029.)",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih",
+   "rok": "2027-01-15",
+   "rok_tekst": "15. 1. 2027. (sat nije naveden; prijava mora stići objema stranama)",
+   "iznos": "do 7.800 € po projektu za dvije godine (hrvatski dio; samo putni troškovi, smještaj i dnevnice)",
+   "prijavitelji": "znanstvenici zaposleni na javnim visokim učilištima i znanstvenim institutima (voditelj najmanje znanstveni suradnik ili docent, s aktivnim projektom); tim 3–6 članova s doktorandima ili mladim istraživačima",
+   "prijava": "e-poštom na pisarnica@mzom.hr s naslovom „Natječaj za hrvatsko-mađarske projekte“; mađarski partner prijavljuje NKFIH-u",
+   "financira": [
+    "putni troškovi, smještaj i dnevnice znanstvenika na zajedničkom projektu"
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-sufinanciranje-znanstveno-istrazivackih-projekata-u-sklopu-zajednicke-hrvatsko-madjarske-suradnje-u-trajanju-od-1-rujna-2027-do-31-kolovoza-2029-godine/8175",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzom-rch-2027-kulturna-bastina",
+   "podrucje": "teal",
+   "kratko": "MZOM / RCH 2027 – istraživanja kulturne baštine otporne na klimatske promjene",
+   "naziv": "Poziv na dostavu projektnih prijedloga u sklopu RCH poziva 2027. (Europsko partnerstvo za otpornu kulturnu baštinu)",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih / Europsko partnerstvo za otpornu kulturnu baštinu (RCH)",
+   "rok": "2027-01-11",
+   "rok_tekst": "pretprijava 11. 1. 2027. u 14:00; puna prijava (samo pozvani) 16. 6. 2027. u 14:00",
+   "iznos": "hrvatski doprinos 500.000 €; ukupno oko 27 mil. € javnih sredstava",
+   "prijavitelji": "javni znanstveni instituti, javna sveučilišta i druge pravne osobe koje se bave istraživanjem, istraživačke neprofitne organizacije i MSP-ovi registrirani za istraživanje; konzorcij od najmanje tri organizacije iz tri zemlje",
+   "prijava": "preko RCH 2027 Joint Transnational Call (heritageresearch-hub.eu), uz prethodnu obavijest nacionalnoj kontakt-osobi",
+   "financira": [
+    "transnacionalni istraživački i inovacijski projekti zaštite kulturne baštine od klimatskih promjena"
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-dostavu-projektnih-prijedloga-u-sklopu-rch-poziva-2027-godine/8153",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzom-prijevoz-studenti-s-invaliditetom-2026-2027",
+   "podrucje": "teal",
+   "kratko": "MZOM – potpora za prijevoz studenata s invaliditetom 2026./2027.",
+   "naziv": "Javni poziv za dodjelu novčane potpore za pokriće dijela troškova prijevoza za studente s invaliditetom za akademsku godinu 2026./2027.",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih",
+   "rok": "2027-01-13",
+   "rok_tekst": "od 12. 11. 2026. u 12:00 do 13. 1. 2027. u 12:00",
+   "iznos": "prema Pravilniku o uvjetima i načinu ostvarivanja prava na novčanu potporu (iznos nije naveden u pozivu)",
+   "prijavitelji": "redoviti studenti s invaliditetom (najmanje 60 % oštećenja ili III. stupanj), upisani na visoka učilišta u RH",
+   "prijava": "elektronički u aplikaciji vidra.srce.hr (AAI@EduHr)",
+   "financira": [
+    "dio troškova prijevoza studenata s invaliditetom"
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-dodjelu-novcane-potpore-za-pokrice-dijela-troskova-prijevoza-za-studente-s-invaliditetom-za-akademsku-godinu-2026-2027-8168/8168",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "ampeu-stipendije-kina-2027-2028",
+   "podrucje": "teal",
+   "kratko": "AMPEU / MZOM – stipendije NR Kine 2027./2028.",
+   "naziv": "Natječaj za stipendije Narodne Republike Kine u akademskoj godini 2027./2028.",
+   "davatelj": "Agencija za mobilnost i programe EU (AMPEU) / Vlada NR Kine",
+   "rok": "2027-01-29",
+   "rok_tekst": "29. 1. 2027. (sat nije naveden)",
+   "iznos": "školarina, mjesečna stipendija 330–470 €, smještaj, zdravstveno osiguranje i jedna povratna karta godišnje",
+   "prijavitelji": "hrvatski državljani – za preddiplomski, diplomski i doktorski studij ili jednogodišnje usavršavanje u Kini",
+   "prijava": "online obrazac AMPEU + Campus China (Type A, Agency No. 1911) + tiskana prijava na AMPEU, Frankopanska 26, Zagreb",
+   "financira": [
+    "studij ili usavršavanje na kineskim sveučilištima"
+   ],
+   "izvor": "https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-narodne-republike-kine-u-akademskoj-godini-2027-2028",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "ampeu-stipendije-rumunjska-2027-2028",
+   "podrucje": "teal",
+   "kratko": "AMPEU / MZOM – stipendije Rumunjske 2027./2028. (studij, ljetne škole, nastavnici)",
+   "naziv": "Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028.",
+   "davatelj": "Agencija za mobilnost i programe EU (AMPEU) / Ministarstvo obrazovanja i istraživanja Rumunjske",
+   "rok": "2027-04-23",
+   "rok_tekst": "23. 4. 2027. (sat nije naveden)",
+   "iznos": "školarina, financijska potpora, zdravstveno osiguranje i povratna putna karta; za ljetne škole i smještaj i prehrana",
+   "prijavitelji": "hrvatski državljani: pripadnici rumunjske nacionalne manjine (studij), nastavnici pripadnici rumunjske manjine (ljetne škole), studenti rumunjskog jezika i književnosti",
+   "prijava": "tiskana prijava na AMPEU, Frankopanska 26, Zagreb, s naznakom „Bilaterala – za stipendije Rumunjske“",
+   "financira": [
+    "cijeli studij, jedan ili dva semestra studija ili ljetna škola u Rumunjskoj"
+   ],
+   "izvor": "https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-2028",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzom-eui-poslijediplomske-stipendije-2027",
+   "podrucje": "teal",
+   "kratko": "MZOM / EUI – četiri stipendije za doktorski studij na Europskom sveučilišnom institutu",
+   "naziv": "Poziv Europskoga sveučilišnog instituta za prijave na poslijediplomske studije za 2027. godinu",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih / Europski sveučilišni institut (Firenca)",
+   "rok": "2027-01-15",
+   "rok_tekst": "15. 1. 2027. (sat nije naveden)",
+   "iznos": "četiri stipendije MZOM-a (iznos nije naveden u objavi)",
+   "prijavitelji": "kandidati za doktorski studij iz ekonomije, prava, povijesti i civilizacije te političkih i društvenih znanosti (opći uvjeti EUI-ja i dodatni uvjeti za hrvatske kandidate)",
+   "prijava": "kroz natječaj EUI 2027 na stranici doktorskog programa EUI-ja",
+   "financira": [
+    "poslijediplomski (doktorski) studij na Europskom sveučilišnom institutu"
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-europskoga-sveucilisnog-instituta-za-prijave-na-poslijediplomske-studije-za-2027-godinu/8149",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "mzom-udzbenici-katalog-2027-2028",
+   "podrucje": "teal",
+   "kratko": "MZOM – odobravanje udžbenika za šk. god. 2027./2028. (srednje strukovne škole)",
+   "naziv": "Javni poziv za podnošenje prijava za odobravanje korištenja udžbenika u školi i uvrštavanje udžbenika u Katalog odobrenih udžbenika za šk. god. 2027./2028.",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih",
+   "rok": "2027-02-01",
+   "rok_tekst": "1. 2. 2027. (sat nije naveden)",
+   "iznos": "nije primjenjivo (odobravanje udžbenika, bez financiranja)",
+   "prijavitelji": "nakladnici udžbenika (prema Zakonu o udžbenicima i drugim obrazovnim materijalima)",
+   "prijava": "prema uputama u Javnom pozivu",
+   "financira": [
+    "udžbenici općeobrazovnih predmeta i modula te strukovnih sektora za III. razred srednjih strukovnih škola"
+   ],
+   "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-podnosenje-prijava-za-odobravanje-koristenja-udzbenika-u-skoli-i-uvrstavanje-udzbenika-u-katalog-odobrenih-udzbenika-za-sk-god-2027-2028/8116",
+   "provjereno": "2026-12-01"
+  }
+ ]
 }

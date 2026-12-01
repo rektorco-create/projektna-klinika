@@ -10,4 +10,45 @@ X-WR-CALDESC:Rokovi otvorenih natječaja i javnih poziva (sport) koje prati
 X-WR-TIMEZONE:Europe/Zagreb
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:erasmus-2027-sport-rok@projektnaklinika.enter.fit
+DTSTAMP:20261201T111633Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Rok do 17:00: Erasmus+ 2027 – sport: lokalna sportska događanja\
+ , mobilnost osoblja\, partnerstva
+DESCRIPTION:Poziv na podnošenje prijedloga za program Erasmus+ za 2027. go
+ dinu – sport\n\nDavatelj: Europska komisija\; mobilnost sportskog osoblj
+ a provodi AMPEU\, ostalo Europska izvršna agencija (EACEA)\nRok: europska
+  lokalna sportska događanja i velika europska događanja 19. 1. 2027. u 1
+ 7:00\; mobilnost sportskog osoblja 11. 2. 2027. u 12:00\; suradnička i ma
+ la partnerstva u sportu te izgradnja kapaciteta u sportu 9. 3. 2027. u 17:
+ 00\nIznos: za hrvatske korisnike u sportu (AMPEU) 285.922 €\; ostalo pre
+ ma Vodiču za program Erasmus+ 2027.\nTko se može prijaviti: sportske org
+ anizacije\, klubovi\, savezi i druga javna i privatna tijela aktivna u spo
+ rtu\n\nŠto se financira:\n– neprofitna europska lokalna sportska događ
+ anja\n– mobilnost trenera i osoblja u sportu\n– suradnička i mala par
+ tnerstva u sportu\n– izgradnja kapaciteta u sportu\n\nDetalji na Projekt
+ noj klinici: https://projektnaklinika.enter.fit/pozivi/erasmus-2027-sport.
+ html\nSlužbena objava: https://www.ampeu.hr/natjecaji/poziv-na-podnosenje
+ -prijedloga-za-program-erasmus-za-2027-godinu\n\nPomoć s prijavom: rektor
+ .co@gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan j
+ e izvorni tekst poziva. Podaci provjereni 1. 12. 2026.
+URL:https://projektnaklinika.enter.fit/pozivi/erasmus-2027-sport.html
+CATEGORIES:Sport
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Za 7 dana ističe rok: Erasmus+ 2027 – sport: lokalna sportsk
+ a događanja\, mobilnost osoblja\, partnerstva
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sutra ističe rok: Erasmus+ 2027 – sport: lokalna sportska do
+ gađanja\, mobilnost osoblja\, partnerstva
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR
