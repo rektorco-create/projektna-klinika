@@ -1,5 +1,5 @@
 URL: https://udruge.gov.hr/natjecaji-5503/5503
-Snimljeno: 2026-11-30T06:19:06+00:00
+Snimljeno: 2026-12-01T07:19:39+00:00
 Naslov: Ured za udruge - Natječaji
 
 Ured za udruge - Natječaji
@@ -94,17 +94,17 @@ Otvoreni
 Zatvoreni
 Od:
 Do:
-Pronađeno 3352 rezultata.
+Pronađeno 3356 rezultata.
+Javni natječaj za predlaganje manifestacija u Gradu Crikvenici Grad Crikvenica01.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
+Javni natječaj za dodjelu financijskih sredstava udrugama u području tehničke kulture za 2027. godinuGrad Vukovar23.11.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
+Javni natječaj: Zdravstvena i socijalno humanitarna zaštita– poticanje održivosti neprofitnog sektora i međusektorske suradnje u 2027. godiniGrad Vukovar23.11.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
+Javni natječaj: Osnaživanje civilnog društva– poticanje održivosti neprofitnog sektora i međusektorske suradnje u 2027. godiniGrad Vukovar23.11.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
+Javni natječaj za dodjelu financijskih sredstava udrugama u području kulture za 2027. godinuGrad Vukovar23.11.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Javni natječaj za davanje na korištenje gradskih prostora udrugama i ostalim organizacijama civilnog društvaGrad Koprivnica16.11.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Javni poziv za predlaganje javnih potreba Općine Mala Subotica za 2027. godinuOpćina Mala Subotica28.10.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Javni poziv za predlaganje javnih potreba u kulturi Općine Mala Subotica za 2027. godinuOpćina Mala Subotica28.10.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
-Javni natječaj za sponzoriranje programa i/ili manifestacija iz kategorije „Kultura i umjetnost“Javna ustaova Rezervat Lokrum27.10.2026. | Ostali davatelji | OTVOREN
+Javni natječaj za sponzoriranje programa i/ili manifestacija iz kategorije „Kultura i umjetnost“Javna ustaova Rezervat Lokrum27.10.2026. | Ostali davatelji | ZATVOREN
 Natječaj za sufinanciranje izobrazbe stručnih kadrova u sportu 2026.Sportska zajednica Grada Poreča20.10.2026. | Ostali davatelji | ZATVOREN
-Javni poziv za predlaganje projekata kulturne promidžbe, javne diplomacije i međunarodne prepoznatljivosti Republike HrvatskeMinistarstvo vanjskih i europskih poslova09.10.2026. | Tijela državne uprave | ZATVOREN
-Javni poziv za predlaganje Programa javnih potreba u kulturi Grada Belišća za 2027. godinuGrad Belišće08.10.2026. | Jedinice lokalne i područne (regionalne) samouprave | ZATVOREN
-Javni poziv za udruge, za financiranje programa/projekata u 2027. godini iz sredstava proračuna Općine KaptolOpćina Kaptol06.10.2026. | Jedinice lokalne i područne (regionalne) samouprave | ZATVOREN
-Dodatni natječaj za predlaganje programa javnih potreba u sportu Grada Našica u 2026. godiniSportska zajednica Grada Našica05.10.2026. | Ostali davatelji | ZATVOREN
-Javni poziv za prijavu za financiranje programa i projekata udruga koji djeluju na području Općine Jakšić za 2027. godinuOPĆINA JAKŠIĆ 02.10.2026. | Jedinice lokalne i područne (regionalne) samouprave | ZATVOREN
 « Prethodna
 1
 2
@@ -185,16 +185,16 @@ Otvoreni podaci o financiranju udruga | https://udruge.gov.hr/istaknute-teme/fin
 Godišnja Izvješća o financiranju projekata i programa organizacija civilnog društva | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/godisnja-izvjesca-o-financiranju-projekata-i-programa-organizacija-civilnog-drustva/4285
 Sufinanciranje | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/sufinanciranje/321
 Priručnik za primjenu Uredbe o financiranju uz obrasce | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/prirucnik-za-primjenu-uredbe-o-financiranju-uz-obrasce/2960
+Javni natječaj za predlaganje manifestacija u Gradu Crikvenici | https://udruge.gov.hr/natjecaji-5503/5503?nid=3282
+Javni natječaj za dodjelu financijskih sredstava udrugama u području tehničke kulture za 2027. godinu | https://udruge.gov.hr/natjecaji-5503/5503?nid=3502
+Javni natječaj: Zdravstvena i socijalno humanitarna zaštita– poticanje održivosti neprofitnog sektora i međusektorske suradnje u 2027. godini | https://udruge.gov.hr/natjecaji-5503/5503?nid=3500
+Javni natječaj: Osnaživanje civilnog društva– poticanje održivosti neprofitnog sektora i međusektorske suradnje u 2027. godini | https://udruge.gov.hr/natjecaji-5503/5503?nid=3499
+Javni natječaj za dodjelu financijskih sredstava udrugama u području kulture za 2027. godinu | https://udruge.gov.hr/natjecaji-5503/5503?nid=3498
 Javni natječaj za davanje na korištenje gradskih prostora udrugama i ostalim organizacijama civilnog društva | https://udruge.gov.hr/natjecaji-5503/5503?nid=3494
 Javni poziv za predlaganje javnih potreba Općine Mala Subotica za 2027. godinu | https://udruge.gov.hr/natjecaji-5503/5503?nid=3493
 Javni poziv za predlaganje javnih potreba u kulturi Općine Mala Subotica za 2027. godinu | https://udruge.gov.hr/natjecaji-5503/5503?nid=3492
 Javni natječaj za sponzoriranje programa i/ili manifestacija iz kategorije „Kultura i umjetnost“ | https://udruge.gov.hr/natjecaji-5503/5503?nid=3490
 Natječaj za sufinanciranje izobrazbe stručnih kadrova u sportu 2026. | https://udruge.gov.hr/natjecaji-5503/5503?nid=3489
-Javni poziv za predlaganje projekata kulturne promidžbe, javne diplomacije i međunarodne prepoznatljivosti Republike Hrvatske | https://udruge.gov.hr/natjecaji-5503/5503?nid=3486
-Javni poziv za predlaganje Programa javnih potreba u kulturi Grada Belišća za 2027. godinu | https://udruge.gov.hr/natjecaji-5503/5503?nid=3479
-Javni poziv za udruge, za financiranje programa/projekata u 2027. godini iz sredstava proračuna Općine Kaptol | https://udruge.gov.hr/natjecaji-5503/5503?nid=3488
-Dodatni natječaj za predlaganje programa javnih potreba u sportu Grada Našica u 2026. godini | https://udruge.gov.hr/natjecaji-5503/5503?nid=3480
-Javni poziv za prijavu za financiranje programa i projekata udruga koji djeluju na području Općine Jakšić za 2027. godinu | https://udruge.gov.hr/natjecaji-5503/5503?nid=3470
 1 | https://udruge.gov.hr/natjecaji-5503/5503?trazi=1&davatelj=&podrucje=&status=&datumod=&datumdo=&pojam=&page=1
 2 | https://udruge.gov.hr/natjecaji-5503/5503?trazi=1&davatelj=&podrucje=&status=&datumod=&datumdo=&pojam=&page=2
 3 | https://udruge.gov.hr/natjecaji-5503/5503?trazi=1&davatelj=&podrucje=&status=&datumod=&datumdo=&pojam=&page=3
