@@ -380,6 +380,42 @@
    ],
    "izvor": "https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721",
    "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "npoo-osnovne-skole-jednosmjenski-rad-grupa-1",
+   "podrucje": "teal",
+   "kratko": "NPOO – izgradnja i dogradnja osnovnih škola za jednu smjenu i cjelodnevnu školu (Grupa 1)",
+   "naziv": "Izgradnja, rekonstrukcija i opremanje osnovnih škola za potrebe jednosmjenskog rada i cjelodnevne škole – Grupa 1 (NPOO.C3.1.R1-I2.01)",
+   "iznos": "50.000 – 30.000.000 € po projektu; ukupno 1.622.773.604 €",
+   "financira": [
+    "izgradnja, dogradnja i rekonstrukcija osnovnih škola za prelazak u jednu smjenu i cjelodnevnu školu",
+    "opremanje (do 10 % potpore za radove), projektna dokumentacija, stručni nadzor"
+   ],
+   "izvor": "https://fondovieu.gov.hr/pozivi/113",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih – Nacionalni plan oporavka i otpornosti (NPOO)",
+   "rok": "2026-12-31",
+   "rok_tekst": "31. 12. 2026. u 23:59 (otvoreni poziv; prijave se obrađuju redom zaprimanja, poziv se obustavlja kad zatraženi iznos dosegne 120 % alokacije)",
+   "prijavitelji": "jedinice lokalne i područne (regionalne) samouprave kao osnivači osnovnih škola (i ministarstva); škola je partner",
+   "prijava": "elektronički u sustavu eNPOO (fondovieu.gov.hr); potrebna suglasnost MZOM-a na idejni ili glavni projekt",
+   "provjereno": "2026-12-01"
+  },
+  {
+   "slug": "npoo-skolske-sportske-dvorane-grupa-2",
+   "podrucje": "orange",
+   "kratko": "NPOO – izgradnja i opremanje školskih sportskih dvorana (Grupa 2)",
+   "naziv": "Izgradnja, rekonstrukcija i opremanje osnovnih škola za potrebe jednosmjenskog rada i cjelodnevne škole – Grupa 2: školske sportske dvorane (NPOO.C3.1.R1-I2.01)",
+   "iznos": "50.000 – 6.000.000 € po projektu; ukupno 200.877.596 €",
+   "financira": [
+    "izgradnja i opremanje školskih sportskih dvorana za jednosmjenske škole i cjelodnevnu školu",
+    "zajedničko korištenje dvorane za školu i lokalnu zajednicu donosi bodove"
+   ],
+   "izvor": "https://fondovieu.gov.hr/pozivi/114",
+   "davatelj": "Ministarstvo znanosti, obrazovanja i mladih – Nacionalni plan oporavka i otpornosti (NPOO)",
+   "rok": "2026-12-31",
+   "rok_tekst": "31. 12. 2026. u 23:59 (otvoreni poziv; prijave se obrađuju redom zaprimanja, poziv se obustavlja kad zatraženi iznos dosegne 120 % alokacije)",
+   "prijavitelji": "jedinice lokalne i područne (regionalne) samouprave kao osnivači osnovnih škola (i ministarstva); škola je partner",
+   "prijava": "elektronički u sustavu eNPOO (fondovieu.gov.hr); potrebna suglasnost MZOM-a na idejni ili glavni projekt",
+   "provjereno": "2026-12-01"
   }
  ]
 }

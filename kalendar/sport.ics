@@ -11,8 +11,50 @@ X-WR-TIMEZONE:Europe/Zagreb
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:npoo-skolske-sportske-dvorane-grupa-2-rok@projektnaklinika.enter.fit
+DTSTAMP:20261201T114531Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Rok do 23:59: NPOO – izgradnja i opremanje školskih sportskih dv
+ orana (Grupa 2)
+DESCRIPTION:Izgradnja\, rekonstrukcija i opremanje osnovnih škola za potre
+ be jednosmjenskog rada i cjelodnevne škole – Grupa 2: školske sportske
+  dvorane (NPOO.C3.1.R1-I2.01)\n\nDavatelj: Ministarstvo znanosti\, obrazov
+ anja i mladih – Nacionalni plan oporavka i otpornosti (NPOO)\nRok: 31. 1
+ 2. 2026. u 23:59 (otvoreni poziv\; prijave se obrađuju redom zaprimanja\,
+  poziv se obustavlja kad zatraženi iznos dosegne 120 % alokacije)\nIznos:
+  50.000 – 6.000.000 € po projektu\; ukupno 200.877.596 €\nTko se mo
+ že prijaviti: jedinice lokalne i područne (regionalne) samouprave kao os
+ nivači osnovnih škola (i ministarstva)\; škola je partner\n\nŠto se fi
+ nancira:\n– izgradnja i opremanje školskih sportskih dvorana za jednosm
+ jenske škole i cjelodnevnu školu\n– zajedničko korištenje dvorane za
+  školu i lokalnu zajednicu donosi bodove\n\nDetalji na Projektnoj klinici
+ : https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane-
+ grupa-2.html\nSlužbena objava: https://fondovieu.gov.hr/pozivi/114\n\nPom
+ oć s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.fit/
+ #kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 1. 12. 202
+ 6.
+URL:https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane
+ -grupa-2.html
+CATEGORIES:Sport
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Za 7 dana ističe rok: NPOO – izgradnja i opremanje školskih
+  sportskih dvorana (Grupa 2)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sutra ističe rok: NPOO – izgradnja i opremanje školskih spo
+ rtskih dvorana (Grupa 2)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:erasmus-2027-sport-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Rok do 17:00: Erasmus+ 2027 – sport: lokalna sportska događanja\

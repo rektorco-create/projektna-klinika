@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:mzom-esa-pecs-4-nacionalni-poziv-2026-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Rok: MZOM / ESA – 4. nacionalni PECS poziv (svemirski projekti\, 
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:esf-izvannastavne-aktivnosti-cjelodnevna-skola-ii-rok@projektnaklinika.
  enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Rok do 16:00: ESF+ – izvannastavne aktivnosti\, cjelodnevna škol
@@ -101,7 +101,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-obrazovanje-nacionalnih-manjina-2026-2027-rok@projektnaklinika.ent
  er.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Rok: MZOM – projekti poticanja obrazovanja nacionalnih manjina 20
@@ -152,7 +152,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:appf-natjecaj-srednje-skole-trgovinski-sporazumi-eu-rok@projektnaklinik
  a.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Rok: APPF – natječaj za srednje škole: trgovinski sporazumi EU-
@@ -194,7 +194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aem-medijska-pismenost-2027-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20261219
 SUMMARY:Rok do 12:00: AEM – projekti medijske pismenosti u 2027.
@@ -231,7 +231,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-pk-1-1-20-potporna-infrastruktura-studenti-istrazivaci-rok@projekt
  naklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Rok do 11:00: MZOM PK.1.1.20 – potporna infrastruktura za student
@@ -274,8 +274,50 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:npoo-osnovne-skole-jednosmjenski-rad-grupa-1-rok@projektnaklinika.enter
+ .fit
+DTSTAMP:20261201T114531Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Rok do 23:59: NPOO – izgradnja i dogradnja osnovnih škola za jed
+ nu smjenu i cjelodnevnu školu (Grupa 1)
+DESCRIPTION:Izgradnja\, rekonstrukcija i opremanje osnovnih škola za potre
+ be jednosmjenskog rada i cjelodnevne škole – Grupa 1 (NPOO.C3.1.R1-I2.0
+ 1)\n\nDavatelj: Ministarstvo znanosti\, obrazovanja i mladih – Nacionaln
+ i plan oporavka i otpornosti (NPOO)\nRok: 31. 12. 2026. u 23:59 (otvoreni 
+ poziv\; prijave se obrađuju redom zaprimanja\, poziv se obustavlja kad za
+ traženi iznos dosegne 120 % alokacije)\nIznos: 50.000 – 30.000.000 € 
+ po projektu\; ukupno 1.622.773.604 €\nTko se može prijaviti: jedinice l
+ okalne i područne (regionalne) samouprave kao osnivači osnovnih škola (
+ i ministarstva)\; škola je partner\n\nŠto se financira:\n– izgradnja\,
+  dogradnja i rekonstrukcija osnovnih škola za prelazak u jednu smjenu i c
+ jelodnevnu školu\n– opremanje (do 10 % potpore za radove)\, projektna d
+ okumentacija\, stručni nadzor\n\nDetalji na Projektnoj klinici: https://p
+ rojektnaklinika.enter.fit/pozivi/npoo-osnovne-skole-jednosmjenski-rad-grup
+ a-1.html\nSlužbena objava: https://fondovieu.gov.hr/pozivi/113\n\nPomoć 
+ s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.fit/#kon
+ takt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 1. 12. 2026.
+URL:https://projektnaklinika.enter.fit/pozivi/npoo-osnovne-skole-jednosmjen
+ ski-rad-grupa-1.html
+CATEGORIES:Odgoj i obrazovanje
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Za 7 dana ističe rok: NPOO – izgradnja i dogradnja osnovnih 
+ škola za jednu smjenu i cjelodnevnu školu (Grupa 1)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sutra ističe rok: NPOO – izgradnja i dogradnja osnovnih ško
+ la za jednu smjenu i cjelodnevnu školu (Grupa 1)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mdu-podrska-roditeljstvu-2027-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Rok do 15:30: MDU – projekti udruga za podršku roditeljstvu u 20
@@ -317,7 +359,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mzom-rch-2027-kulturna-bastina-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Rok do 14:00: MZOM / RCH 2027 – istraživanja kulturne baštine o
@@ -360,7 +402,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-prijevoz-studenti-s-invaliditetom-2026-2027-rok@projektnaklinika.e
  nter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Rok do 12:00: MZOM – potpora za prijevoz studenata s invaliditeto
@@ -401,7 +443,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-hrvatsko-madarski-projekti-2027-2029-rok@projektnaklinika.enter.fi
  t
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Rok: MZOM – hrvatsko-mađarski znanstveni projekti 2027.–2029.
@@ -444,7 +486,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-eui-poslijediplomske-stipendije-2027-rok@projektnaklinika.enter.fi
  t
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Rok: MZOM / EUI – četiri stipendije za doktorski studij na Europ
@@ -484,7 +526,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ampeu-stipendije-kina-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Rok: AMPEU / MZOM – stipendije NR Kine 2027./2028.
@@ -521,7 +563,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fulbright-specialist-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Rok: MZOM / Veleposlanstvo SAD-a – Fulbright Specialist 2027.–2
@@ -560,7 +602,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mzom-udzbenici-katalog-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Rok: MZOM – odobravanje udžbenika za šk. god. 2027./2028. (sred
@@ -600,7 +642,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-europska-diploma-eued-2027-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Rok: EACEA – Erasmus+ europska diploma (EUED): zajednički studij
@@ -640,7 +682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-2027-mobilnost-ka1-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Rok do 12:00: Erasmus+ 2027 – mobilnost (KA1): škole\, strukovno
@@ -685,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-2027-partnerstva-ka2-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Rok do 12:00: Erasmus+ 2027 – suradnička i mala partnerstva (KA2
@@ -729,7 +771,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ampeu-stipendije-rumunjska-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Rok: AMPEU / MZOM – stipendije Rumunjske 2027./2028. (studij\, lj
@@ -770,7 +812,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingo-kompetencije-nastavnika-mentora-strukovno-obrazovanje-rok@projekt
  naklinika.enter.fit
-DTSTAMP:20261201T113400Z
+DTSTAMP:20261201T114531Z
 DTSTART;VALUE=DATE:20280630
 DTEND;VALUE=DATE:20280701
 SUMMARY:Rok: MINGO – kompetencije nastavnika i mentora u strukovnim škol
