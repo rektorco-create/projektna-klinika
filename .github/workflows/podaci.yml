@@ -1,9 +1,10 @@
 name: Dnevna snimka davatelja i GoatCountera
 
-# Svako jutro prije jutarnjih zadataka (5:05 UTC = 6:05 zimi / 7:05 ljeti po zagrebačkom vremenu).
+# Svako jutro prije jutarnjih zadataka (2:07 UTC = 3:07 zimi / 4:07 ljeti po zagrebačkom vremenu).
+# GitHub zakazana pokretanja kasne i do 2 sata, zato rano – snimka mora biti gotova prije „Jutro 1/4“ (7:37).
 on:
   schedule:
-    - cron: "5 5 * * *"
+    - cron: "7 2 * * *"
   workflow_dispatch:
 
 permissions:
