@@ -19,4 +19,4 @@
 - Službena objava: https://fondovieu.gov.hr/pozivi/114
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane-grupa-2.html
 
-Podaci provjereni 1. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 2. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).

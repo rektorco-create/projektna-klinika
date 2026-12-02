@@ -18,4 +18,4 @@
 - Službena objava: https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-narodne-republike-kine-u-akademskoj-godini-2027-2028
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/ampeu-stipendije-kina-2027-2028.html
 
-Podaci provjereni 1. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 2. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
