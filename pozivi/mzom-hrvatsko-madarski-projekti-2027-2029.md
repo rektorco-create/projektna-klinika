@@ -18,4 +18,4 @@
 - Službena objava: https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-sufinanciranje-znanstveno-istrazivackih-projekata-u-sklopu-zajednicke-hrvatsko-madjarske-suradnje-u-trajanju-od-1-rujna-2027-do-31-kolovoza-2029-godine/8175
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/mzom-hrvatsko-madarski-projekti-2027-2029.html
 
-Podaci provjereni 2. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 3. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
