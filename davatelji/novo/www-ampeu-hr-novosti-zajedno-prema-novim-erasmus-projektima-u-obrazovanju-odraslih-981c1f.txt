@@ -1,8 +1,8 @@
-URL: https://www.ampeu.hr/novosti/medunarodna-iskustva-bez-prepreka-u-programu-erasmus
-Snimljeno: 2026-12-01T07:20:28+00:00
-Naslov: Međunarodna iskustva bez prepreka u programu Erasmus+ | Ampeu - Novost
+URL: https://www.ampeu.hr/novosti/zajedno-prema-novim-erasmus-projektima-u-obrazovanju-odraslih
+Snimljeno: 2026-12-03T00:21:24+00:00
+Naslov: Zajedno prema novim Erasmus+ projektima u obrazovanju odraslih | Ampeu - Novost
 
-Međunarodna iskustva bez prepreka u programu Erasmus+ | Ampeu - Novost
+Zajedno prema novim Erasmus+ projektima u obrazovanju odraslih | Ampeu - Novost
 Preskoči na sadržaj
 Toggle main menu visibility
 Programi
@@ -123,16 +123,16 @@ zadani font
 en
 Naslovnica
 Novosti
-Međunarodna iskustva bez prepreka u programu Erasmus+
-Sudjelovanje u međunarodnim obrazovnim iskustvima trebalo bi biti dostupno svima. No ipak, financijske, zdravstvene, geografske i druge okolnosti nekim osobama mogu otežati sudjelovanje. Kako bi uklonio takve prepreke, program Erasmus+ poseban naglasak stavlja na uključivanje i raznolikost. Kroz različite oblike potpore nastoji se osigurati da što više ljudi može sudjelovati u aktivnostima učenja, osposobljavanja, volontiranja i mobilnosti.
-Sudionicima koji se suočavaju s ekonomskim preprekama dostupna su dodatna financijska sredstva, a osobe s invaliditetom ili zdravstvenim poteškoćama mogu ostvariti potporu za troškove povezane sa svojim specifičnim potrebama.
-Koliko takva podrška može biti važna pokazuje iskustvo studentice Vite. Njezina je priča dio inkluzivnih aktivnosti kojima Agencija približava mogućnosti  Erasmus+. Tijekom mobilnosti se zbog zdravstvenog stanja povremeno vraćala u Hrvatsku radi terapija i liječenja. Zahvaljujući dostupnim mehanizmima potpore ostvarila je refundaciju dijela dodatnih putnih troškova, što joj je olakšalo nastavak mobilnosti. Slična iskustva istražite na stranici Europske komisije.
-Osim financijskih i zdravstvenih izazova, prepreke za sudjelovanje mogu biti i nedostatak iskustva s međunarodnim aktivnostima, nesigurnost zbog odlaska u novu sredinu, jezične barijere ili manjak informacija o dostupnim mogućnostima. Upravo zato organizacije koje provode Erasmus+ projekte sudionicima pružaju podršku, pripremu i informacije kako bi se lakše odlučili na sudjelovanje i uspješno uključili u aktivnosti.
-Uključivanje i raznolikost ne ostvaruju se samo kroz dodatnu potporu, već i informiranjem o mogućnostima koje program pruža. Agencija za mobilnost i programe Europske unije kroz informativne i inkluzivne aktivnosti nastoji približiti Erasmus+ osobama koje se zbog različitih okolnosti možda ne bi prepoznale kao potencijalni sudionici te pokazati da su međunarodne prilike dostupne svima.
-Jer Erasmus+ je za sve.
-Objavljeno: 30.11.2026.
+Zajedno prema novim Erasmus+ projektima u obrazovanju odraslih
+Kako bismo pružili podršku budućim prijaviteljima u pripremi Erasmus+ projekata i potaknuli njihovo uključivanje u međunarodnu suradnju, tijekom studenoga organizirali smo tri radionice za pripremu projektnih prijedloga u području obrazovanja odraslih u okviru Ključne aktivnosti 1 – Mobilnost u svrhu učenja za pojedince. Radionice smo održali u Slavonskom Brodu, Splitu te u Zagrebu, pri čemu smo zagrebačku radionicu organizirali u partnerstvu s Agencijom za strukovno obrazovanje i obrazovanje odraslih.
+Radionice, na kojima je sudjelovala ukupno 81 osoba, bile su namijenjene organizacijama koje se žele uključiti u program Erasmus+ i iskoristiti mogućnosti međunarodne mobilnosti polaznika i osoblja.
+Sudionici su se upoznali s mogućnostima programa Erasmus+ te uz podršku djelatnica Agencije i Erasmus+ ambasadorica i ambasadora radili na razradi projektnih ideja i pripremi projektnih prijedloga.
+Primjere dobre prakse predstavili su Ivana Artuković Župan (Muzej Brodskog Posavlja), Davor Špoljar  (Muzej grada Pregrade) i Miron Perić (Udruga Korablja), a mogućnosti Elektroničke platforme za obrazovanje odraslih (EPALE) predstavile su EPALE ambasadorice Andrea Maksimović, Lana Roje Miličević i Željka Ciler.
+Radionice su završile praktičnim smjernicama za ispunjavanje prijavnog obrasca, a  sudionici su pozvani da Agenciji dostave nacrte svojih projektnih prijedloga i iskoriste mogućnost individualnog savjetovanja s ciljem što kvalitetnije pripreme projektnih prijava.
+Sudionici na radionici u Splitu
+Objavljeno: 01.12.2026.
 /
-Zadnje ažurirano: 30.11.2026.
+Zadnje ažurirano: 01.12.2026.
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
 Pošalji e-poruku
@@ -190,7 +190,7 @@ Odbijam sve
 Prihvaćam sve
 
 == POVEZNICE ==
-Preskoči na sadržaj | https://www.ampeu.hr/novosti/medunarodna-iskustva-bez-prepreka-u-programu-erasmus
+Preskoči na sadržaj | https://www.ampeu.hr/novosti/zajedno-prema-novim-erasmus-projektima-u-obrazovanju-odraslih
 Programi | https://www.ampeu.hr/programi
 Erasmus+ | https://www.ampeu.hr/programi/erasmus
 Područja programa Erasmus+ | https://www.ampeu.hr/programi/erasmus/podrucja-programa-erasmus
@@ -291,7 +291,6 @@ Izjava o pristupačnosti | https://www.ampeu.hr/o-nama/izjava-o-pristupacnosti
 Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
 Naslovnica | https://www.ampeu.hr/
-Europske komisije. | https://erasmus-plus.ec.europa.eu/inclusion/support-for-individuals
 Preuzmi publikacije | https://www.ampeu.hr/publikacije
 Prijavi se na Vjesnik AMPEU-a | https://newsletteri.ampeu.hr/
 Frankopanska 26, zgrada Leksikografskog zavoda Miroslav Krleža, HR - 10000 Zagreb | https://maps.app.goo.gl/Pj5NBubxdGVVoJaB7

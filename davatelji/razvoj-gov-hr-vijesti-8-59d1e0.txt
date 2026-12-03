@@ -1,5 +1,5 @@
 URL: https://razvoj.gov.hr/vijesti/8
-Snimljeno: 2026-12-01T07:19:29+00:00
+Snimljeno: 2026-12-03T00:19:29+00:00
 Naslov: Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
 
 Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
@@ -28,7 +28,10 @@ Sve teme
 Društvo i zajednica EkonomijaEU fondoviFinancijeJednakost, prava i državljanstvoKaznena djela i zakonLokalna upravaMeđunarodna pomoć i razvoj Obrana i vojskaOdgoj i obrazovanjeOkolišPlaniranje i izgradnjaPoduzetništvo i obrtPotrošačka pravaProjekti i investicijePromet i vozilaRad i mirovineRegionalni razvojStambeno zbrinjavanjeTrgovina i investicijeVanjski i europski posloviZnanost i inovacije
 Od:
 Do:
-Pronađeno 3014 vijesti.
+Pronađeno 3017 vijesti.
+U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“ Ukupna vrijednost projekta je 12,6 milijuna eura, od čega bespovratna sredstva iznose 10,7 milijuna eura. 02.12.2026. | Pisane vijesti
+Ministrica Mikuš Žigman na konferenciji „Što nakon 2027.? Hrvatska između kohezije i konkurentnosti“Naglasak će biti na produktivnosti i konkurentnosti. 01.12.2026. | Pisane vijesti
+Ministrica Mikuš Žigman: "Europskog novca će biti, neće presušiti, na najbolji način ćemo ga iskoristiti"Za Hrvatsku je predložena nacionalna omotnica u iznosu od 16,8 milijardi eura. 01.12.2026. | Pisane vijesti
 Ministrica Mikuš Žigman sastala se s povjerenicom Dubravkom ŠuicomRazgovaralo se o povezanosti demografske politike i strategije prava na ostanak (Right to Stay). 27.11.2026. | Pisane vijesti
 Ministrica Mikuš Žigman primila predsjednika Sobranja Nj. E. Afrima GashijaNa sastanku je izražena potpora europskom putu Sjeverne Makedonije. 24.11.2026. | Pisane vijesti
 Ministrica Mikuš Žigman na sastanku Vijeća za opće poslove u sastavu ministara nadležnih za Kohezijsku politikuRaspravljalo se o oblikovanju pristupačnije i učinkovitije Kohezijske politike za programsko razdoblje 2028. - 2034. 23.11.2026. | Pisane vijesti
@@ -36,9 +39,6 @@ Potpisan ugovor za uređenje sportsko-obrazovne zone TrsatIz ITU mehanizma osigu
 Objava Poziva „Jačanje STEP strateških partnerstva za inovacije u procesu industrijske tranzicije“ ( IP.5.1.01)Ministarstvo regionalnoga razvoja i fondova Europske unije je dana 19. studenog 2026. godine objavilo Poziv na dostavu projektnih prijedloga „Jačanje STEP strateških partnerstva za inovacije u procesu industrijske tranzicije“ (IP.5.1.01).  19.11.2026. | Pisane vijesti
 Revitalizirana jedna trećina ukupne vrelovodne mreže u ZagrebuUloženo gotovo 50 milijuna eura iz ITU mehanizma. 11.11.2026. | Pisane vijesti
 Uručeni ugovori za modernizaciju i jačanje kapaciteta primarne i specijalističko-konzilijarne zdravstvene zaštite u Brodsko-posavskoj županijiUkupna vrijednost projekata je više od 2,4 milijuna eura, a ukupna bespovratna sredstva iznose više od 2 milijuna eura. 06.11.2026. | Pisane vijesti
-Uručen ugovor za poboljšanje vodnokomunalne infrastrukture na ViruProjekt je vrijedan gotovo 214 milijuna eura, a ukupna bespovratna sredstva iznose 120,55 milijuna eura. 05.11.2026. | Pisane vijesti
-Dodijeljeni ugovori iz Programa za unaprjeđenje infrastrukture na područjima naseljenim pripadnicima romske nacionalne manjineU 2026. će se financirati 21 infrastrukturni projekt u ukupnom iznosu od 1,24 milijuna eura.  05.11.2026. | Pisane vijesti
-NAJAVA: Konferencija „Centralizirani instrumenti i programi Europske unije“, 24.11.2026. u ZagrebuTema konferencije je sinergija decentraliziranih i centraliziranih izvora financiranja s pogledom prema novom Višegodišnjem financijskom okviru Europske unije 2028. - 2034.  05.11.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -87,6 +87,9 @@ Dokumenti | https://razvoj.gov.hr/dokumenti/10
 Pristup informacijama | https://razvoj.gov.hr/pristup-informacijama/16
 Istaknute teme | https://razvoj.gov.hr/istaknute-teme/11
 Kontakti | https://razvoj.gov.hr/kontakti-1880/1880
+U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“ | https://razvoj.gov.hr/vijesti/u-sklopu-proslave-dana-grada-urucen-ugovor-za-itu-projekt-gradska-knjiznica-osijek/6244
+Ministrica Mikuš Žigman na konferenciji „Što nakon 2027.? Hrvatska između kohezije i konkurentnosti“ | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-konferenciji-sto-nakon-2027-hrvatska-izmedju-kohezije-i-konkurentnosti/6243
+Ministrica Mikuš Žigman: "Europskog novca će biti, neće presušiti, na najbolji način ćemo ga iskoristiti" | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-europskog-novca-ce-biti-nece-presusiti-na-najbolji-nacin-cemo-ga-iskoristiti/6242
 Ministrica Mikuš Žigman sastala se s povjerenicom Dubravkom Šuicom | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-sastala-se-s-povjerenicom-dubravkom-suicom/6237
 Ministrica Mikuš Žigman primila predsjednika Sobranja Nj. E. Afrima Gashija | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-primila-predsjednika-sobranja-nj-e-afrima-gashija/6236
 Ministrica Mikuš Žigman na sastanku Vijeća za opće poslove u sastavu ministara nadležnih za Kohezijsku politiku | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-sastanku-vijeca-za-opce-poslove-u-sastavu-ministara-nadleznih-za-kohezijsku-politiku-6235/6235
@@ -94,9 +97,6 @@ Potpisan ugovor za uređenje sportsko-obrazovne zone Trsat | https://razvoj.gov.
 Objava Poziva „Jačanje STEP strateških partnerstva za inovacije u procesu industrijske tranzicije“ ( IP.5.1.01) | https://razvoj.gov.hr/vijesti/objava-poziva-jacanje-step-strateskih-partnerstva-za-inovacije-u-procesu-industrijske-tranzicije-ip-5-1-01/6234
 Revitalizirana jedna trećina ukupne vrelovodne mreže u Zagrebu | https://razvoj.gov.hr/vijesti/revitalizirana-jedna-trecina-ukupne-vrelovodne-mreze-u-zagrebu/6231
 Uručeni ugovori za modernizaciju i jačanje kapaciteta primarne i specijalističko-konzilijarne zdravstvene zaštite u Brodsko-posavskoj županiji | https://razvoj.gov.hr/vijesti/uruceni-ugovori-za-modernizaciju-i-jacanje-kapaciteta-primarne-i-specijalisticko-konzilijarne-zdravstvene-zastite-u-brodsko-posavskoj-zupaniji/6229
-Uručen ugovor za poboljšanje vodnokomunalne infrastrukture na Viru | https://razvoj.gov.hr/vijesti/urucen-ugovor-za-poboljsanje-vodnokomunalne-infrastrukture-na-viru/6230
-Dodijeljeni ugovori iz Programa za unaprjeđenje infrastrukture na područjima naseljenim pripadnicima romske nacionalne manjine | https://razvoj.gov.hr/vijesti/dodijeljeni-ugovori-iz-programa-za-unaprjedjenje-infrastrukture-na-podrucjima-naseljenim-pripadnicima-romske-nacionalne-manjine-6228/6228
-NAJAVA: Konferencija „Centralizirani instrumenti i programi Europske unije“, 24.11.2026. u Zagrebu | https://razvoj.gov.hr/vijesti/najava-konferencija-centralizirani-instrumenti-i-programi-europske-unije-24-11-2026-u-zagrebu/6227
 1 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

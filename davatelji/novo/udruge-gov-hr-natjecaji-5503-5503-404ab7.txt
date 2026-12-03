@@ -1,5 +1,5 @@
-URL: https://udruge.gov.hr/natjecaji-5503/5503?nid=3502
-Snimljeno: 2026-12-01T07:20:34+00:00
+URL: https://udruge.gov.hr/natjecaji-5503/5503?nid=3503
+Snimljeno: 2026-12-03T00:21:30+00:00
 Naslov: Ured za udruge - Natječaji
 
 Ured za udruge - Natječaji
@@ -95,27 +95,34 @@ Zatvoreni
 Od:
 Do:
 Institucija:
-Grad Vukovar
+Ministarstvo demografije i useljeništva
 Razina institucije:
-Jedinice lokalne i područne (regionalne) samouprave
+Tijela državne uprave
 Područje provedbe aktivnosti (županija):
-Vukovarsko-srijemska
+Područje cijele Hrvatske
 Naziv objavljenog natječaja/poziva:
-Javni natječaj za dodjelu financijskih sredstava udrugama u području tehničke kulture za 2027. godinu
+Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini“
 Datum objave natječaja/poziva:
-23.11.2026.
+30.11.2026.
 Datum zatvaranja natječaja/poziva:
-23.12.2026.
+8.1.2027.
 Ukupni iznos raspoloživih sredstava:
-20.000,00 €
+1.200.000,00 €
 Najniži iznos sredstava za financiranje programa/projekta:
-900,00 €
+6.000,00 €
 Najviši iznos sredstava za financiranje programa/projekta:
-15.000,00 €
-Okvirni broj programa/projekta:
-5
+20.000,00 €
 Poveznica na objavljeni natječaj/poziv:
 Poveznica
+Aplikacijski sustav za podnošenje prijava:
+Poveznica
+Napomena:
+Projekt mora trajati najmanje 6, a najviše 12 mjeseci.
+Na Poziv se mogu prijaviti organizacije civilnog društva čija područja djelovanja uključuju aktivnosti predviđene Pozivom: udruge, zaklade, vjerske zajednice i pravne osobe Katoličke crkve. Partneri na projektima mogu biti:
+organizacije civilnog društva, uključujući socijalne partnere (sindikate i udruge poslodavaca)
+jedinice lokalne i područne (regionalne) samouprave
+javne ustanove čija područja djelovanja uključuju aktivnosti predviđene Pozivom
+Projektni prijedlozi podnose se isključivo elektronički, putem aplikacijskog sustava
 Središnji državni portal
 O Središnjem državnom portalu
 e-Građani
@@ -141,7 +148,7 @@ Povratak na vrh
 Copyright © 2026 Ured za udruge. Uvjeti korištenja.   Izjava o pristupačnosti
 
 == POVEZNICE ==
-Preskoči na glavni sadržaj | https://udruge.gov.hr/natjecaji-5503/5503?nid=3502
+Preskoči na glavni sadržaj | https://udruge.gov.hr/natjecaji-5503/5503?nid=3503
 English | https://udruge.gov.hr/en
 A | https://udruge.gov.hr/natjecaji-5503/5503?big=0
 A | https://udruge.gov.hr/natjecaji-5503/5503?big=1
@@ -183,7 +190,8 @@ Otvoreni podaci o financiranju udruga | https://udruge.gov.hr/istaknute-teme/fin
 Godišnja Izvješća o financiranju projekata i programa organizacija civilnog društva | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/godisnja-izvjesca-o-financiranju-projekata-i-programa-organizacija-civilnog-drustva/4285
 Sufinanciranje | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/sufinanciranje/321
 Priručnik za primjenu Uredbe o financiranju uz obrasce | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/prirucnik-za-primjenu-uredbe-o-financiranju-uz-obrasce/2960
-Poveznica | https://www.vukovar.hr/financiranje-udruga/19616-javni-natjecaj-za-dodjelu-financijskih-sredstava-udrugama-u-podrucju-tehnicke-kulture-za-2026-godinu
+Poveznica | https://mdu.gov.hr/vijesti-4693/1-2-milijuna-eura-za-projekte-udruga-koje-podrzavaju-roditelje/7722
+Poveznica | https://eprijave-mindu.gov.hr/Prijava/Index
 O Središnjem državnom portalu | https://vlada.gov.hr/sredisnji-drzavni-portal/203
 e-Građani | https://vlada.gov.hr/?id=11545
 e-Savjetovanja | https://savjetovanja.gov.hr/

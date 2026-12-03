@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/natjecaji
-Snimljeno: 2026-12-01T07:19:32+00:00
+Snimljeno: 2026-12-03T00:19:32+00:00
 Naslov: Ampeu | Agencija za mobilnost i programe Europske Unije - Natječaji
 
 Ampeu | Agencija za mobilnost i programe Europske Unije - Natječaji
@@ -137,10 +137,6 @@ CEEPUS
 25.11.2024.
 Poziv za vanjske stručnjake za ocjenjivanje projektnih prijedloga mreža visokih učilišta u okviru programa CEEPUS za razdoblje od 2025. do 2032. godine
 Rok: 31.12.2030.
-Visoko obrazovanje
-28.02.2022.
-Objavljen natječaj za Erasmus povelju u visokom obrazovanju (ECHE) 2022.
-VIŠE ROKOVA
 Bilateralni program akademske mobilnosti
 02.11.2026.
 Program „Fulbright Specialist“ u 2027. i 2028. godini
@@ -152,10 +148,6 @@ Rok: 29.01.2027.
 23.11.2026.
 Javni natječaj za zapošljavanje - studeni 2026.
 Rok: 07.12.2026.
-Bilateralni program akademske mobilnosti
-24.08.2026.
-Natječaj za stipendije Slobodne Države Bavarske za diplomske i poslijediplomske studije u akademskoj godini 2027./2028.
-Rok: 01.12.2026.
 Zatvoreni natječaji
 Erasmus+
 14.11.2025.
@@ -215,24 +207,24 @@ Strukovno obrazovanje i osposobljavanje
 Poziv na prijavu za sudjelovanje na online TCA seminaru “LEAGUE OF SKILLS”
 ROK JE PROŠAO
 Bilateralni program akademske mobilnosti
+24.08.2026.
+Natječaj za stipendije Slobodne Države Bavarske za diplomske i poslijediplomske studije u akademskoj godini 2027./2028.
+ROK JE PROŠAO
+Visoko obrazovanje
+28.02.2022.
+Objavljen natječaj za Erasmus povelju u visokom obrazovanju (ECHE) 2022.
+ROK JE PROŠAO
+Bilateralni program akademske mobilnosti
 28.08.2026.
 Natječaj za stipendije Švicarske Konfederacije u akademskoj godini 2027./2028.
-ROK JE PROŠAO
-CEEPUS
-08.10.2026.
-Otvoren je natječaj za mrežne mobilnosti u CEEPUS-u u ljetnom semestru akademske godine 2026./2027.
 ROK JE PROŠAO
 CEEPUS
 09.10.2026.
 Natječaj CEEPUS freemover stipendije u ljetnom semestru ak. god. 2026./2027.
 ROK JE PROŠAO
-Bilateralni program akademske mobilnosti
-05.10.2026.
-Natječaj za stipendije Nacionalnoga stipendijskog programa Slovačke Republike u akademskoj godini 2026./2027. - ljetni semestar
-ROK JE PROŠAO
-Bilateralni program akademske mobilnosti
-24.08.2026.
-Javni poziv na prijavu za mjesto gostujućeg profesora na Sveučilištu Alberta u Edmontonu u akademskoj godini 2027./2028.
+CEEPUS
+08.10.2026.
+Otvoren je natječaj za mrežne mobilnosti u CEEPUS-u u ljetnom semestru akademske godine 2026./2027.
 ROK JE PROŠAO
 12345678
 Trebaš pomoć?
@@ -396,11 +388,9 @@ DOZNAJ VIŠE | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-
 Erasmus+ 23.11.2026. Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu VIŠE ROKOVA | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu
 Bilateralni program akademske mobilnosti 01.12.2026. Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028. Rok: 23.04.2027. | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-2028
 CEEPUS 25.11.2024. Poziv za vanjske stručnjake za ocjenjivanje projektnih prijedloga mreža visokih učilišta u okviru programa CEEPUS za razdoblje od 2025. do 2032. godine Rok: 31.12.2030. | https://www.ampeu.hr/natjecaji/poziv-za-vanjske-strucnjake-za-ocjenjivanje-projektnih-prijedloga-mreza-visokih-ucilista-u-okviru-programa-ceepus-za-razdoblje-od-2025-do-2032-godine
-Visoko obrazovanje 28.02.2022. Objavljen natječaj za Erasmus povelju u visokom obrazovanju (ECHE) 2022. VIŠE ROKOVA | https://www.ampeu.hr/natjecaji/objavljen-natjecaj-za-erasmus-povelju-u-visokom-obrazovanju-eche-2022
 Bilateralni program akademske mobilnosti 02.11.2026. Program „Fulbright Specialist“ u 2027. i 2028. godini Rok: 31.01.2027. | https://www.ampeu.hr/natjecaji/program-fulbright-specialist-u-2027-i-2028-godini
 Bilateralni program akademske mobilnosti 06.11.2026. Natječaj za stipendije Narodne Republike Kine u akademskoj godini 2027./2028. Rok: 29.01.2027. | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-narodne-republike-kine-u-akademskoj-godini-2027-2028
 23.11.2026. Javni natječaj za zapošljavanje - studeni 2026. Rok: 07.12.2026. | https://www.ampeu.hr/natjecaji/javni-natjecaj-za-zaposljavanje-studeni-2026
-Bilateralni program akademske mobilnosti 24.08.2026. Natječaj za stipendije Slobodne Države Bavarske za diplomske i poslijediplomske studije u akademskoj godini 2027./2028. Rok: 01.12.2026. | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-slobodne-drzave-bavarske-za-diplomske-i-poslijediplomske-studije-u-akademskoj-godini-2027-2028
 Erasmus+ 14.11.2025. Poziv na podnošenje prijedloga za program Erasmus+ za 2026. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2026-godinu
 17.04.2026. Javni natječaj za zapošljavanje - travanj 2026. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/javni-natjecaj-za-zaposljavanje-travanj-2026
 Područja programa Erasmus+ 26.11.2024. Poziv na podnošenje prijedloga za program Erasmus+ za 2025. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2025-godinu
@@ -416,11 +406,11 @@ eTwinning 28.07.2022. Poziv na dostavu prijava za sudjelovanje na eTwinningovoj 
 Aktivnosti suradnje i osposobljavanja (TCA) 07.06.2022. Poziv na prijavu za sudjelovanje na TCA kontaktnom seminaru na Cipru ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-prijavu-za-sudjelovanje-na-tca-kontaktnom-seminaru-na-cipru
 08.04.2022. Javni natječaj za imenovanje ravnatelja Agencije za mobilnost i programe Europske unije ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/javni-natjecaj-za-imenovanje-ravnatelja-agencije-za-mobilnost-i-programe-europske-unije
 Strukovno obrazovanje i osposobljavanje 25.11.2021. Poziv na prijavu za sudjelovanje na online TCA seminaru “LEAGUE OF SKILLS” ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-prijavu-za-sudjelovanje-na-online-tca-seminaru-league-of-skills
+Bilateralni program akademske mobilnosti 24.08.2026. Natječaj za stipendije Slobodne Države Bavarske za diplomske i poslijediplomske studije u akademskoj godini 2027./2028. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-slobodne-drzave-bavarske-za-diplomske-i-poslijediplomske-studije-u-akademskoj-godini-2027-2028
+Visoko obrazovanje 28.02.2022. Objavljen natječaj za Erasmus povelju u visokom obrazovanju (ECHE) 2022. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/objavljen-natjecaj-za-erasmus-povelju-u-visokom-obrazovanju-eche-2022
 Bilateralni program akademske mobilnosti 28.08.2026. Natječaj za stipendije Švicarske Konfederacije u akademskoj godini 2027./2028. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-svicarske-konfederacije-u-akademskoj-godini-2027-2028
-CEEPUS 08.10.2026. Otvoren je natječaj za mrežne mobilnosti u CEEPUS-u u ljetnom semestru akademske godine 2026./2027. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/otvoren-je-natjecaj-za-mrezne-mobilnosti-u-ceepus-u-u-ljetnom-semestru-akademske-godine-2026-2027
 CEEPUS 09.10.2026. Natječaj CEEPUS freemover stipendije u ljetnom semestru ak. god. 2026./2027. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/natjecaj-ceepus-freemover-stipendije-u-ljetnom-semestru-ak-god-2026-2027
-Bilateralni program akademske mobilnosti 05.10.2026. Natječaj za stipendije Nacionalnoga stipendijskog programa Slovačke Republike u akademskoj godini 2026./2027. - ljetni semestar ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-nacionalnoga-stipendijskog-programa-slovacke-republike-u-akademskoj-godini-2026-2027-ljetni-semestar
-Bilateralni program akademske mobilnosti 24.08.2026. Javni poziv na prijavu za mjesto gostujućeg profesora na Sveučilištu Alberta u Edmontonu u akademskoj godini 2027./2028. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/javni-poziv-na-prijavu-za-mjesto-gostujuceg-profesora-na-sveucilistu-alberta-u-edmontonu-u-akademskoj-godini-2027-2028
+CEEPUS 08.10.2026. Otvoren je natječaj za mrežne mobilnosti u CEEPUS-u u ljetnom semestru akademske godine 2026./2027. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/otvoren-je-natjecaj-za-mrezne-mobilnosti-u-ceepus-u-u-ljetnom-semestru-akademske-godine-2026-2027
 1 | https://www.ampeu.hr/natjecaji
 2 | https://www.ampeu.hr/natjecaji?page=1
 3 | https://www.ampeu.hr/natjecaji?page=2

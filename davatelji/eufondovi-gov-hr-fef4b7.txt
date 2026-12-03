@@ -1,5 +1,5 @@
 URL: https://eufondovi.gov.hr/
-Snimljeno: 2026-12-01T07:17:52+00:00
+Snimljeno: 2026-12-03T00:18:02+00:00
 Naslov: EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
 
 EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
@@ -60,6 +60,9 @@ e-Savjetovanja
 Ulaz u sustav
 Arhiva 2014.-2020.
 Vijesti
+CARNET predstavio rezultate projekta e-Sveučilišta vrijednog 84 milijuna eura: nova digitalna infrastruktura na 103 visoka učilišta
+02.12.2026.
+Modernizacija mrežne infrastrukture, opremanje visokih učilišta, razvoj digitalnih usluga i kompetencija te jačanje kibernetičke sigurnosti stvaraju temelje za daljnji razvoj…
 Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu
 28.11.2026.
 Europska komisija objavila je 18. studenoga 2026. Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu, s proračunom većim…
@@ -75,9 +78,6 @@ Dana 9. studenoga 2026. godine Ministarstvo rada, mirovinskoga sustava, obitelji
 Donesena 6. Odluka o financiranju u okviru Poziva “Uključivanje djece i mladih u riziku od socijalne isključenosti u sport”
 25.11.2026.
 Dana 23. studenog 2026. godine Ministarstvo turizma i sporta, kao Posredničko tijelo razine 1 Programa “Učinkoviti ljudski potencijali 2021.-2027.” donijelo…
-VAŽNO! Treća Odluka o financiranju u okviru otvorenog privremenog Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“
-25.11.2026.
-Dana 24. studenoga 2026. Ministarstvo kulture i medija, kao Posredničko tijelo razine 1 u postupku odabira projekata u okviru otvorenog…
 Pozivi na dodjelu bespovratnih sredstava
 <br />
 Svi pozivi
@@ -141,12 +141,12 @@ Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr/
 Nabave | https://eufondovi.gov.hr/nabave/
 e-Savjetovanja | https://eufondovi.gov.hr/e-savjetovanja/
 Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr
+CARNET predstavio rezultate projekta e-Sveučilišta vrijednog 84 milijuna eura: nova digitalna infrastruktura na 103 visoka učilišta | https://eufondovi.gov.hr/carnet-predstavio-rezultate-projekta-e-sveucilista-vrijednog-84-milijuna-eura-nova-digitalna-infrastruktura-na-103-visoka-ucilista/
 Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu | https://eufondovi.gov.hr/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu/
 VAŽNO! IV. izmjene i dopune natječajne dokumentacije u okviru Poziva “ Prevencija diskriminacije i pružanje potpore žrtvama diskriminacije“ | https://eufondovi.gov.hr/vazno-iv-izmjene-i-dopune-natjecajne-dokumentacije-u-okviru-poziva-prevencija-diskriminacije-i-pruzanje-potpore-zrtvama-diskriminacije/
 Održana konferencija „Centralizirani instrumenti i programi Europske unije“ | https://eufondovi.gov.hr/odrzana-konferencija-centralizirani-instrumenti-i-programi-europske-unije/
 Odluka o financiranju u okviru Poziva „Širenje mreže socijalnih usluga u zajednici“ | https://eufondovi.gov.hr/odluka-o-financiranju-u-okviru-poziva-sirenje-mreze-socijalnih-usluga-u-zajednici-2/
 Donesena 6. Odluka o financiranju u okviru Poziva “Uključivanje djece i mladih u riziku od socijalne isključenosti u sport” | https://eufondovi.gov.hr/donesena-6-odluka-o-financiranju-u-okviru-poziva-ukljucivanje-djece-i-mladih-u-riziku-od-socijalne-iskljucenosti-u-sport/
-VAŽNO! Treća Odluka o financiranju u okviru otvorenog privremenog Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“ | https://eufondovi.gov.hr/vazno-treca-odluka-o-financiranju/
 Pozivi na dodjelu bespovratnih sredstava | https://eufondovi.gov.hr/pozivi/
 Svi pozivi | https://eufondovi.gov.hr/pozivi/
 ITU – Integrirana teritorijalna ulaganja | https://eufondovi.gov.hr/itu-integrirana-teritorijalna-ulaganja/

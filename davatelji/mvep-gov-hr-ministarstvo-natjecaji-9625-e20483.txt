@@ -1,5 +1,5 @@
 URL: https://mvep.gov.hr/ministarstvo/natjecaji/9625
-Snimljeno: 2026-12-01T07:18:55+00:00
+Snimljeno: 2026-12-03T00:18:56+00:00
 Naslov: Ministarstvo vanjskih i europskih poslova RH - Natječaji
 
 Ministarstvo vanjskih i europskih poslova RH - Natječaji
@@ -47,6 +47,11 @@ Natječaji za nacionalne stručnjake (SNE) u EK i drugim institucijama EU
 Arhiva natječaja
 Vodič za hrvatske državljane o radu u EU
 Natječaji
+1. prosina 2026. - 6. javni poziv za financiranje projekata međunarodne razvojno-humanitarne suradnje organizacija civilnog društva
+- Odluka
+- Tekst Javnog poziva
+- Upute za prijavitelje
+- Obrasci
 9. listopada 2026. - Javni poziv za predlaganje projekata kulturne promidžbe, javne diplomacije i međunarodne prepoznatljivosti Republike Hrvatske
 - rok za slanje prijava je do 9. studenoga 2026.
 - Upute za prijavitelje
@@ -1123,6 +1128,10 @@ Natječaji EU i međunarodnih organizacija | https://mvep.gov.hr/ministarstvo/na
 Natječaji za nacionalne stručnjake (SNE) u EK i drugim institucijama EU | https://mvep.gov.hr/ministarstvo/natjecaji/natjecaji-za-nacionalne-strucnjake-sne-u-ek-i-drugim-institucijama-eu/9628
 Arhiva natječaja | https://mvep.gov.hr/ministarstvo/natjecaji/arhiva-natjecaja/9631
 Vodič za hrvatske državljane o radu u EU | https://mvep.gov.hr/ministarstvo/natjecaji/vodic-za-hrvatske-drzavljane-o-radu-u-eu/53040
+Odluka | https://mvep.gov.hr/UserDocsImages/2026/datoteke/Odluka MVEP o raspisivanju 6. javnog poziva.pdf
+Tekst Javnog poziva | https://mvep.gov.hr/UserDocsImages/2026/datoteke/Tekst 6. Javnog poziva za financiranje projekata međunarodne razvojno-humanitarne suradnje.docx
+Upute za prijavitelje | https://mvep.gov.hr/UserDocsImages/2026/datoteke/UPUTE ZA PRIJAVITELJE 2026 JP OCD.docx
+Obrasci | https://mvep.gov.hr/UserDocsImages/2026/datoteke/6._javni_poziv.zip
 Javni poziv za predlaganje projekata kulturne promidžbe, javne diplomacije i međunarodne prepoznatljivosti Republike Hrvatske | https://mvep.gov.hr/UserDocsImages/2026/datoteke/9.10. -Tekst Javnog poziva 2027.pdf
 Upute za prijavitelje | https://mvep.gov.hr/UserDocsImages/2026/datoteke/9.10. - Upute za prijavitelje 2027.pdf
 Obrazac Prijavnice s detaljnim opisom projekta | https://mvep.gov.hr/UserDocsImages/2026/datoteke/9.10. - FINAL - Obrazac Prijavnice s detaljnim opisom 2027_.docx

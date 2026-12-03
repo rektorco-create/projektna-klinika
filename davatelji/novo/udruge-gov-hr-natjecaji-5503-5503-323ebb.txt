@@ -1,5 +1,5 @@
-URL: https://udruge.gov.hr/natjecaji-5503/5503?nid=3500
-Snimljeno: 2026-12-01T07:20:36+00:00
+URL: https://udruge.gov.hr/natjecaji-5503/5503?nid=3504
+Snimljeno: 2026-12-03T00:21:27+00:00
 Naslov: Ured za udruge - Natječaji
 
 Ured za udruge - Natječaji
@@ -95,25 +95,15 @@ Zatvoreni
 Od:
 Do:
 Institucija:
-Grad Vukovar
+Grad Omiš
 Razina institucije:
 Jedinice lokalne i područne (regionalne) samouprave
-Područje provedbe aktivnosti (županija):
-Vukovarsko-srijemska
 Naziv objavljenog natječaja/poziva:
-Javni natječaj: Zdravstvena i socijalno humanitarna zaštita– poticanje održivosti neprofitnog sektora i međusektorske suradnje u 2027. godini
+Javni natječaj za dodjelu prostora na području Grada Omiša na korištenje udrugama
 Datum objave natječaja/poziva:
-23.11.2026.
+2.12.2026.
 Datum zatvaranja natječaja/poziva:
-23.12.2026.
-Ukupni iznos raspoloživih sredstava:
-90.000,00 €
-Najniži iznos sredstava za financiranje programa/projekta:
-800,00 €
-Najviši iznos sredstava za financiranje programa/projekta:
-20.000,00 €
-Okvirni broj programa/projekta:
-20
+4.1.2027.
 Poveznica na objavljeni natječaj/poziv:
 Poveznica
 Središnji državni portal
@@ -141,7 +131,7 @@ Povratak na vrh
 Copyright © 2026 Ured za udruge. Uvjeti korištenja.   Izjava o pristupačnosti
 
 == POVEZNICE ==
-Preskoči na glavni sadržaj | https://udruge.gov.hr/natjecaji-5503/5503?nid=3500
+Preskoči na glavni sadržaj | https://udruge.gov.hr/natjecaji-5503/5503?nid=3504
 English | https://udruge.gov.hr/en
 A | https://udruge.gov.hr/natjecaji-5503/5503?big=0
 A | https://udruge.gov.hr/natjecaji-5503/5503?big=1
@@ -183,7 +173,7 @@ Otvoreni podaci o financiranju udruga | https://udruge.gov.hr/istaknute-teme/fin
 Godišnja Izvješća o financiranju projekata i programa organizacija civilnog društva | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/godisnja-izvjesca-o-financiranju-projekata-i-programa-organizacija-civilnog-drustva/4285
 Sufinanciranje | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/sufinanciranje/321
 Priručnik za primjenu Uredbe o financiranju uz obrasce | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/prirucnik-za-primjenu-uredbe-o-financiranju-uz-obrasce/2960
-Poveznica | https://www.vukovar.hr/financiranje-udruga/19617-javni-natjecaj-zdravstvena-i-socijalno-humanitarna-zastita-poticanje-odrzivosti-neprofitnog-sektora-i-medusektorske-suradnje-u-2026-godini
+Poveznica | https://udruge.gov.hr/UserDocsImages/www.omis.hr
 O Središnjem državnom portalu | https://vlada.gov.hr/sredisnji-drzavni-portal/203
 e-Građani | https://vlada.gov.hr/?id=11545
 e-Savjetovanja | https://savjetovanja.gov.hr/

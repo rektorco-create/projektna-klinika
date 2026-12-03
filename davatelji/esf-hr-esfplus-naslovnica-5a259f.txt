@@ -1,5 +1,5 @@
 URL: https://esf.hr/esfplus/naslovnica/
-Snimljeno: 2026-12-01T07:18:02+00:00
+Snimljeno: 2026-12-03T00:18:11+00:00
 Naslov: NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
 
 NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
@@ -59,7 +59,7 @@ Posebna se važnost pridaje projektima koje doprinose višoj razini zapošljivos
 Projekti
 Obrazovanje i cjeloživotno učenje
 Ciljevi prioriteta iz područja obrazovanja usmjereni su na  unapređenje kvalitete cjelokupnoga sustava odgoja i obrazovanja i znanosti, kao i poboljšanje njegove učinkovitosti te usklađenosti s potrebama na tržištu rada.
-1 otvoren natječaj
+Natječaji
 Projekti
 Posljednja novost
 26. studenoga 2026.
@@ -232,7 +232,7 @@ Projekti | https://esf.hr/esfplus/projekti/
 Socijalno uključivanje | https://esf.hr/esfplus/socijalno-ukljucivanje/
 2 otvorena natječaja | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
 Obrazovanje i cjeloživotno učenje | https://esf.hr/esfplus/obrazovanje/
-1 otvoren natječaj | https://esf.hr/esfplus/natjecaji/obrazovanje/
+Natječaji | https://esf.hr/esfplus/natjecaji/obrazovanje/
 VAŽNO! IV. izmjene i dopune natječajne dokumentacije u okviru Poziva “ Prevencija diskriminacije i pružanje potpore žrtvama diskriminacije“ | https://esf.hr/esfplus/vazno-iv-izmjene-i-dopune-natjecajne-dokumentacije-u-okviru-poziva-prevencija-diskriminacije-i-pruzanje-potpore-zrtvama-diskriminacije/
 Donesena 6. Odluka o financiranju u okviru Poziva “Uključivanje djece i mladih u riziku od socijalne isključenosti u sport” | https://esf.hr/esfplus/donesena-6-odluka-o-financiranju-u-okviru-poziva-ukljucivanje-djece-i-mladih-u-riziku-od-socijalne-iskljucenosti-u-sport/
 VAŽNO! Treća Odluka o financiranju | https://esf.hr/esfplus/vazno-treca-odluka-o-financiranju/
