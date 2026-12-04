@@ -58,12 +58,12 @@ IZVORI = {
     "sdz-trilj": ["https://trilj.hr/javni-natjecaji/"],
     "sdz-vrgorac": ["https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji"],
     "sdz-supetar": ["https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/"],
-    "sdz-hvar": ["https://www.hvar.hr/"],
+    "sdz-hvar": ["http://www.hvar.hr/"],  # https ima nepotpun lanac certifikata
     "sdz-podstrana": ["https://www.podstrana.hr/category/oglasi-i-javni-pozivi/", "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/"],
     "sdz-klis": ["https://www.klis.hr/natjecaji/"],
     "sdz-dugi-rat": ["https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/"],
     "sdz-dugopolje": ["https://dugopolje.hr/novosti_categories/natjecaj/", "https://dugopolje.hr/obavijesti/"],
-    "sdz-seget": ["https://seget.hr/"],
+    "sdz-seget": ["https://www.opcinaseget.hr/"],  # seget.hr nije općinska stranica
     "sdz-marina": ["https://www.marina.hr/"],
 }
 # Podstranice koje su vjerojatno objave (ne izbornici, slike ni datoteke)
