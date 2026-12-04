@@ -164,8 +164,11 @@ def davatelji():
     vidjene = json.load(open(vp, encoding="utf-8")) if os.path.exists(vp) else {}
     prvi_put = not vidjene
     stanje, kandidati = {"pokrenuto": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "izvori": {}, "nove_podstranice": []}, []
+    poznati_izvori = {v.get("izvor") for v in vidjene.values()}
     for izvor, urlovi in IZVORI.items():
         stanje["izvori"][izvor] = []
+        # Novododani izvor: prvo snimanje samo bilježi poveznice (inače bi sve bile „nove“ i potisnule stvarne novosti)
+        novi_izvor = izvor not in poznati_izvori
         for url in urlovi:
             z, pov = snimi(url, os.path.join(d, oznaka(url) + ".txt"))
             stanje["izvori"][izvor].append(z)
@@ -175,7 +178,7 @@ def davatelji():
                     continue
                 vidjene[h] = {"tekst": t[:200], "izvor": izvor, "prvi_put": datetime.date.today().isoformat()}
                 ista = urllib.parse.urlsplit(h).netloc.replace("www.", "") == dom
-                if not prvi_put and ista and not PRESKOCI.search(h) and len(t) >= 15:
+                if not prvi_put and not novi_izvor and ista and not PRESKOCI.search(h) and len(t) >= 15:
                     kandidati.append((izvor, t, h))
             time.sleep(2)
     for izvor, t, h in kandidati[:MAX_NOVIH]:
