@@ -39,6 +39,9 @@ IZVORI = {
     "min-kulture": ["https://min-kulture.gov.hr/natjecaji-16274/javni-pozivi-404/404"],
     "asoo": ["https://www.asoo.hr/"],
     "aem": ["https://aem.hr/"],
+    # HAMAG-BICRO – potpore za poduzeća (MSP); prilike za usluge Rektor PR, ne za newsletter
+    "hamagbicro": ["https://hamagbicro.hr/otvoreni-natjecaji/", "https://hamagbicro.hr/vijesti-i-najave/",
+                   "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/"],
 }
 # Podstranice koje su vjerojatno objave (ne izbornici, slike ni datoteke)
 PRESKOCI = re.compile(r"\.(jpe?g|png|gif|svg|webp|css|js|ico|zip|docx?|xlsx?|pptx?)(\?|$)|/(tag|category|author|feed|wp-json|wp-login)/|mailto:|tel:|javascript:", re.I)
