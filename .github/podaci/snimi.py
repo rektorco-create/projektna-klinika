@@ -42,6 +42,29 @@ IZVORI = {
     # HAMAG-BICRO – potpore za poduzeća (MSP); prilike za usluge Rektor PR, ne za newsletter
     "hamagbicro": ["https://hamagbicro.hr/otvoreni-natjecaji/", "https://hamagbicro.hr/vijesti-i-najave/",
                    "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/"],
+    # Lokalni izvori – pilot Splitsko-dalmatinska županija (popis i ocjena: Projects pracenje/izvori-sdz.md)
+    "sdz-zupanija": ["https://www.dalmacija.hr/natjecaji/aktualni-natjecaji", "https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati"],
+    "sdz-zajednica-sportova": ["https://sport-sdz.hr/", "https://sport-sdz.hr/natjecaji/"],
+    "sdz-tz-zupanije": ["https://www.dalmatia.hr/"],
+    "sdz-split": ["https://split.hr/natjecaji-i-oglasi"],
+    "sdz-tz-split": ["https://visitsplit.com/hr/3522/natjecaji-i-odluke"],
+    "sdz-kastela": ["https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/"],
+    "sdz-solin": ["https://www.solin.hr/natjecaji/"],
+    "sdz-trogir": ["https://trogir.hr/natjecaji/"],
+    "sdz-sinj": ["https://www.sinj.hr/natjecaji-i-javni-pozivi/"],
+    "sdz-makarska": ["https://makarska.hr/natjecaji-i-javni-pozivi"],
+    "sdz-omis": ["https://omis.hr/gradska-uprava/natjecaji-lista/"],
+    "sdz-imotski": ["https://imotski.hr/natjecaji/"],
+    "sdz-trilj": ["https://trilj.hr/javni-natjecaji/"],
+    "sdz-vrgorac": ["https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji"],
+    "sdz-supetar": ["https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/"],
+    "sdz-hvar": ["https://www.hvar.hr/"],
+    "sdz-podstrana": ["https://www.podstrana.hr/category/oglasi-i-javni-pozivi/", "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/"],
+    "sdz-klis": ["https://www.klis.hr/natjecaji/"],
+    "sdz-dugi-rat": ["https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/"],
+    "sdz-dugopolje": ["https://dugopolje.hr/novosti_categories/natjecaj/", "https://dugopolje.hr/obavijesti/"],
+    "sdz-seget": ["https://seget.hr/"],
+    "sdz-marina": ["https://www.marina.hr/"],
 }
 # Podstranice koje su vjerojatno objave (ne izbornici, slike ni datoteke)
 PRESKOCI = re.compile(r"\.(jpe?g|png|gif|svg|webp|css|js|ico|zip|docx?|xlsx?|pptx?)(\?|$)|/(tag|category|author|feed|wp-json|wp-login)/|mailto:|tel:|javascript:", re.I)
