@@ -1,11 +1,11 @@
 {
- "pokrenuto": "2026-12-04T13:12:01+00:00",
+ "pokrenuto": "2026-12-04T13:17:46+00:00",
  "izvori": {
   "eufondovi": [
    {
     "url": "https://eufondovi.gov.hr/",
     "datoteka": "davatelji/eufondovi-gov-hr-fef4b7.txt",
-    "snimljeno": "2026-12-04T13:12:01+00:00",
+    "snimljeno": "2026-12-04T13:17:46+00:00",
     "status": 200,
     "konacni_url": "https://eufondovi.gov.hr/",
     "tip": "text/html",
@@ -15,7 +15,7 @@
    {
     "url": "https://eufondovi.gov.hr/pozivi/",
     "datoteka": "davatelji/eufondovi-gov-hr-pozivi-89c7e5.txt",
-    "snimljeno": "2026-12-04T13:12:06+00:00",
+    "snimljeno": "2026-12-04T13:17:52+00:00",
     "status": 200,
     "konacni_url": "https://eufondovi.gov.hr/pozivi/",
     "tip": "text/html",
@@ -27,7 +27,7 @@
    {
     "url": "https://esf.hr/esfplus/naslovnica/",
     "datoteka": "davatelji/esf-hr-esfplus-naslovnica-5a259f.txt",
-    "snimljeno": "2026-12-04T13:12:09+00:00",
+    "snimljeno": "2026-12-04T13:17:56+00:00",
     "status": 200,
     "konacni_url": "https://esf.hr/esfplus/naslovnica/",
     "tip": "text/html",
@@ -37,7 +37,7 @@
    {
     "url": "https://esf.hr/esfplus/natjecaji/",
     "datoteka": "davatelji/esf-hr-esfplus-natjecaji-49d623.txt",
-    "snimljeno": "2026-12-04T13:12:16+00:00",
+    "snimljeno": "2026-12-04T13:18:03+00:00",
     "status": 200,
     "konacni_url": "https://esf.hr/esfplus/natjecaji/zdravstvo/",
     "tip": "text/html",
@@ -49,7 +49,7 @@
    {
     "url": "https://fondovieu.gov.hr/",
     "datoteka": "davatelji/fondovieu-gov-hr-ad36ac.txt",
-    "snimljeno": "2026-12-04T13:12:22+00:00",
+    "snimljeno": "2026-12-04T13:18:09+00:00",
     "status": 200,
     "konacni_url": "https://fondovieu.gov.hr/",
     "tip": "text/html",
@@ -59,7 +59,7 @@
    {
     "url": "https://fondovieu.gov.hr/pozivi",
     "datoteka": "davatelji/fondovieu-gov-hr-pozivi-c0369e.txt",
-    "snimljeno": "2026-12-04T13:12:25+00:00",
+    "snimljeno": "2026-12-04T13:18:13+00:00",
     "status": 200,
     "konacni_url": "https://fondovieu.gov.hr/pozivi",
     "tip": "text/html",
@@ -71,7 +71,7 @@
    {
     "url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/196",
     "datoteka": "davatelji/mzom-gov-hr-istaknute-teme-natjecaji-196-196-6c7e2e.txt",
-    "snimljeno": "2026-12-04T13:12:28+00:00",
+    "snimljeno": "2026-12-04T13:18:16+00:00",
     "status": 200,
     "konacni_url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/196",
     "tip": "text/html",
@@ -83,7 +83,7 @@
    {
     "url": "https://mints.gov.hr/javni-pozivi-i-natjecaji-11414/11414",
     "datoteka": "davatelji/mints-gov-hr-javni-pozivi-i-natjecaji-11414-11414-06293f.txt",
-    "snimljeno": "2026-12-04T13:12:31+00:00",
+    "snimljeno": "2026-12-04T13:18:20+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/javni-pozivi-i-natjecaji-11414/11414",
     "tip": "text/html",
@@ -93,7 +93,7 @@
    {
     "url": "https://mint.gov.hr/javni-pozivi-i-natjecaji-11414/s-p-o-r-t/22182",
     "datoteka": "davatelji/mint-gov-hr-javni-pozivi-i-natjecaji-11414-s-p-o-r-t-22182-77a88d.txt",
-    "snimljeno": "2026-12-04T13:12:34+00:00",
+    "snimljeno": "2026-12-04T13:18:24+00:00",
     "status": 200,
     "konacni_url": "https://mint.gov.hr/javni-pozivi-i-natjecaji-11414/s-p-o-r-t/22182",
     "tip": "text/html",
@@ -103,7 +103,7 @@
    {
     "url": "https://mints.gov.hr/sport-21838/21838",
     "datoteka": "davatelji/mints-gov-hr-sport-21838-21838-cb88e8.txt",
-    "snimljeno": "2026-12-04T13:12:38+00:00",
+    "snimljeno": "2026-12-04T13:18:27+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/sport-21680/21680",
     "tip": "text/html",
@@ -113,7 +113,7 @@
    {
     "url": "https://mints.gov.hr/turizam-21837/21837",
     "datoteka": "davatelji/mints-gov-hr-turizam-21837-21837-68b42d.txt",
-    "snimljeno": "2026-12-04T13:12:41+00:00",
+    "snimljeno": "2026-12-04T13:18:30+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/istaknute-teme-turizam/11",
     "tip": "text/html",
@@ -125,7 +125,7 @@
    {
     "url": "https://hrvatiizvanrh.gov.hr/natjecaji-574/574",
     "datoteka": "davatelji/hrvatiizvanrh-gov-hr-natjecaji-574-574-9d79a5.txt",
-    "snimljeno": "2026-12-04T13:12:43+00:00",
+    "snimljeno": "2026-12-04T13:18:33+00:00",
     "status": 200,
     "konacni_url": "https://hrvatiizvanrh.gov.hr/natjecaji-574/574",
     "tip": "text/html",
@@ -135,7 +135,7 @@
    {
     "url": "https://hrvatiizvanrh.gov.hr/vijesti/8",
     "datoteka": "davatelji/hrvatiizvanrh-gov-hr-vijesti-8-7c82f9.txt",
-    "snimljeno": "2026-12-04T13:12:47+00:00",
+    "snimljeno": "2026-12-04T13:18:37+00:00",
     "status": 200,
     "konacni_url": "https://hrvatiizvanrh.gov.hr/vijesti/8",
     "tip": "text/html",
@@ -147,7 +147,7 @@
    {
     "url": "https://mdu.gov.hr/javni-pozivi/5923",
     "datoteka": "davatelji/mdu-gov-hr-javni-pozivi-5923-c778b5.txt",
-    "snimljeno": "2026-12-04T13:12:49+00:00",
+    "snimljeno": "2026-12-04T13:18:39+00:00",
     "status": 200,
     "konacni_url": "https://mdu.gov.hr/javni-pozivi/5923",
     "tip": "text/html",
@@ -157,7 +157,7 @@
    {
     "url": "https://mdu.gov.hr/vijesti-4693/4693",
     "datoteka": "davatelji/mdu-gov-hr-vijesti-4693-4693-906b23.txt",
-    "snimljeno": "2026-12-04T13:12:52+00:00",
+    "snimljeno": "2026-12-04T13:18:43+00:00",
     "status": 200,
     "konacni_url": "https://mdu.gov.hr/vijesti-4693/4693",
     "tip": "text/html",
@@ -169,7 +169,7 @@
    {
     "url": "https://mvep.gov.hr/ministarstvo/natjecaji/9625",
     "datoteka": "davatelji/mvep-gov-hr-ministarstvo-natjecaji-9625-e20483.txt",
-    "snimljeno": "2026-12-04T13:12:55+00:00",
+    "snimljeno": "2026-12-04T13:18:45+00:00",
     "status": 200,
     "konacni_url": "https://mvep.gov.hr/ministarstvo/natjecaji/9625",
     "tip": "text/html",
@@ -181,7 +181,7 @@
    {
     "url": "https://rrvz.hr/",
     "datoteka": "davatelji/rrvz-hr-8fb561.txt",
-    "snimljeno": "2026-12-04T13:12:58+00:00",
+    "snimljeno": "2026-12-04T13:18:49+00:00",
     "status": 200,
     "konacni_url": "https://rrvz.hr/",
     "tip": "text/html",
@@ -193,7 +193,7 @@
    {
     "url": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "datoteka": "davatelji/mingo-gov-hr-javni-pozivi-i-natjecaji-7371-javni-pozivi-i-natjecaji-ministarstva-otvoreni--68aa51.txt",
-    "snimljeno": "2026-12-04T13:13:04+00:00",
+    "snimljeno": "2026-12-04T13:18:54+00:00",
     "status": 200,
     "konacni_url": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "tip": "text/html",
@@ -205,7 +205,7 @@
    {
     "url": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "datoteka": "davatelji/mzozt-gov-hr-javni-pozivi-i-natjecaji-7371-javni-pozivi-i-natjecaji-ministarstva-otvoreni--6e101f.txt",
-    "snimljeno": "2026-12-04T13:13:08+00:00",
+    "snimljeno": "2026-12-04T13:18:59+00:00",
     "status": 200,
     "konacni_url": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "tip": "text/html",
@@ -215,7 +215,7 @@
    {
     "url": "https://mzozt.gov.hr/novosti-8/8",
     "datoteka": "davatelji/mzozt-gov-hr-novosti-8-8-a3273b.txt",
-    "snimljeno": "2026-12-04T13:13:12+00:00",
+    "snimljeno": "2026-12-04T13:19:03+00:00",
     "status": 200,
     "konacni_url": "https://mzozt.gov.hr/novosti-8/8",
     "tip": "text/html",
@@ -227,7 +227,7 @@
    {
     "url": "https://mrosp.gov.hr/",
     "datoteka": "davatelji/mrosp-gov-hr-d5d0ff.txt",
-    "snimljeno": "2026-12-04T13:13:15+00:00",
+    "snimljeno": "2026-12-04T13:19:06+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/",
     "tip": "text/html",
@@ -237,7 +237,7 @@
    {
     "url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/udruge-u-sustavu-socijalne-skrbi-natjecaji-pozivi-i-obrasci/11791",
     "datoteka": "davatelji/mrosp-gov-hr-pristup-informacijama-16-natjecaji-pozivi-i-zaposljavanje-udruge-u-sustavu-so-c46f8b.txt",
-    "snimljeno": "2026-12-04T13:13:17+00:00",
+    "snimljeno": "2026-12-04T13:19:09+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/udruge-u-sustavu-socijalne-skrbi-natjecaji-pozivi-i-obrasci/11791",
     "tip": "text/html",
@@ -247,7 +247,7 @@
    {
     "url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/ostali-natjecaji-i-pozivi/13690",
     "datoteka": "davatelji/mrosp-gov-hr-pristup-informacijama-16-natjecaji-pozivi-i-zaposljavanje-ostali-natjecaji-i--83fa49.txt",
-    "snimljeno": "2026-12-04T13:13:20+00:00",
+    "snimljeno": "2026-12-04T13:19:12+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/ostali-natjecaji-i-pozivi/13690",
     "tip": "text/html",
@@ -259,7 +259,7 @@
    {
     "url": "https://razvoj.gov.hr/",
     "datoteka": "davatelji/razvoj-gov-hr-ed0a1f.txt",
-    "snimljeno": "2026-12-04T13:13:23+00:00",
+    "snimljeno": "2026-12-04T13:19:15+00:00",
     "status": 200,
     "konacni_url": "https://razvoj.gov.hr/",
     "tip": "text/html",
@@ -269,7 +269,7 @@
    {
     "url": "https://razvoj.gov.hr/vijesti/8",
     "datoteka": "davatelji/razvoj-gov-hr-vijesti-8-59d1e0.txt",
-    "snimljeno": "2026-12-04T13:13:26+00:00",
+    "snimljeno": "2026-12-04T13:19:18+00:00",
     "status": 200,
     "konacni_url": "https://razvoj.gov.hr/vijesti/8",
     "tip": "text/html",
@@ -281,7 +281,7 @@
    {
     "url": "https://www.ampeu.hr/natjecaji",
     "datoteka": "davatelji/www-ampeu-hr-natjecaji-cca685.txt",
-    "snimljeno": "2026-12-04T13:13:28+00:00",
+    "snimljeno": "2026-12-04T13:19:21+00:00",
     "status": 200,
     "konacni_url": "https://www.ampeu.hr/natjecaji",
     "tip": "text/html",
@@ -291,7 +291,7 @@
    {
     "url": "https://www.ampeu.hr/novosti",
     "datoteka": "davatelji/www-ampeu-hr-novosti-65041f.txt",
-    "snimljeno": "2026-12-04T13:13:32+00:00",
+    "snimljeno": "2026-12-04T13:19:26+00:00",
     "status": 200,
     "konacni_url": "https://www.ampeu.hr/novosti",
     "tip": "text/html",
@@ -303,7 +303,7 @@
    {
     "url": "https://udruge.gov.hr/natjecaji-5503/5503",
     "datoteka": "davatelji/udruge-gov-hr-natjecaji-5503-5503-5a883a.txt",
-    "snimljeno": "2026-12-04T13:13:35+00:00",
+    "snimljeno": "2026-12-04T13:19:29+00:00",
     "status": 200,
     "konacni_url": "https://udruge.gov.hr/natjecaji-5503/5503",
     "tip": "text/html",
@@ -315,7 +315,7 @@
    {
     "url": "https://min-kulture.gov.hr/natjecaji-16274/javni-pozivi-404/404",
     "datoteka": "davatelji/min-kulture-gov-hr-natjecaji-16274-javni-pozivi-404-404-6f5599.txt",
-    "snimljeno": "2026-12-04T13:13:39+00:00",
+    "snimljeno": "2026-12-04T13:19:32+00:00",
     "status": 200,
     "konacni_url": "https://min-kulture.gov.hr/natjecaji-16274/javni-pozivi-404/404",
     "tip": "text/html",
@@ -327,7 +327,7 @@
    {
     "url": "https://www.asoo.hr/",
     "datoteka": "davatelji/www-asoo-hr-c8fe30.txt",
-    "snimljeno": "2026-12-04T13:13:42+00:00",
+    "snimljeno": "2026-12-04T13:19:35+00:00",
     "status": 200,
     "konacni_url": "https://www.asoo.hr/",
     "tip": "text/html",
@@ -339,7 +339,7 @@
    {
     "url": "https://aem.hr/",
     "datoteka": "davatelji/aem-hr-75ab87.txt",
-    "snimljeno": "2026-12-04T13:13:47+00:00",
+    "snimljeno": "2026-12-04T13:19:41+00:00",
     "status": 200,
     "konacni_url": "https://aem.hr/",
     "tip": "text/html",
@@ -351,7 +351,7 @@
    {
     "url": "https://hamagbicro.hr/otvoreni-natjecaji/",
     "datoteka": "davatelji/hamagbicro-hr-otvoreni-natjecaji-5d72ac.txt",
-    "snimljeno": "2026-12-04T13:13:50+00:00",
+    "snimljeno": "2026-12-04T13:19:45+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/otvoreni-natjecaji/",
     "tip": "text/html",
@@ -361,7 +361,7 @@
    {
     "url": "https://hamagbicro.hr/vijesti-i-najave/",
     "datoteka": "davatelji/hamagbicro-hr-vijesti-i-najave-4735de.txt",
-    "snimljeno": "2026-12-04T13:13:53+00:00",
+    "snimljeno": "2026-12-04T13:19:48+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/vijesti-i-najave/",
     "tip": "text/html",
@@ -371,7 +371,7 @@
    {
     "url": "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/",
     "datoteka": "davatelji/hamagbicro-hr-bespovratne-potpore-eureka-poticaj-cadd40.txt",
-    "snimljeno": "2026-12-04T13:13:56+00:00",
+    "snimljeno": "2026-12-04T13:19:50+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/",
     "tip": "text/html",
@@ -383,7 +383,7 @@
    {
     "url": "https://www.dalmacija.hr/natjecaji/aktualni-natjecaji",
     "datoteka": "davatelji/www-dalmacija-hr-natjecaji-aktualni-natjecaji-f6f7ab.txt",
-    "snimljeno": "2026-12-04T13:13:58+00:00",
+    "snimljeno": "2026-12-04T13:19:53+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmacija.hr/natjecaji/aktualni-natjecaji",
     "tip": "text/html",
@@ -393,7 +393,7 @@
    {
     "url": "https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati",
     "datoteka": "davatelji/www-dalmacija-hr-natjecaji-obavijesti-i-rezultati-747353.txt",
-    "snimljeno": "2026-12-04T13:14:02+00:00",
+    "snimljeno": "2026-12-04T13:19:57+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati",
     "tip": "text/html",
@@ -405,7 +405,7 @@
    {
     "url": "https://sport-sdz.hr/",
     "datoteka": "davatelji/sport-sdz-hr-b4ba0f.txt",
-    "snimljeno": "2026-12-04T13:14:06+00:00",
+    "snimljeno": "2026-12-04T13:20:01+00:00",
     "status": 200,
     "konacni_url": "https://sport-sdz.hr/",
     "tip": "text/html",
@@ -415,7 +415,7 @@
    {
     "url": "https://sport-sdz.hr/natjecaji/",
     "datoteka": "davatelji/sport-sdz-hr-natjecaji-be4176.txt",
-    "snimljeno": "2026-12-04T13:14:12+00:00",
+    "snimljeno": "2026-12-04T13:20:09+00:00",
     "status": 200,
     "konacni_url": "https://sport-sdz.hr/natjecaji/",
     "tip": "text/html",
@@ -427,7 +427,7 @@
    {
     "url": "https://www.dalmatia.hr/",
     "datoteka": "davatelji/www-dalmatia-hr-49556c.txt",
-    "snimljeno": "2026-12-04T13:14:16+00:00",
+    "snimljeno": "2026-12-04T13:20:13+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmatia.hr/",
     "tip": "text/html",
@@ -439,7 +439,7 @@
    {
     "url": "https://split.hr/natjecaji-i-oglasi",
     "datoteka": "davatelji/split-hr-natjecaji-i-oglasi-af6a5c.txt",
-    "snimljeno": "2026-12-04T13:14:19+00:00",
+    "snimljeno": "2026-12-04T13:20:16+00:00",
     "status": 200,
     "konacni_url": "https://split.hr/natjecaji-i-oglasi",
     "tip": "text/html",
@@ -451,7 +451,7 @@
    {
     "url": "https://visitsplit.com/hr/3522/natjecaji-i-odluke",
     "datoteka": "davatelji/visitsplit-com-hr-3522-natjecaji-i-odluke-3207d9.txt",
-    "snimljeno": "2026-12-04T13:14:23+00:00",
+    "snimljeno": "2026-12-04T13:20:19+00:00",
     "status": 200,
     "konacni_url": "https://visitsplit.com/hr/3522/natjecaji-i-odluke",
     "tip": "text/html",
@@ -463,7 +463,7 @@
    {
     "url": "https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/",
     "datoteka": "davatelji/kastela-hr-javni-pozivi-natjecaji-i-oglasi-b8aaac.txt",
-    "snimljeno": "2026-12-04T13:14:26+00:00",
+    "snimljeno": "2026-12-04T13:20:23+00:00",
     "status": 200,
     "konacni_url": "https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/",
     "tip": "text/html",
@@ -475,7 +475,7 @@
    {
     "url": "https://www.solin.hr/natjecaji/",
     "datoteka": "davatelji/www-solin-hr-natjecaji-1cbcd6.txt",
-    "snimljeno": "2026-12-04T13:14:31+00:00",
+    "snimljeno": "2026-12-04T13:20:44+00:00",
     "status": 200,
     "konacni_url": "https://www.solin.hr/natjecaji/",
     "tip": "text/html",
@@ -487,7 +487,7 @@
    {
     "url": "https://trogir.hr/natjecaji/",
     "datoteka": "davatelji/trogir-hr-natjecaji-c45ffa.txt",
-    "snimljeno": "2026-12-04T13:14:35+00:00",
+    "snimljeno": "2026-12-04T13:20:49+00:00",
     "status": 200,
     "konacni_url": "https://trogir.hr/natjecaji/",
     "tip": "text/html",
@@ -499,7 +499,7 @@
    {
     "url": "https://www.sinj.hr/natjecaji-i-javni-pozivi/",
     "datoteka": "davatelji/www-sinj-hr-natjecaji-i-javni-pozivi-743c5c.txt",
-    "snimljeno": "2026-12-04T13:14:55+00:00",
+    "snimljeno": "2026-12-04T13:21:14+00:00",
     "status": 200,
     "konacni_url": "https://www.sinj.hr/natjecaji-i-javni-pozivi/",
     "tip": "text/html",
@@ -511,7 +511,7 @@
    {
     "url": "https://makarska.hr/natjecaji-i-javni-pozivi",
     "datoteka": "davatelji/makarska-hr-natjecaji-i-javni-pozivi-874fd1.txt",
-    "snimljeno": "2026-12-04T13:15:00+00:00",
+    "snimljeno": "2026-12-04T13:21:20+00:00",
     "status": 200,
     "konacni_url": "https://makarska.hr/natjecaji-i-javni-pozivi",
     "tip": "text/html",
@@ -523,7 +523,7 @@
    {
     "url": "https://omis.hr/gradska-uprava/natjecaji-lista/",
     "datoteka": "davatelji/omis-hr-gradska-uprava-natjecaji-lista-810e92.txt",
-    "snimljeno": "2026-12-04T13:15:03+00:00",
+    "snimljeno": "2026-12-04T13:21:23+00:00",
     "status": 200,
     "konacni_url": "https://omis.hr/gradska-uprava/natjecaji-lista/",
     "tip": "text/html",
@@ -535,7 +535,7 @@
    {
     "url": "https://imotski.hr/natjecaji/",
     "datoteka": "davatelji/imotski-hr-natjecaji-6ecc78.txt",
-    "snimljeno": "2026-12-04T13:15:07+00:00",
+    "snimljeno": "2026-12-04T13:21:27+00:00",
     "status": 200,
     "konacni_url": "https://imotski.hr/natjecaji/",
     "tip": "text/html",
@@ -547,7 +547,7 @@
    {
     "url": "https://trilj.hr/javni-natjecaji/",
     "datoteka": "davatelji/trilj-hr-javni-natjecaji-c2be0a.txt",
-    "snimljeno": "2026-12-04T13:15:13+00:00",
+    "snimljeno": "2026-12-04T13:21:33+00:00",
     "status": 200,
     "konacni_url": "https://trilj.hr/javni-natjecaji/",
     "tip": "text/html",
@@ -559,7 +559,7 @@
    {
     "url": "https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji",
     "datoteka": "davatelji/www-vrgorac-hr-novosti-i-obavijesti-54daa9.txt",
-    "snimljeno": "2026-12-04T13:15:16+00:00",
+    "snimljeno": "2026-12-04T13:21:37+00:00",
     "status": 200,
     "konacni_url": "https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji",
     "tip": "text/html",
@@ -571,7 +571,7 @@
    {
     "url": "https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/",
     "datoteka": "davatelji/www-gradsupetar-hr-objave-javni-pozivi-i-natjecaji-pozivi-83c950.txt",
-    "snimljeno": "2026-12-04T13:15:20+00:00",
+    "snimljeno": "2026-12-04T13:21:41+00:00",
     "status": 200,
     "konacni_url": "https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/",
     "tip": "text/html",
@@ -581,9 +581,9 @@
   ],
   "sdz-hvar": [
    {
-    "url": "https://www.hvar.hr/",
-    "datoteka": "davatelji/www-hvar-hr-8ffe15.txt",
-    "snimljeno": "2026-12-04T13:15:25+00:00",
+    "url": "http://www.hvar.hr/",
+    "datoteka": "davatelji/www-hvar-hr-8c2ef0.txt",
+    "snimljeno": "2026-12-04T13:21:47+00:00",
     "greska": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
    }
   ],
@@ -591,7 +591,7 @@
    {
     "url": "https://www.podstrana.hr/category/oglasi-i-javni-pozivi/",
     "datoteka": "davatelji/www-podstrana-hr-category-oglasi-i-javni-pozivi-a6cb1e.txt",
-    "snimljeno": "2026-12-04T13:15:49+00:00",
+    "snimljeno": "2026-12-04T13:22:13+00:00",
     "status": 200,
     "konacni_url": "https://www.podstrana.hr/category/oglasi-i-javni-pozivi/",
     "tip": "text/html",
@@ -601,7 +601,7 @@
    {
     "url": "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/",
     "datoteka": "davatelji/www-podstrana-hr-category-natjecaji-raspisani-od-strane-opcine-podstrana-a67e9e.txt",
-    "snimljeno": "2026-12-04T13:15:54+00:00",
+    "snimljeno": "2026-12-04T13:22:17+00:00",
     "status": 200,
     "konacni_url": "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/",
     "tip": "text/html",
@@ -613,7 +613,7 @@
    {
     "url": "https://www.klis.hr/natjecaji/",
     "datoteka": "davatelji/www-klis-hr-natjecaji-b518c9.txt",
-    "snimljeno": "2026-12-04T13:15:57+00:00",
+    "snimljeno": "2026-12-04T13:22:21+00:00",
     "status": 200,
     "konacni_url": "https://www.klis.hr/natjecaji/",
     "tip": "text/html",
@@ -625,7 +625,7 @@
    {
     "url": "https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/",
     "datoteka": "davatelji/dugirat-hr-kategorija-natjecaji-i-javni-pozivi-682c83.txt",
-    "snimljeno": "2026-12-04T13:16:00+00:00",
+    "snimljeno": "2026-12-04T13:22:25+00:00",
     "status": 200,
     "konacni_url": "https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/",
     "tip": "text/html",
@@ -637,7 +637,7 @@
    {
     "url": "https://dugopolje.hr/novosti_categories/natjecaj/",
     "datoteka": "davatelji/dugopolje-hr-novosti-categories-natjecaj-8ea4f8.txt",
-    "snimljeno": "2026-12-04T13:16:03+00:00",
+    "snimljeno": "2026-12-04T13:22:28+00:00",
     "status": 200,
     "konacni_url": "https://dugopolje.hr/novosti_categories/natjecaj/",
     "tip": "text/html",
@@ -647,7 +647,7 @@
    {
     "url": "https://dugopolje.hr/obavijesti/",
     "datoteka": "davatelji/dugopolje-hr-obavijesti-8448ff.txt",
-    "snimljeno": "2026-12-04T13:16:10+00:00",
+    "snimljeno": "2026-12-04T13:22:32+00:00",
     "status": 200,
     "konacni_url": "https://dugopolje.hr/obavijesti/",
     "tip": "text/html",
@@ -657,21 +657,21 @@
   ],
   "sdz-seget": [
    {
-    "url": "https://seget.hr/",
-    "datoteka": "davatelji/seget-hr-5f8e46.txt",
-    "snimljeno": "2026-12-04T13:16:13+00:00",
+    "url": "https://www.opcinaseget.hr/",
+    "datoteka": "davatelji/www-opcinaseget-hr-5a2a41.txt",
+    "snimljeno": "2026-12-04T13:22:36+00:00",
     "status": 200,
-    "konacni_url": "https://seget.hr/",
+    "konacni_url": "https://www.opcinaseget.hr/",
     "tip": "text/html",
-    "naslov": "Vrime je!",
-    "znakova": 131
+    "naslov": "Naslovnica - Općina Seget",
+    "znakova": 2184
    }
   ],
   "sdz-marina": [
    {
     "url": "https://www.marina.hr/",
     "datoteka": "davatelji/www-marina-hr-3d4c8b.txt",
-    "snimljeno": "2026-12-04T13:16:18+00:00",
+    "snimljeno": "2026-12-04T13:22:42+00:00",
     "status": 200,
     "konacni_url": "https://www.marina.hr/",
     "tip": "text/html",
@@ -682,52 +682,328 @@
  },
  "nove_podstranice": [
   {
-   "url": "https://rrvz.hr/otvoreno-e-savjetovanje-o-prijedlogu-programa-potpore-za-infrastrukturno-opremanje-banki-hrane-2027-2029/",
-   "datoteka": "davatelji/novo/rrvz-hr-otvoreno-e-savjetovanje-o-prijedlogu-programa-potpore-za-infrastrukturno-opremanje-0f0eac.txt",
-   "snimljeno": "2026-12-04T13:16:22+00:00",
+   "url": "https://www.opcinaseget.hr/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-5a2a41.txt",
+   "snimljeno": "2026-12-04T13:22:47+00:00",
    "status": 200,
-   "konacni_url": "https://rrvz.hr/otvoreno-e-savjetovanje-o-prijedlogu-programa-potpore-za-infrastrukturno-opremanje-banki-hrane-2027-2029/",
+   "konacni_url": "https://www.opcinaseget.hr/",
    "tip": "text/html",
-   "naslov": "Otvoreno e-Savjetovanje o Prijedlogu Programa potpore za infrastrukturno opremanje banki hrane 2027. – 2029. – JURA",
-   "znakova": 4256,
-   "izvor": "rrvz",
-   "tekst_poveznice": "Otvoreno e-Savjetovanje o Prijedlogu Programa potpore za infrastrukturno opremanje banki hrane 2027. – 2029."
+   "naslov": "Naslovnica - Općina Seget",
+   "znakova": 2184,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Skip to content"
   },
   {
-   "url": "https://rrvz.hr/javni-poziv-za-dodjelu-nagrade-za-dramsko-djelo-marin-drzic-za-2026-godinu/",
-   "datoteka": "davatelji/novo/rrvz-hr-javni-poziv-za-dodjelu-nagrade-za-dramsko-djelo-marin-drzic-za-2026-godinu-6129d2.txt",
-   "snimljeno": "2026-12-04T13:16:26+00:00",
+   "url": "https://www.opcinaseget.hr/digitalna-pristupacnost/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-digitalna-pristupacnost-14d2bd.txt",
+   "snimljeno": "2026-12-04T13:22:50+00:00",
    "status": 200,
-   "konacni_url": "https://rrvz.hr/javni-poziv-za-dodjelu-nagrade-za-dramsko-djelo-marin-drzic-za-2026-godinu/",
+   "konacni_url": "https://www.opcinaseget.hr/digitalna-pristupacnost/",
    "tip": "text/html",
-   "naslov": "Javni poziv za dodjelu Nagrade za dramsko djelo „Marin Držić“ za 2026. godinu – JURA",
-   "znakova": 3504,
-   "izvor": "rrvz",
-   "tekst_poveznice": "PROČITAJTE VIŠE"
+   "naslov": "Digitalna pristupačnost - Općina Seget",
+   "znakova": 3016,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Digitalna pristupačnost"
   },
   {
-   "url": "https://www.ampeu.hr/novosti/udruga-argonauta-s-projektom-eko-patrola-na-1-godisnjoj-konferenciji-salto-green-go-green-knowledge-into-practice-u-parizu-osvojila-drugo-mjesto",
-   "datoteka": "davatelji/novo/www-ampeu-hr-novosti-udruga-argonauta-s-projektom-eko-patrola-na-1-godisnjoj-konferenciji--694bb4.txt",
-   "snimljeno": "2026-12-04T13:16:29+00:00",
+   "url": "https://www.opcinaseget.hr/opcinski-nacelnik/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-opcinski-nacelnik-446fc1.txt",
+   "snimljeno": "2026-12-04T13:22:53+00:00",
    "status": 200,
-   "konacni_url": "https://www.ampeu.hr/novosti/udruga-argonauta-s-projektom-eko-patrola-na-1-godisnjoj-konferenciji-salto-green-go-green-knowledge-into-practice-u-parizu-osvojila-drugo-mjesto",
+   "konacni_url": "https://www.opcinaseget.hr/opcinski-nacelnik/",
    "tip": "text/html",
-   "naslov": "Udruga Argonauta s projektom Eko-patrola na 1. godišnjoj konferenciji SALTO Green „Go Green: Knowledge into Practice” u Parizu osvojila drugo mjesto | AMPEU - Novost",
-   "znakova": 8555,
-   "izvor": "ampeu",
-   "tekst_poveznice": "Okoliš i borba protiv klimatskih promjena 04.12.2026. Udruga Argonauta s projektom Eko-patrola na 1. godišnjoj konferenciji SALTO Green „Go Green: Knowledge into Practice” u Parizu osvojila drugo mjesto"
+   "naslov": "Općinski načelnik - Općina Seget",
+   "znakova": 1687,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Općinski načelnik"
   },
   {
-   "url": "https://aem.hr/blog/2026/12/04/javno-savjetovanje-o-nacrtu-pravilnika-o-upisniku-pravnih-zastupnika-pruzatelja-usluga-politickog-oglasavanja/",
-   "datoteka": "davatelji/novo/aem-hr-blog-2026-12-04-javno-savjetovanje-o-nacrtu-pravilnika-o-upisniku-pravnih-zastupnik-12bff6.txt",
-   "snimljeno": "2026-12-04T13:16:32+00:00",
+   "url": "https://www.opcinaseget.hr/opcinska_uprava/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-opcinska-uprava-35bb25.txt",
+   "snimljeno": "2026-12-04T13:22:56+00:00",
    "status": 200,
-   "konacni_url": "https://aem.hr/blog/2026/12/04/javno-savjetovanje-o-nacrtu-pravilnika-o-upisniku-pravnih-zastupnika-pruzatelja-usluga-politickog-oglasavanja/",
+   "konacni_url": "https://www.opcinaseget.hr/opcinska_uprava/",
    "tip": "text/html",
-   "naslov": "Javno savjetovanje o nacrtu Pravilnika o upisniku pravnih zastupnika pružatelja usluga političkog oglašavanja | Agencija za medije",
-   "znakova": 4148,
-   "izvor": "aem",
-   "tekst_poveznice": "Javno savjetovanje o nacrtu Pravilnika o upisniku pravnih zastupnika pružatelja usluga političkog oglašavanja"
+   "naslov": "Općinska uprava - Općina Seget",
+   "znakova": 3295,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Općinska uprava"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/opcinsko-vijece-2/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-opcinsko-vijece-2-bfc7ca.txt",
+   "snimljeno": "2026-12-04T13:22:59+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/opcinsko-vijece-2/",
+   "tip": "text/html",
+   "naslov": "Općinsko vijeće - Općina Seget",
+   "znakova": 15460,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Općinsko vijeće"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/itransparentnost/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-itransparentnost-205b96.txt",
+   "snimljeno": "2026-12-04T13:23:02+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/itransparentnost/",
+   "tip": "text/html",
+   "naslov": "iTransparentnost - Općina Seget",
+   "znakova": 1059,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "iTransparentnost"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/prostorno-planiranje/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-prostorno-planiranje-1d8f08.txt",
+   "snimljeno": "2026-12-04T13:23:05+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/prostorno-planiranje/",
+   "tip": "text/html",
+   "naslov": "Prostorno planiranje - Općina Seget",
+   "znakova": 4869,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Prostorno planiranje"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/urbanisticki_planovi/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-urbanisticki-planovi-461b8d.txt",
+   "snimljeno": "2026-12-04T13:23:08+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/urbanisticki_planovi/",
+   "tip": "text/html",
+   "naslov": "Urbanistički planovi - Općina Seget",
+   "znakova": 7543,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Urbanistički planovi"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/planovi-u-izradi/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-planovi-u-izradi-c6b200.txt",
+   "snimljeno": "2026-12-04T13:23:12+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/planovi-u-izradi/",
+   "tip": "text/html",
+   "naslov": "Planovi u izradi - Općina Seget",
+   "znakova": 4959,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Planovi u izradi"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/strateski_razvoj/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-strateski-razvoj-38e01c.txt",
+   "snimljeno": "2026-12-04T13:23:15+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/strateski_razvoj/",
+   "tip": "text/html",
+   "naslov": "Strateški razvoj - Općina Seget",
+   "znakova": 2980,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Strateški razvoj"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/savjetovanje-sa-javnoscu/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-savjetovanje-sa-javnoscu-5f90aa.txt",
+   "snimljeno": "2026-12-04T13:23:18+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/savjetovanje-sa-javnoscu/",
+   "tip": "text/html",
+   "naslov": "Savjetovanje sa javnošću - Općina Seget",
+   "znakova": 7588,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Savjetovanje sa javnošću"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/pristup-informacijama/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-pristup-informacijama-db1e68.txt",
+   "snimljeno": "2026-12-04T13:23:21+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/pristup-informacijama/",
+   "tip": "text/html",
+   "naslov": "Pristup informacijama - Općina Seget",
+   "znakova": 3602,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Pristup informacijama"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-7/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-plovila-7-d54294.txt",
+   "snimljeno": "2026-12-04T13:23:24+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-7/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja plovila - Općina Seget",
+   "znakova": 1270,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-6/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-plovila-6-e0d519.txt",
+   "snimljeno": "2026-12-04T13:23:27+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-6/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja plovila - Općina Seget",
+   "znakova": 1253,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-5/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-plovila-5-29b121.txt",
+   "snimljeno": "2026-12-04T13:23:30+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-5/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja plovila - Općina Seget",
+   "znakova": 1253,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-4/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-plovila-4-9da488.txt",
+   "snimljeno": "2026-12-04T13:23:33+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-4/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja plovila - Općina Seget",
+   "znakova": 1253,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-3/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-plovila-3-020626.txt",
+   "snimljeno": "2026-12-04T13:23:36+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-3/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja plovila - Općina Seget",
+   "znakova": 1253,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-2/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-plovila-2-ddd144.txt",
+   "snimljeno": "2026-12-04T13:23:39+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-2/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja plovila - Općina Seget",
+   "znakova": 1253,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-plovila-ba5cbb.txt",
+   "snimljeno": "2026-12-04T13:23:42+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja plovila - Općina Seget",
+   "znakova": 1255,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-prikolice/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-izvrsenju-uklanjanja-prikolice-74a7d7.txt",
+   "snimljeno": "2026-12-04T13:23:45+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-prikolice/",
+   "tip": "text/html",
+   "naslov": "Rješenje o izvršenju uklanjanja prikolice - Općina Seget",
+   "znakova": 1249,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o izvršenju uklanjanja prikolice"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-7/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-uklanjanju-plovila-7-8aa87d.txt",
+   "snimljeno": "2026-12-04T13:23:48+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-7/",
+   "tip": "text/html",
+   "naslov": "Rješenje o uklanjanju plovila - Općina Seget",
+   "znakova": 1215,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o uklanjanju plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-6/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-uklanjanju-plovila-6-f508d7.txt",
+   "snimljeno": "2026-12-04T13:23:50+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-6/",
+   "tip": "text/html",
+   "naslov": "Rješenje o uklanjanju plovila - Općina Seget",
+   "znakova": 1203,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o uklanjanju plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-5/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-uklanjanju-plovila-5-56b2d1.txt",
+   "snimljeno": "2026-12-04T13:23:53+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-5/",
+   "tip": "text/html",
+   "naslov": "Rješenje o uklanjanju plovila - Općina Seget",
+   "znakova": 1203,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o uklanjanju plovila"
+  },
+  {
+   "url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-4/",
+   "datoteka": "davatelji/novo/www-opcinaseget-hr-rjesenje-o-uklanjanju-plovila-4-dcf83f.txt",
+   "snimljeno": "2026-12-04T13:23:56+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-4/",
+   "tip": "text/html",
+   "naslov": "Rješenje o uklanjanju plovila - Općina Seget",
+   "znakova": 1203,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Rješenje o uklanjanju plovila"
+  },
+  {
+   "url": "http://opcinaseget.hr/demo/lokalni-izbori/",
+   "datoteka": "davatelji/novo/opcinaseget-hr-demo-lokalni-izbori-f25be1.txt",
+   "snimljeno": "2026-12-04T13:23:59+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/lokalni-izbori/",
+   "tip": "text/html",
+   "naslov": "Lokalni izbori - Općina Seget",
+   "znakova": 4837,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "VIŠE O IZBORIMA"
+  },
+  {
+   "url": "http://opcinaseget.hr/demo/eu-financiranje/",
+   "datoteka": "davatelji/novo/opcinaseget-hr-demo-eu-financiranje-6a19fb.txt",
+   "snimljeno": "2026-12-04T13:24:04+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/eu-financiranje/",
+   "tip": "text/html",
+   "naslov": "EU Financiranje - Općina Seget",
+   "znakova": 1826,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "EU FINANCIRANJE"
+  },
+  {
+   "url": "https://opcinaseget.hr/digitalna-pristupacnost/",
+   "datoteka": "davatelji/novo/opcinaseget-hr-digitalna-pristupacnost-4c9a72.txt",
+   "snimljeno": "2026-12-04T13:24:07+00:00",
+   "status": 200,
+   "konacni_url": "https://www.opcinaseget.hr/digitalna-pristupacnost/",
+   "tip": "text/html",
+   "naslov": "Digitalna pristupačnost - Općina Seget",
+   "znakova": 3016,
+   "izvor": "sdz-seget",
+   "tekst_poveznice": "Digitalna pristupačnost"
   }
  ],
  "nove_preskoceno_zbog_limita": 0,
