@@ -1,8 +1,8 @@
-URL: https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-europske-unije-na-31-hrvatskom-simpoziju-osoba-s-invaliditetom
-Snimljeno: 2026-12-03T00:21:21+00:00
-Naslov: Agencija za mobilnost i programe Europske unije na 31. hrvatskom simpoziju osoba s invaliditetom | Ampeu - Novost
+URL: https://www.ampeu.hr/novosti/gruzijskim-vlastima-i-dalje-onemoguceno-primanje-financijske-potpore-u-okviru-programa-erasmus
+Snimljeno: 2026-12-04T03:07:26+00:00
+Naslov: Gruzijskim vlastima i dalje onemogućeno primanje financijske potpore u okviru programa Erasmus+ | AMPEU - Novost
 
-Agencija za mobilnost i programe Europske unije na 31. hrvatskom simpoziju osoba s invaliditetom | Ampeu - Novost
+Gruzijskim vlastima i dalje onemogućeno primanje financijske potpore u okviru programa Erasmus+ | AMPEU - Novost
 Preskoči na sadržaj
 Toggle main menu visibility
 Programi
@@ -123,15 +123,13 @@ zadani font
 en
 Naslovnica
 Novosti
-Agencija za mobilnost i programe Europske unije na 31. hrvatskom simpoziju osoba s invaliditetom
-U Zagrebu je 23. i 24. studenoga 2026. godine održan 31. hrvatski simpozij osoba s invaliditetom s međunarodnim sudjelovanjem. Tema je bila „Konvencija UN-a o pravima osoba s invaliditetom – o nama uvijek s nama – od slogana do realnosti“, u povodu 20. obljetnice usvajanja Konvencije, s naglaskom na dosadašnja postignuća, izazove u provedbi i viziju djelovanja do 2030. godine.
-Sudionici na simpoziju
-Organizatori simpozija bili su Zajednica saveza osoba s invaliditetom Hrvatske – SOIH, Zavod za vještačenje, profesionalnu rehabilitaciju i zapošljavanje osoba s invaliditetom te Hrvatski zavod za zapošljavanje.
-Voditeljica Odjela za obrazovanje odraslih Agencije za mobilnost i programe Europske unije predstavila je program Erasmus+, s posebnim naglaskom na mogućnosti u području obrazovanja odraslih te uključivanje i raznolikost kao jedan od ključnih prioriteta Programa. Sudionici simpozija upoznati su s mogućnostima mobilnosti osoblja i odraslih polaznika, stručnog usavršavanja i međunarodne razmjene iskustava, kao i mogućnošću ostvarivanja dodatne financijske potpore za uključivanje osoba s manje mogućnosti i osoba u pratnji. Također su pružene informacije o natječaju za 2027. godinu i oblicima podrške koje Agencija za mobilnost i programe Europske unije pruža potencijalnim prijaviteljima.
-Više informacija o Simpoziju pronađite na službenoj stranici SOIH-a.
-Objavljeno: 01.12.2026.
+Gruzijskim vlastima i dalje onemogućeno primanje financijske potpore u okviru programa Erasmus+
+Smjernice koje je Europska komisija objavila u veljači 2026. godine za provedbu odredbe kojom se gruzijske vlasti isključuju iz financiranja u okviru programa Erasmus+ ostaju i dalje na snazi.
+Ograničenja su uvedena kao odgovor na politička zbivanja u Gruziji radi zaštite financijskih interesa Europske unije, a odluka se temelji na Zaključcima Vijeća Europske unije od 19. prosinca 2024. Prema smjernicama, za financiranje  nisu prihvatljiva središnja državna tijela, lokalne vlasti, agencije i poduzeća u državnom vlasništvu Gruzije. Budu li takve organizacije navedene kao partneri u projektnoj prijavi, smatrat će se neprihvatljivima. Istodobno, škole, sveučilišta i druge organizacije iz Gruzije, uključujući javne ustanove i ustanove koje se financiraju javnim sredstvima, i dalje mogu sudjelovati u Erasmus+ aktivnostima i ostvarivati financiranje.
+Gruzijske vlasti mogu ostati uključene u projekte kao pridruženi partneri ili organizacije domaćini aktivnosti mobilnosti, pod uvjetom da ne primaju financijsku potporu iz programa. Europska komisija navodi kako su moguće dodatne izmjene ili pojašnjenja ove odredbe, ovisno o razvoju političke situacije i odnosa između Europske unije i Gruzije.
+Objavljeno: 03.12.2026.
 /
-Zadnje ažurirano: 01.12.2026.
+Zadnje ažurirano: 03.12.2026.
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
 Pošalji e-poruku
@@ -189,7 +187,7 @@ Odbijam sve
 Prihvaćam sve
 
 == POVEZNICE ==
-Preskoči na sadržaj | https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-europske-unije-na-31-hrvatskom-simpoziju-osoba-s-invaliditetom
+Preskoči na sadržaj | https://www.ampeu.hr/novosti/gruzijskim-vlastima-i-dalje-onemoguceno-primanje-financijske-potpore-u-okviru-programa-erasmus
 Programi | https://www.ampeu.hr/programi
 Erasmus+ | https://www.ampeu.hr/programi/erasmus
 Područja programa Erasmus+ | https://www.ampeu.hr/programi/erasmus/podrucja-programa-erasmus
@@ -290,7 +288,6 @@ Izjava o pristupačnosti | https://www.ampeu.hr/o-nama/izjava-o-pristupacnosti
 Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
 Naslovnica | https://www.ampeu.hr/
-službenoj stranici SOIH-a | https://www.soih.hr/soih-novosti-detaljno/31-hrvatski-simpozij-osoba-s-invaliditetom-s-medunarodnim-sudjelovanjem-svecano-odrzan
 Preuzmi publikacije | https://www.ampeu.hr/publikacije
 Prijavi se na Vjesnik AMPEU-a | https://newsletteri.ampeu.hr/
 Frankopanska 26, zgrada Leksikografskog zavoda Miroslav Krleža, HR - 10000 Zagreb | https://maps.app.goo.gl/Pj5NBubxdGVVoJaB7

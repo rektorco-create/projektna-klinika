@@ -1,8 +1,8 @@
 URL: https://www.ampeu.hr/novosti
-Snimljeno: 2026-12-03T00:19:36+00:00
-Naslov: Novosti - Ampeu | Agencija za mobilnost i programe Europske Unije
+Snimljeno: 2026-12-04T03:06:07+00:00
+Naslov: Novosti - Agencija za mobilnost i programe Europske Unije
 
-Novosti - Ampeu | Agencija za mobilnost i programe Europske Unije
+Novosti - Agencija za mobilnost i programe Europske Unije
 Preskoči na sadržaj
 Toggle main menu visibility
 Programi
@@ -126,6 +126,9 @@ Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju vi
 DOZNAJ VIŠE
 Novosti
 Erasmus+
+03.12.2026.
+Gruzijskim vlastima i dalje onemogućeno primanje financijske potpore u okviru programa Erasmus+
+Erasmus+
 01.12.2026.
 U Zagrebu održan međunarodni sastanak djelatnika nacionalnih agencija za Erasmus+ u području mladih
 Obrazovanje odraslih
@@ -179,9 +182,6 @@ Projekti mobilnosti u obrazovanju odraslih: održana radionica u Slavonskom Brod
 Natječaj za srednje škole iz cijele EU: Kako trgovinski sporazumi EU-a mogu promicati demokratske vrijednosti?
 30.10.2026.
 Nagradni natječaj „Moj zeleni zaokret“
-Obrazovanje odraslih
-26.10.2026.
-Od ideje do Erasmus+ projekta: Poziv na radionicu za potencijalne prijavitelje u području obrazovanja odraslih – priprema projektnih prijedloga u okviru Ključne aktivnosti 1 (KA1)
 12345678
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
@@ -341,6 +341,7 @@ Izjava o pristupačnosti | https://www.ampeu.hr/o-nama/izjava-o-pristupacnosti
 Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
 DOZNAJ VIŠE | https://www.ampeu.hr/novosti/kroz-erasmus-i-europske-snage-solidarnosti-hrvatskoj-u-2027-na-raspolaganju-vise-od-56-milijuna-eura
+Erasmus+ 03.12.2026. Gruzijskim vlastima i dalje onemogućeno primanje financijske potpore u okviru programa Erasmus+ | https://www.ampeu.hr/novosti/gruzijskim-vlastima-i-dalje-onemoguceno-primanje-financijske-potpore-u-okviru-programa-erasmus
 Erasmus+ 01.12.2026. U Zagrebu održan međunarodni sastanak djelatnika nacionalnih agencija za Erasmus+ u području mladih | https://www.ampeu.hr/novosti/u-zagrebu-odrzan-medunarodni-sastanak-djelatnika-nacionalnih-agencija-za-erasmus-u-podrucju-mladih
 Obrazovanje odraslih 01.12.2026. Agencija za mobilnost i programe Europske unije na 31. hrvatskom simpoziju osoba s invaliditetom | https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-europske-unije-na-31-hrvatskom-simpoziju-osoba-s-invaliditetom
 Obrazovanje odraslih 01.12.2026. Zajedno prema novim Erasmus+ projektima u obrazovanju odraslih | https://www.ampeu.hr/novosti/zajedno-prema-novim-erasmus-projektima-u-obrazovanju-odraslih
@@ -360,7 +361,6 @@ Erasmus+ 06.11.2026. Mogućnosti financiranja iz programa i instrumenata EU-a: k
 Obrazovanje odraslih 06.11.2026. Projekti mobilnosti u obrazovanju odraslih: održana radionica u Slavonskom Brodu, ne propustite radionicu u Zagrebu | https://www.ampeu.hr/novosti/projekti-mobilnosti-u-obrazovanju-odraslih-odrzana-radionica-u-slavonskom-brodu-ne-propustite-radionicu-u-zagrebu
 03.11.2026. Natječaj za srednje škole iz cijele EU: Kako trgovinski sporazumi EU-a mogu promicati demokratske vrijednosti? | https://www.ampeu.hr/novosti/natjecaj-za-srednje-skole-iz-cijele-eu-kako-trgovinski-sporazumi-eu-a-mogu-promicati-demokratske-vrijednosti
 30.10.2026. Nagradni natječaj „Moj zeleni zaokret“ | https://www.ampeu.hr/novosti/nagradni-natjecaj-moj-zeleni-zaokret
-Obrazovanje odraslih 26.10.2026. Od ideje do Erasmus+ projekta: Poziv na radionicu za potencijalne prijavitelje u području obrazovanja odraslih – priprema projektnih prijedloga u okviru Ključne aktivnosti 1 (KA1) | https://www.ampeu.hr/novosti/od-ideje-do-erasmus-projekta-poziv-na-radionicu-za-potencijalne-prijavitelje-u-podrucju-obrazovanja-odraslih-priprema-projektnih-prijedloga-u-okviru-kljucne-aktivnosti-1-ka1-1121
 1 | https://www.ampeu.hr/novosti
 2 | https://www.ampeu.hr/novosti?page=1
 3 | https://www.ampeu.hr/novosti?page=2

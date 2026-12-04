@@ -1,5 +1,5 @@
 URL: https://mzom.gov.hr/istaknute-teme/natjecaji-196/196
-Snimljeno: 2026-12-03T00:18:29+00:00
+Snimljeno: 2026-12-04T03:04:56+00:00
 Naslov: Ministarstvo znanosti, obrazovanja i mladih - Natječaji
 
 Ministarstvo znanosti, obrazovanja i mladih - Natječaji
@@ -48,7 +48,8 @@ Pozivi na intervju
 Javna objava rješenja
 Od:
 Do:
-Pronađeno 1562 natječaja.
+Pronađeno 1563 natječaja.
+Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima)Rok: 17. prosinca 2026. 03.12.2026. | Javni pozivi | Znanost i tehnologija
 Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028.Rok: 23. travnja 2027. 30.11.2026. | Natječaji | Međunarodna suradnja
 Javni poziv Vijeća Europe mladim delegatima za sudjelovanje u inicijativi „Pomlađivanje politike“ u 2027. godiniRok za prijavu: 30. studenoga 2026. do 23:59 sati 24.11.2026. | Javni pozivi | Stručna i radna tijela i povjerenstva
 Javna objava rješenja o prijamu u državnu službu 23.11.2026. | Zapošljavanje u Ministarstvu | Javna objava rješenja
@@ -61,7 +62,6 @@ Rok za podnošenje projektnih prijedloga u prvoj fazi prijave (pretprijava): 11.
 Rok za podnošenje projektnih prijedloga u drugoj fazi prijave: 16. lipnja 2027. godine do 14:00 sati
 05.11.2026. | Javni pozivi | Znanost i tehnologija
 Poziv Europskoga sveučilišnog instituta za prijave na poslijediplomske studije za 2027. godinuRok: 15. siječnja 2027. 05.11.2026. | Stranica
-Javni poziv za iskazivanjem interesa stručnih suradnika osnovnih i srednjih škola te učeničkih domova za nabavkom mjernih instrumenata za školsku godinu 2026./2027. Rok: 20. studenoga 2026. godine do 12:00 sati 03.11.2026. | Javni pozivi | Odgoj i obrazovanje
 « Prethodna
 1
 2
@@ -112,6 +112,7 @@ Istaknute teme | https://mzom.gov.hr/istaknute-teme/11
 Kontakti | https://mzom.gov.hr/kontakti/177
 Ustanove | https://mzom.gov.hr/ustanove/103
 HITNI KONTAKTI | https://mzom.gov.hr/hitni-kontakti/3611
+Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima) | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/8212
 Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-2028/8206
 Javni poziv Vijeća Europe mladim delegatima za sudjelovanje u inicijativi „Pomlađivanje politike“ u 2027. godini | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-vijeca-europe-mladim-delegatima-za-sudjelovanje-u-inicijativi-pomladjivanje-politike-u-2027-godini/8190
 Javna objava rješenja o prijamu u državnu službu | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javna-objava-rjesenja-o-prijamu-u-drzavnu-sluzbu/483
@@ -121,7 +122,6 @@ Javni poziv za dodjelu novčane potpore za pokriće dijela troškova prijevoza z
 Natječaj za stipendije Narodne Republike Kine u akademskoj godini 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-narodne-republike-kine-u-akademskoj-godini-2027-2028/8156
 Poziv na dostavu projektnih prijedloga u sklopu RCH poziva 2027. godine | https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-dostavu-projektnih-prijedloga-u-sklopu-rch-poziva-2027-godine/8153
 Poziv Europskoga sveučilišnog instituta za prijave na poslijediplomske studije za 2027. godinu | https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-europskoga-sveucilisnog-instituta-za-prijave-na-poslijediplomske-studije-za-2027-godinu/8149
-Javni poziv za iskazivanjem interesa stručnih suradnika osnovnih i srednjih škola te učeničkih domova za nabavkom mjernih instrumenata za školsku godinu 2026./2027. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-iskazivanjem-interesa-strucnih-suradnika-osnovnih-i-srednjih-skola-te-ucenickih-domova-za-nabavkom-mjernih-instrumenata-za-skolsku-godinu-2026-2027/8143
 1 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

@@ -1,0 +1,91 @@
+{
+ "dan": "2026-12-03",
+ "snimljeno": "2026-12-04T03:04:23+00:00",
+ "ukupno": {
+  "greska": "HTTP 404",
+  "tijelo": "{\"error\":\"not found\"}"
+ },
+ "stranice": {
+  "hits": [
+   {
+    "count": 1,
+    "path_id": 117256599,
+    "path": "/",
+    "event": false,
+    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-03",
+      "hourly": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     }
+    ]
+   }
+  ],
+  "total": 1,
+  "more": false
+ },
+ "izvori": {
+  "stats": [
+   {
+    "name": "",
+    "count": 1,
+    "ref_scheme": "o"
+   }
+  ],
+  "more": false
+ },
+ "drzave": {
+  "stats": [
+   {
+    "id": "HR",
+    "name": "Croatia",
+    "count": 6
+   },
+   {
+    "id": "AT",
+    "name": "Austria",
+    "count": 1
+   },
+   {
+    "id": "BR",
+    "name": "Brazil",
+    "count": 1
+   },
+   {
+    "id": "SE",
+    "name": "Sweden",
+    "count": 1
+   }
+  ],
+  "more": false
+ }
+}

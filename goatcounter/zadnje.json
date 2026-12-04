@@ -1,17 +1,66 @@
 {
- "dan": "2026-12-02",
- "snimljeno": "2026-12-03T00:17:57+00:00",
+ "dan": "2026-12-03",
+ "snimljeno": "2026-12-04T03:04:23+00:00",
  "ukupno": {
   "greska": "HTTP 404",
   "tijelo": "{\"error\":\"not found\"}"
  },
  "stranice": {
-  "hits": [],
-  "total": 0,
+  "hits": [
+   {
+    "count": 1,
+    "path_id": 117256599,
+    "path": "/",
+    "event": false,
+    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-03",
+      "hourly": [
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     }
+    ]
+   }
+  ],
+  "total": 1,
   "more": false
  },
  "izvori": {
-  "stats": [],
+  "stats": [
+   {
+    "name": "",
+    "count": 1,
+    "ref_scheme": "o"
+   }
+  ],
   "more": false
  },
  "drzave": {
@@ -19,21 +68,21 @@
    {
     "id": "HR",
     "name": "Croatia",
-    "count": 16
+    "count": 6
+   },
+   {
+    "id": "AT",
+    "name": "Austria",
+    "count": 1
+   },
+   {
+    "id": "BR",
+    "name": "Brazil",
+    "count": 1
    },
    {
     "id": "SE",
     "name": "Sweden",
-    "count": 2
-   },
-   {
-    "id": "IE",
-    "name": "Ireland",
-    "count": 1
-   },
-   {
-    "id": "US",
-    "name": "United States",
     "count": 1
    }
   ],
