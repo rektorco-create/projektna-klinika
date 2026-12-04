@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: "7 2 * * *"
   workflow_dispatch:
+    inputs:
+      samo_goatcounter:
+        description: "Snimi samo GoatCounter (bez davatelja)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,6 +41,7 @@ jobs:
       - name: Snimka
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+          SAMO_GOATCOUNTER: ${{ inputs.samo_goatcounter && '1' || '' }}
         run: python3 main/.github/podaci/snimi.py out
 
       - name: Spremi

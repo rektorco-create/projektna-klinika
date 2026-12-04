@@ -11,6 +11,7 @@ Poštuje robots.txt: adrese koje robots zabranjuje se ne otvaraju.
 """
 import datetime, hashlib, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, urllib.robotparser
 from html.parser import HTMLParser
+from zoneinfo import ZoneInfo
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out"
 UA = "ProjektnaKlinikaBot/1.0 (+https://projektnaklinika.enter.fit; rektor.co@gmail.com)"
@@ -189,13 +190,22 @@ def goatcounter():
     tok = os.environ.get("GOATCOUNTER_TOKEN", "").strip()
     d = os.path.join(OUT, "goatcounter")
     os.makedirs(d, exist_ok=True)
-    jucer = (datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=1))) - datetime.timedelta(days=1)).date().isoformat()
-    rez = {"dan": jucer, "snimljeno": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
+    # Jučerašnji dan po zagrebačkom vremenu (ljetno/zimsko računanje vremena preko zoneinfo).
+    # API traži start/end kao RFC3339 datum-vrijeme zaokružen na sat; samo datum („2026-12-03“)
+    # API ne čita kao cijeli dan (ukupno je vraćalo 404, stranice samo dio dana).
+    zg = ZoneInfo("Europe/Zagreb")
+    danas_zg = datetime.datetime.now(zg).date()
+    jucer_d = danas_zg - datetime.timedelta(days=1)
+    jucer = jucer_d.isoformat()
+    def utc(d):
+        return datetime.datetime(d.year, d.month, d.day, tzinfo=zg).astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    rez = {"dan": jucer, "snimljeno": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+           "razdoblje": {"start": utc(jucer_d), "end": utc(danas_zg)}}
     if not tok:
         rez["greska"] = "nema tajne GOATCOUNTER_TOKEN u postavkama repozitorija"
     else:
         base = "https://projektnaklinika.goatcounter.com/api/v0"
-        q = urllib.parse.urlencode({"start": jucer, "end": jucer})
+        q = urllib.parse.urlencode({"start": utc(jucer_d), "end": utc(danas_zg)})
         for k, put in (("ukupno", f"/stats/total?{q}"), ("stranice", f"/stats/hits?{q}&limit=50"), ("izvori", f"/stats/toprefs?{q}&limit=30"),
                        ("drzave", f"/stats/locations?{q}&limit=15")):
             try:
@@ -213,5 +223,8 @@ def goatcounter():
 
 if __name__ == "__main__":
     goatcounter()
-    davatelji()
+    # Ručno pokretanje samo GoatCountera ne smije dirati snimku davatelja
+    # (inače bi jutarnja provjera propustila poveznice viđene u međuvremenu).
+    if os.environ.get("SAMO_GOATCOUNTER", "").lower() not in ("1", "true", "da"):
+        davatelji()
     print("Gotovo.")
