@@ -36,7 +36,7 @@ jobs:
           else
             mkdir out && cd out && git init -b podaci && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}"
           fi
-          rm -rf out/davatelji/novo
+          if [ "${{ inputs.samo_goatcounter }}" != "true" ]; then rm -rf out/davatelji/novo; fi
 
       - name: Snimka
         env:
