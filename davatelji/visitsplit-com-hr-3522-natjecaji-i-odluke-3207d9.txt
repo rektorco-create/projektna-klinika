@@ -1,5 +1,5 @@
 URL: https://visitsplit.com/hr/3522/natjecaji-i-odluke
-Snimljeno: 2026-12-04T13:20:19+00:00
+Snimljeno: 2026-12-05T10:34:37+00:00
 Naslov: Turistička zajednica grada Splita - Natječaji i odluke
 
 Turistička zajednica grada Splita - Natječaji i odluke
@@ -171,6 +171,8 @@ ADVENTSKO RAZGLEDAVANJE VELOG VAROŠA
 HUMANITARNI BUVLJAK ETNOGRAFSKOG
 5.12.26. - 19.12.26.
 Božićne radionice u Muzeju grada Splita
+5.12.26. - 31.12.26.
+Blagdani kod Meštrovića
 6.12.26. - 20.12.26.
 BLAGDANSKA ČAROLIJA U ZOO VRTU SPLIT
 7.12.26. - 11.12.26.
@@ -185,8 +187,6 @@ UKOLO 2026– Zimsko skate natjecanje i koncerti
 Mini ZVJERINJAK predstavlja Sataraxz – audiovizualni eksperiment u Beton kinu
 12.12.26. - 19.12.26.
 CANDELIGHT KONCERTI U SPLITU - prosinac
-12.12.26. - 12.12.26.
-A DI SI TI? - tradicionalna humanitarna akcija
 Ostanite u kontaktu
 Facebook
 Twitter
@@ -311,6 +311,7 @@ BOŽIČNI JUDO TURNIR | https://visitsplit.com/hr/8347/bozicni-judo-turnir
 ADVENTSKO RAZGLEDAVANJE VELOG VAROŠA | https://visitsplit.com/hr/8355/adventsko-razgledavanje-velog-varosa
 HUMANITARNI BUVLJAK ETNOGRAFSKOG | https://visitsplit.com/hr/8360/humanitarni-buvljak-etnografskog
 Božićne radionice u Muzeju grada Splita | https://visitsplit.com/hr/8363/bozicne-radionice-u-muzeju-grada-splita
+Blagdani kod Meštrovića | https://visitsplit.com/hr/8369/blagdani-kod-mestrovica
 BLAGDANSKA ČAROLIJA U ZOO VRTU SPLIT | https://visitsplit.com/hr/8357/blagdanska-carolija-u-zoo-vrtu-split
 SMOTRA SVEUČILIŠTA U SPLITU 2026 | https://visitsplit.com/hr/8362/smotra-sveucilista-u-splitu-2026
 Međunarodna konferencija „AI u gastronomiji – Split 2026” | https://visitsplit.com/hr/8367/medunarodna-konferencija-ai-u-gastronomiji-split-2026
@@ -318,7 +319,6 @@ PRVI SPLITSKI KNJIŽEVNI ADVENT BY SPLITSKI KANTUN! | https://visitsplit.com/hr/
 UKOLO 2026– Zimsko skate natjecanje i koncerti | https://visitsplit.com/hr/8339/ukolo-2026-zimsko-skate-natjecanje-i-koncerti
 Mini ZVJERINJAK predstavlja Sataraxz – audiovizualni eksperiment u Beton kinu | https://visitsplit.com/hr/8359/mini-zvjerinjak-predstavlja-sataraxz-audiovizualni-eksperiment-u-beton-kinu
 CANDELIGHT KONCERTI U SPLITU - prosinac | https://visitsplit.com/hr/8293/candelight-koncerti-u-splitu-prosinac
-A DI SI TI? - tradicionalna humanitarna akcija | https://visitsplit.com/hr/8338/a-di-si-ti-tradicionalna-humanitarna-akcija
 Linkovi | https://visitsplit.com/hr/1318/linkovi
 Cookie policy | https://visitsplit.com/hr/1069/cookie-policy
 Zaštita osobnih podataka - GDPR | https://visitsplit.com/hr/4419/zastita-osobnih-podataka-gdpr

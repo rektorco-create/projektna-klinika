@@ -1,5 +1,5 @@
 URL: https://esf.hr/esfplus/natjecaji/zdravstvo/
-Snimljeno: 2026-12-04T13:18:03+00:00
+Snimljeno: 2026-12-05T10:32:30+00:00
 Naslov: Zdravstvo - Europski socijalni fond
 
 Zdravstvo - Europski socijalni fond
@@ -77,7 +77,7 @@ Zapošljavanje mladih
 Socijalne inovacije
 Strateške operacije
 Materijalna deprivacija
-2
+29
 Socijalno uključivanje
 Obrazovanje i cjeloživotno učenje
 4
@@ -289,7 +289,7 @@ Naslovna | https://esf.hr/esfplus
 Natječaji | https://esf.hr/esfplus/natjecaji/
 2 Zdravstvo | https://esf.hr/esfplus/natjecaji/zdravstvo/
 Strateške operacije | https://esf.hr/esfplus/natjecaji/strateske-operacije/
-2 Socijalno uključivanje | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
+29 Socijalno uključivanje | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
 4 Natječaji | https://esf.hr/esfplus/natjecaji/natjecaji/
 Resetiraj | https://esf.hr/esfplus/natjecaji/zdravstvo/
 Nastavak podrške integracije sustava zdravstva i socijalne skrbi kroz unaprjeđenje dostupnosti usluga dugotrajne skrbi u zajednici | https://esf.hr/esfplus/natjecaji/zdravstvo/nastavak-podrske-integracije-sustava-zdravstva-i-socijalne-skrbi-kroz-unaprjedenje-dostupnosti-usluga-dugotrajne-skrbi-u-zajednici/

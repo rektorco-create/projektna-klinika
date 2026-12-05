@@ -1,0 +1,193 @@
+{
+ "dan": "2026-12-04",
+ "snimljeno": "2026-12-05T10:32:06+00:00",
+ "razdoblje": {
+  "start": "2026-12-03T23:00:00Z",
+  "end": "2026-12-04T23:00:00Z"
+ },
+ "ukupno": {
+  "greska": "HTTP 404",
+  "tijelo": "{\"error\":\"not found\"}"
+ },
+ "stranice": {
+  "hits": [
+   {
+    "count": 2,
+    "path_id": 117256599,
+    "path": "/",
+    "event": false,
+    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-04",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 2,
+      "weekly": 2,
+      "monthly": 2
+     },
+     {
+      "day": "2026-12-05",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   },
+   {
+    "count": 1,
+    "path_id": 131643260,
+    "path": "/pozivi/npoo-skolske-sportske-dvorane-grupa-2.html",
+    "event": false,
+    "title": "NPOO – izgradnja i opremanje školskih sportskih dvorana (Grupa 2) – rok 31. 12. 2026. | Projektna klinika",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-04",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-05",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   }
+  ],
+  "total": 3,
+  "more": false
+ },
+ "izvori": {
+  "stats": [
+   {
+    "name": "",
+    "count": 1,
+    "ref_scheme": "o"
+   },
+   {
+    "id": "Facebook",
+    "name": "Facebook",
+    "count": 1,
+    "ref_scheme": "c"
+   }
+  ],
+  "more": false
+ },
+ "drzave": {
+  "stats": [
+   {
+    "id": "HR",
+    "name": "Croatia",
+    "count": 2
+   },
+   {
+    "id": "SE",
+    "name": "Sweden",
+    "count": 1
+   }
+  ],
+  "more": false
+ }
+}

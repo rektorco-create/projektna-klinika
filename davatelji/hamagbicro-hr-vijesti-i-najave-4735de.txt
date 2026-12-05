@@ -1,5 +1,5 @@
 URL: https://hamagbicro.hr/vijesti-i-najave/
-Snimljeno: 2026-12-04T13:19:48+00:00
+Snimljeno: 2026-12-05T10:34:08+00:00
 Naslov: Vijesti i najave | HAMAG BICRO
 
 Vijesti i najave | HAMAG BICRO
@@ -67,6 +67,9 @@ BESPOVRATNE POTPORE
 PODRŠKA RAZVOJU POSLOVANJA
 MEĐUNARODNA SURADNJA
 SVE
+BOND
+Studijsko putovanje članica Mreže BOND u Stuttgart i Karlsruhe – razmjena znanja i primjera dobre prakse
+4. prosinca 2026.
 Vijesti i najave
 Objavljen natječaj EUREKA Poticaj – do 200.000 eura bespovratnih sredstava za međunarodne inovacijske projekte
 2. prosinca 2026.
@@ -124,9 +127,6 @@ ENGASCO je najinovativniji hrvatski startup u 2026. godini
 Vijesti i najave
 Treba li Hrvatska imati državni VC fond: modeli, rizici i alternative
 16. listopada 2026.
-Bespovratne potpore
-INFORMATIVNE RADIONICE PROJEKTA SEAS, Zadar i Split
-14. listopada 2026.
 1
 2
 3
@@ -242,6 +242,7 @@ BESPOVRATNE POTPORE | https://hamagbicro.hr/vijesti-i-najave/bespovratne-potpore
 PODRŠKA RAZVOJU POSLOVANJA | https://hamagbicro.hr/vijesti-i-najave/podrska-razvoju-poslovanja
 MEĐUNARODNA SURADNJA | https://hamagbicro.hr/vijesti-i-najave/medunarodna-suradnja/
 SVE | https://hamagbicro.hr/vijesti-i-najave/
+Studijsko putovanje članica Mreže BOND u Stuttgart i Karlsruhe – razmjena znanja i primjera dobre prakse | https://hamagbicro.hr/studijsko-putovanje-clanica-mreze-bond-u-stuttgart-i-karlsruhe-razmjena-znanja-i-primjera-dobre-prakse/
 Objavljen natječaj EUREKA Poticaj – do 200.000 eura bespovratnih sredstava za međunarodne inovacijske projekte | https://hamagbicro.hr/objavljen-natjecaj-eureka-poticaj-do-200-000-eura-bespovratnih-sredstava-za-medunarodne-inovacijske-projekte/
 Predstavnici HAMAG-BICRO-a u Bruxellesu predstavljaju hrvatski model financiranja poduzetništva sredstvima Europskog socijalnog fonda plus | https://hamagbicro.hr/predstavnici-hamag-bicro-a-u-bruxellesu-predstavljaju-hrvatski-model-financiranja-poduzetnistva-sredstvima-europskog-socijalnog-fonda-plus/
 Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima) | https://hamagbicro.hr/javni-poziv-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/
@@ -261,7 +262,6 @@ Hrvatske inovacije u Oslu: HAMAG-BICRO otvara nove prilike za međunarodnu surad
 HAMAG-BICRO dio nove priče o zelenoj budućnosti Hrvatske | https://hamagbicro.hr/hamag-bicro-dio-nove-price-o-zelenoj-buducnosti-hrvatske/
 ENGASCO je najinovativniji hrvatski startup u 2026. godini | https://hamagbicro.hr/engasco-je-najinovativniji-hrvatski-startup-u-2026-godini/
 Treba li Hrvatska imati državni VC fond: modeli, rizici i alternative | https://hamagbicro.hr/treba-li-hrvatska-imati-drzavni-vc-fond-modeli-rizici-i-alternative/
-INFORMATIVNE RADIONICE PROJEKTA SEAS, Zadar i Split | https://hamagbicro.hr/informativne-radionice-projekta-seas-zadar-i-split/
 1 | https://hamagbicro.hr/vijesti-i-najave/
 2 | https://hamagbicro.hr/vijesti-i-najave/page/2/
 3 | https://hamagbicro.hr/vijesti-i-najave/page/3/

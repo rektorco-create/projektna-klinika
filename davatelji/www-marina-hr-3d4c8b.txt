@@ -1,5 +1,5 @@
 URL: https://www.marina.hr/
-Snimljeno: 2026-12-04T13:22:42+00:00
+Snimljeno: 2026-12-05T10:36:48+00:00
 Naslov: Početna stranica - Općina Marina
 
 Početna stranica - Općina Marina
@@ -40,21 +40,9 @@ Službeni glasnici
 Općinski proračun
 Javna nabava
 Novosti
-OBAVIJEST O ODRŽAVANJU TERENSKO-POKAZNE VJEŽBE SUSTAVA CIVILNE ZAŠTITE OPĆINE MARINA – DV MARINA, PO GUSTIRNA
-Sri, 02.12.2026
-11:14
-Novosti
-Odluka o zatvaranju za sav promet LC 67220 Blizna Donja (Ž6129) – Blizna Gonja – Bristivica (Ž6129)
-Pon, 30.11.2026
-14:06
-Novosti
-IZVJEŠĆE O PROVEDENOM SAVJETOVANJU S JAVNOŠĆU U POSTUPKU DONOŠENJA PRAVILNIKA O IZMJENAMA PRAVILNIKA O DODJELI STIPENDIJA STUDENTIMA S PODRUČJA OPĆINE MARINA
-Čet, 26.11.2026
-09:22
-Novosti, Savjetovanja sa zainteresiranom javnoscu
-PRIOPĆENJE ZA JAVNOST VODOVODA I KANALIZACIJE D.O.O. SPLIT – OPĆINA MARINA – VODA UREDNA
-Sri, 25.11.2026
-14:50
+Zaključak o isplati pomoći umirovljenicima i osobama slabijeg imovinskog stanja s područja općine Marina za božićne blagdane (božićnica) za 2026. godinu
+Pet, 04.12.2026
+16:51
 Novosti
 OBAVIJEST O ODRŽAVANJU TERENSKO-POKAZNE VJEŽBE SUSTAVA CIVILNE ZAŠTITE OPĆINE MARINA – DV MARINA, PO GUSTIRNA
 Sri, 02.12.2026
@@ -68,6 +56,18 @@ IZVJEŠĆE O PROVEDENOM SAVJETOVANJU S JAVNOŠĆU U POSTUPKU DONOŠENJA PRAVILNI
 Čet, 26.11.2026
 09:22
 Novosti, Savjetovanja sa zainteresiranom javnoscu
+Zaključak o isplati pomoći umirovljenicima i osobama slabijeg imovinskog stanja s područja općine Marina za božićne blagdane (božićnica) za 2026. godinu
+Pet, 04.12.2026
+16:51
+Novosti
+OBAVIJEST O ODRŽAVANJU TERENSKO-POKAZNE VJEŽBE SUSTAVA CIVILNE ZAŠTITE OPĆINE MARINA – DV MARINA, PO GUSTIRNA
+Sri, 02.12.2026
+11:14
+Novosti
+Odluka o zatvaranju za sav promet LC 67220 Blizna Donja (Ž6129) – Blizna Gonja – Bristivica (Ž6129)
+Pon, 30.11.2026
+14:06
+Novosti
 Page1
 Page2
 Page3
@@ -116,15 +116,15 @@ Page1
 Page2
 Page3
 Pogledaj sve
+Službeni glasnik 36/2026
+Pet, 04.12.2026
+16:44
 Službeni glasnik 35/2026
 Čet, 03.12.2026
 12:17
 Službeni glasnik 34/2026
 Sri, 02.12.2026
 11:33
-Službeni glasnik 33/2026
-Uto, 01.12.2026
-13:31
 Page1
 Page2
 Page3
@@ -185,15 +185,15 @@ Page2
 Page3
 Pogledaj sve
 Službeni glasnici
+Službeni glasnik 36/2026
+Pet, 04.12.2026
+16:44
 Službeni glasnik 35/2026
 Čet, 03.12.2026
 12:17
 Službeni glasnik 34/2026
 Sri, 02.12.2026
 11:33
-Službeni glasnik 33/2026
-Uto, 01.12.2026
-13:31
 Page1
 Page2
 Page3
@@ -459,10 +459,10 @@ Prostorno planiranje | https://www.marina.hr/prostorno-planiranje/
 Službeni glasnici | https://www.marina.hr/sluzbeni-glasnik/
 Općinski proračun | https://www.marina.hr/opcinski-proracun/
 Javna nabava | https://www.marina.hr/javna-nabava/
+Zaključak o isplati pomoći umirovljenicima i osobama slabijeg imovinskog stanja s područja općine Marina za božićne blagdane (božićnica) za 2026. godinu Pet, 04.12.2026 16:51 Novosti | https://www.marina.hr/zakljucak-o-isplati-pomoci-umirovljenicima-i-osoba-slabijeg-imovinskog-stanja-s-podrucja-opcine-marina-za-bozicne-blagdane-bozicnica-za-2026-godinu/
 OBAVIJEST O ODRŽAVANJU TERENSKO-POKAZNE VJEŽBE SUSTAVA CIVILNE ZAŠTITE OPĆINE MARINA – DV MARINA, PO GUSTIRNA Sri, 02.12.2026 11:14 Novosti | https://www.marina.hr/obavijest-o-odrzavanju-terensko-pokazne-vjezbe-sustava-civilne-zastite-opcine-marina-dv-marina-po-gustirna/
 Odluka o zatvaranju za sav promet LC 67220 Blizna Donja (Ž6129) – Blizna Gonja – Bristivica (Ž6129) Pon, 30.11.2026 14:06 Novosti | https://www.marina.hr/odluka-o-zatvaranju-za-sav-promet-lc-67220-blizna-donja-z6129-blizna-gonja-bristivica-z6129/
 IZVJEŠĆE O PROVEDENOM SAVJETOVANJU S JAVNOŠĆU U POSTUPKU DONOŠENJA PRAVILNIKA O IZMJENAMA PRAVILNIKA O DODJELI STIPENDIJA STUDENTIMA S PODRUČJA OPĆINE MARINA Čet, 26.11.2026 09:22 Novosti, Savjetovanja sa zainteresiranom javnoscu | https://www.marina.hr/izvjesce-o-provedenom-savjetovanju-s-javnoscu-u-postupku-donosenja-pravilnika-o-izmjenama-pravilnika-o-dodjeli-stipendija-studentima-s-podrucja-opcine-marina/
-PRIOPĆENJE ZA JAVNOST VODOVODA I KANALIZACIJE D.O.O. SPLIT – OPĆINA MARINA – VODA UREDNA Sri, 25.11.2026 14:50 Novosti | https://www.marina.hr/priopcenje-za-javnost-vodovoda-i-kanalizacije-d-o-o-split-opcina-marina-voda-uredna/
 Page2 | https://www.marina.hr/?e-page-b29be0c=2
 Page3 | https://www.marina.hr/?e-page-b29be0c=3
 Pogledaj sve | https://www.marina.hr/novosti/
@@ -484,9 +484,9 @@ Odluka o dodjeli financijskih sredstava za financiranje programskih sadržaja el
 Page2 | https://www.marina.hr/?e-page-8b82c1b=2
 Page3 | https://www.marina.hr/?e-page-8b82c1b=3
 Pogledaj sve | https://www.marina.hr/natjecaji/
+Službeni glasnik 36/2026 Pet, 04.12.2026 16:44 | https://www.marina.hr/sluzbeni-glasnik-36-2026/
 Službeni glasnik 35/2026 Čet, 03.12.2026 12:17 | https://www.marina.hr/sluzbeni-glasnik-35-2026/
 Službeni glasnik 34/2026 Sri, 02.12.2026 11:33 | https://www.marina.hr/sluzbeni-glasnik-34-2026-2/
-Službeni glasnik 33/2026 Uto, 01.12.2026 13:31 | https://www.marina.hr/sluzbeni-glasnik-33-2026/
 Page2 | https://www.marina.hr/?e-page-60d0224=2
 Page3 | https://www.marina.hr/?e-page-60d0224=3
 Pogledaj sve | https://www.marina.hr/sluzbeni-glasnik/

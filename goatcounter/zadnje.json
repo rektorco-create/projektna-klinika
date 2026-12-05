@@ -1,163 +1,26 @@
 {
- "dan": "2026-12-03",
- "snimljeno": "2026-12-04T13:17:40+00:00",
+ "dan": "2026-12-04",
+ "snimljeno": "2026-12-05T10:32:06+00:00",
  "razdoblje": {
-  "start": "2026-12-02T23:00:00Z",
-  "end": "2026-12-03T23:00:00Z"
+  "start": "2026-12-03T23:00:00Z",
+  "end": "2026-12-04T23:00:00Z"
  },
  "ukupno": {
-  "total": 9,
-  "total_events": 2,
-  "total_utc": 9,
-  "stats": [
-   {
-    "day": "2026-12-03",
-    "hourly": [
-     0,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     2,
-     0,
-     5,
-     0,
-     0,
-     0,
-     1,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 9,
-    "weekly": 9,
-    "monthly": 9
-   },
-   {
-    "day": "2026-12-04",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 0
-   }
-  ]
+  "greska": "HTTP 404",
+  "tijelo": "{\"error\":\"not found\"}"
  },
  "stranice": {
   "hits": [
    {
-    "count": 5,
+    "count": 2,
     "path_id": 117256599,
     "path": "/",
     "event": false,
     "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
-    "max": 2,
-    "stats": [
-     {
-      "day": "2026-12-03",
-      "hourly": [
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       2,
-       0,
-       1,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 5,
-      "weekly": 5,
-      "monthly": 5
-     },
-     {
-      "day": "2026-12-04",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 131213760,
-    "path": "vodic-usluge-mdu-aktivnosti-za-djecu-2026",
-    "event": true,
-    "title": "Pogledajte usluge →",
     "max": 1,
     "stats": [
      {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "hourly": [
        0,
        0,
@@ -172,7 +35,7 @@
        0,
        1,
        0,
-       0,
+       1,
        0,
        0,
        0,
@@ -184,12 +47,12 @@
        0,
        0
       ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
+      "daily": 2,
+      "weekly": 2,
+      "monthly": 2
      },
      {
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "hourly": [
        0,
        0,
@@ -222,87 +85,17 @@
    },
    {
     "count": 1,
-    "path_id": 120316378,
-    "path": "naslovnica-vodic-mdu-aktivnosti-za-djecu-2026",
-    "event": true,
-    "title": "<div class=\"vg-art\"><svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Ilustracija: knjiga, lopta i note – aktivnosti za djecu\">\n<circle cx=\"160\" cy=\"124\" r=\"104\" fill=\"#fff\" opacity=\".1\"></circle>\n<g ",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-03",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-04",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120291443,
-    "path": "/vodici/mdu-aktivnosti-za-djecu-2026",
+    "path_id": 131643260,
+    "path": "/pozivi/npoo-skolske-sportske-dvorane-grupa-2.html",
     "event": false,
-    "title": "Kako se prijaviti na MDU poziv za edukativne, kulturne i sportske aktivnosti za djecu 2026. | Projektna klinika",
+    "title": "NPOO – izgradnja i opremanje školskih sportskih dvorana (Grupa 2) – rok 31. 12. 2026. | Projektna klinika",
     "max": 1,
     "stats": [
      {
-      "day": "2026-12-03",
+      "day": "2026-12-04",
       "hourly": [
+       0,
+       0,
        0,
        0,
        0,
@@ -324,8 +117,6 @@
        0,
        0,
        0,
-       0,
-       0,
        0
       ],
       "daily": 1,
@@ -333,79 +124,7 @@
       "monthly": 1
      },
      {
-      "day": "2026-12-04",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120285948,
-    "path": "/usluge",
-    "event": false,
-    "title": "Usluge – priprema prijava na natječaje i upravljanje EU projektima | Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-03",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-04",
+      "day": "2026-12-05",
       "hourly": [
        0,
        0,
@@ -437,25 +156,19 @@
     ]
    }
   ],
-  "total": 9,
+  "total": 3,
   "more": false
  },
  "izvori": {
   "stats": [
    {
     "name": "",
-    "count": 3,
+    "count": 1,
     "ref_scheme": "o"
    },
    {
     "id": "Facebook",
     "name": "Facebook",
-    "count": 2,
-    "ref_scheme": "c"
-   },
-   {
-    "id": "vodic",
-    "name": "vodic",
     "count": 1,
     "ref_scheme": "c"
    }
@@ -467,21 +180,11 @@
    {
     "id": "HR",
     "name": "Croatia",
-    "count": 8
+    "count": 2
    },
    {
     "id": "SE",
     "name": "Sweden",
-    "count": 2
-   },
-   {
-    "id": "AT",
-    "name": "Austria",
-    "count": 1
-   },
-   {
-    "id": "BR",
-    "name": "Brazil",
     "count": 1
    }
   ],

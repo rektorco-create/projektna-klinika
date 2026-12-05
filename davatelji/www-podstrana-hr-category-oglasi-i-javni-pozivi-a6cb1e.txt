@@ -1,5 +1,5 @@
 URL: https://www.podstrana.hr/category/oglasi-i-javni-pozivi/
-Snimljeno: 2026-12-04T13:22:13+00:00
+Snimljeno: 2026-12-05T10:36:22+00:00
 Naslov: Oglasi i javni pozivi – Općina Podstrana
 
 Oglasi i javni pozivi – Općina Podstrana
@@ -115,6 +115,8 @@ Search
 Submit
 Oglasi i javni pozivi
 Home » Oglasi i javni pozivi
+04/12/2026
+Ponovljeni javni poziv za dostavu ponuda za zakup pokretnih naprava za obavljanje djelatnosti ugostiteljstva i trgovine za vrijeme Adventa u Podstrani – BOŽIĆNI GRAD 2026.
 27/11/2026
 Javni poziv nositeljima dozvola za obavljanje autotaksi prijevoza na području Općine Podstrana radi usklađivanja dozvola sa novim odredbama Zakona
 27/11/2026
@@ -133,8 +135,6 @@ JAVNI POZIV za prijavu kandidata/kinja za prijam u radni odnos na određeno vrij
 Javni poziv za podnošenje ponuda za imenovanje prinudnog upravitelja zgrada na području Općine Podstrana
 01/06/2026
 Javni poziv za sufinanciranje krčenja poljoprivrednog zemljišta za 2026. godinu
-15/04/2026
-Javni poziv za prijam 5 (pet) kandidata u Prometnu jedinicu mladeži za 2026. godinu
 Page 1
 Page 2
 Page 3
@@ -264,7 +264,7 @@ Korak po korak  (16)
 Lokalni izbori 2021  (1)
 Lokalni izbori 2025.  (8)
 Natječaji raspisani od strane općine Podstrana  (63)
-Oglasi i javni pozivi  (88)
+Oglasi i javni pozivi  (89)
 Općinsko vijeće  (61)
 Parlamentarni izbori 2024.  (4)
 Postupci javne nabave  (46)
@@ -274,7 +274,7 @@ Postupci jednostavne nabave – arhiva  (67)
 Prethodna savjetovanja  (20)
 Prostorno planiranje  (11)
 Resistance  (4)
-Savjetovanja s javnošću  (58)
+Savjetovanja s javnošću  (60)
 Servisne informacije  (187)
 Vijesti  (559)
 Zapošljavanje  (226)
@@ -424,6 +424,7 @@ Morsko riječna šetnica i biciklistička staza „Podstrana walk & bike“ | ht
 Rekonstrukcija raskrižja Hercegovačke i ulice kralja Zvonimira u Podstrani | https://www.podstrana.hr/projekti-financirani-eu-sredstvima/rekonstrukcija-raskrizja-hercegovacke-i-ulice-kralja-zvonimira-u-podstrani/
 Search | https://www.podstrana.hr/category/oglasi-i-javni-pozivi/
 Home | https://www.podstrana.hr/
+Ponovljeni javni poziv za dostavu ponuda za zakup pokretnih naprava za obavljanje djelatnosti ugostiteljstva i trgovine za vrijeme Adventa u Podstrani – BOŽIĆNI GRAD 2026. | https://www.podstrana.hr/2026/12/04/ponovljeni-javni-poziv-za-dostavu-ponuda-za-zakup-pokretnih-naprava-za-obavljanje-djelatnosti-ugostiteljstva-i-trgovine-za-vrijeme-adventa-u-podstrani-bozicni-grad-2026/
 Javni poziv nositeljima dozvola za obavljanje autotaksi prijevoza na području Općine Podstrana radi usklađivanja dozvola sa novim odredbama Zakona | https://www.podstrana.hr/2026/11/27/javni-poziv-nositeljima-dozvola-za-obavljanje-autotaksi-prijevoza-na-podrucju-opcine-podstrana-radi-uskladivanja-dozvola-sa-novim-odredbama-zakona/
 Odluka o odabiru ponuditelja | https://www.podstrana.hr/2026/11/27/odluka-o-odabiru-ponuditelja-3/
 Javni poziv za dostavu ponuda za zakup pokretnih naprava za obavljanje djelatnosti ugostiteljstva i trgovine za vrijeme Adventa u Podstrani – BOŽIĆNI GRAD 2026. | https://www.podstrana.hr/2026/11/05/javni-poziv-za-dostavu-ponuda-za-zakup-pokretnih-naprava-za-obavljanje-djelatnosti-ugostiteljstva-i-trgovine-za-vrijeme-adventa-u-podstrani-bozicni-grad-2026/
@@ -433,7 +434,6 @@ Javni poziv za sufinanciranje krčenja poljoprivrednog zemljišta za 2026. godin
 JAVNI POZIV za prijavu kandidata/kinja za prijam u radni odnos na određeno vrijeme radi zamjene duže vrijeme odsutne radnice u okviru projekta „Zaželi u svom domu“ u svrhu pružanja usluge potpore i podrške u svakodnevnom životu starijim osobama i osobama s invaliditetom | https://www.podstrana.hr/2026/06/30/javni-poziv-za-prijavu-kandidata-kinja-za-prijam-u-radni-odnos-na-odredeno-vrijeme-radi-zamjene-duze-vrijeme-odsutne-radnice-u-okviru-projekta-zazeli-u-svom-domu-u-svrhu-pruzanja-usl/
 Javni poziv za podnošenje ponuda za imenovanje prinudnog upravitelja zgrada na području Općine Podstrana | https://www.podstrana.hr/2026/06/05/javni-poziv-za-podnosenje-ponuda-za-imenovanje-prinudnog-upravitelja-zgrada-na-podrucju-opcine-podstrana/
 Javni poziv za sufinanciranje krčenja poljoprivrednog zemljišta za 2026. godinu | https://www.podstrana.hr/2026/06/01/javni-poziv-za-sufinanciranje-krcenja-poljoprivrednog-zemljista-za-2026-godinu/
-Javni poziv za prijam 5 (pet) kandidata u Prometnu jedinicu mladeži za 2026. godinu | https://www.podstrana.hr/2026/04/15/za-prijam-5-pet-kandidata-u-prometnu-jedinicu-mladezi-za-2026-godinu/
 Page 2 | https://www.podstrana.hr/category/oglasi-i-javni-pozivi/page/2/
 Page 3 | https://www.podstrana.hr/category/oglasi-i-javni-pozivi/page/3/
 Page 4 | https://www.podstrana.hr/category/oglasi-i-javni-pozivi/page/4/

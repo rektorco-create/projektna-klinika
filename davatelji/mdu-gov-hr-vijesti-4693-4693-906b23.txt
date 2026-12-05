@@ -1,5 +1,5 @@
 URL: https://mdu.gov.hr/vijesti-4693/4693
-Snimljeno: 2026-12-04T13:18:43+00:00
+Snimljeno: 2026-12-05T10:33:06+00:00
 Naslov: Ministarstvo demografije i useljeništva - Vijesti
 
 Ministarstvo demografije i useljeništva - Vijesti
@@ -29,7 +29,8 @@ Svi tipovi
 Sve teme
 Od:
 Do:
-Pronađeno 1949 vijesti.
+Pronađeno 1950 vijesti.
+Ministar Šipić u Prološcu i Runovićima: Ulaganje u djecu i obitelji ulaganje je u budućnost Imotskog kraja 04.12.2026. | Pisane vijesti
 Ministar Šipić na otvaranju 6. dana poljoprivrede, ribarstva i šumarstva, Barać: Život na selu mora biti stvar izbora i prilike, a ne odricanja 03.12.2026. | Pisane vijesti
 Otvoreni sajmovi CROAGRO i Sajam hrane i zdravog življenja – poljoprivreda i ruralni razvoj važni su za demografsku budućnost Hrvatske 03.12.2026. | Pisane vijesti
 Provjerite svoje podatke, prvenstveno korisnici dječjeg doplatka 03.12.2026. | Pisane vijesti
@@ -39,7 +40,6 @@ Ministar Šipić na krštenju malene Rafaele Papik u Siveriću 28.11.2026. | Pis
 BIRAM OTOK – Ministarstvo demografije i useljeništva pokreće kampanju koja poziva na život na hrvatskim otocima 27.11.2026. | Pisane vijesti
 Ministarstvo nastavlja jačati potporu obiteljima: Jednokratna naknada za novorođeno dijete raste na 803 eura! 25.11.2026. | Pisane vijesti
 Izaslanstvo iz Sjeverne Makedonije u posjetu Ministarstvu demografije i useljeništva: Razmjena iskustava o povratku i suradnji s iseljeništvom 25.11.2026. | Pisane vijesti
-Ministar među Hrvatima u Peruu: San vaših predaka danas može postati vaša stvarnost 23.11.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -92,6 +92,7 @@ Podrška roditeljstvu | https://mdu.gov.hr/podrska-roditeljstvu-5912/5912
 Javni pozivi | https://mdu.gov.hr/javni-pozivi/5923
 Pristup informacijama | https://mdu.gov.hr/pristup-informacijama-16/16
 Kontakti | https://mdu.gov.hr/kontakti/978
+Ministar Šipić u Prološcu i Runovićima: Ulaganje u djecu i obitelji ulaganje je u budućnost Imotskog kraja | https://mdu.gov.hr/vijesti-4693/ministar-sipic-u-proloscu-i-runovicima-ulaganje-u-djecu-i-obitelji-ulaganje-je-u-buducnost-imotskog-kraja/7729
 Ministar Šipić na otvaranju 6. dana poljoprivrede, ribarstva i šumarstva, Barać: Život na selu mora biti stvar izbora i prilike, a ne odricanja | https://mdu.gov.hr/vijesti-4693/ministar-sipic-na-otvaranju-6-dana-poljoprivrede-ribarstva-i-sumarstva-barac-zivot-na-selu-mora-biti-stvar-izbora-i-prilike-a-ne-odricanja/7728
 Otvoreni sajmovi CROAGRO i Sajam hrane i zdravog življenja – poljoprivreda i ruralni razvoj važni su za demografsku budućnost Hrvatske | https://mdu.gov.hr/vijesti-4693/otvoreni-sajmovi-croagro-i-sajam-hrane-i-zdravog-zivljenja-poljoprivreda-i-ruralni-razvoj-vazni-su-za-demografsku-buducnost-hrvatske/7727
 Provjerite svoje podatke, prvenstveno korisnici dječjeg doplatka | https://mdu.gov.hr/vijesti-4693/provjerite-svoje-podatke-prvenstveno-korisnici-djecjeg-doplatka/7726
@@ -101,7 +102,6 @@ Ministar Šipić na krštenju malene Rafaele Papik u Siveriću | https://mdu.gov
 BIRAM OTOK – Ministarstvo demografije i useljeništva pokreće kampanju koja poziva na život na hrvatskim otocima | https://mdu.gov.hr/vijesti-4693/biram-otok-ministarstvo-demografije-i-useljenistva-pokrece-kampanju-koja-poziva-na-zivot-na-hrvatskim-otocima/7716
 Ministarstvo nastavlja jačati potporu obiteljima: Jednokratna naknada za novorođeno dijete raste na 803 eura! | https://mdu.gov.hr/vijesti-4693/ministarstvo-nastavlja-jacati-potporu-obiteljima-jednokratna-naknada-za-novorodjeno-dijete-raste-na-803-eura/7713
 Izaslanstvo iz Sjeverne Makedonije u posjetu Ministarstvu demografije i useljeništva: Razmjena iskustava o povratku i suradnji s iseljeništvom | https://mdu.gov.hr/vijesti-4693/izaslanstvo-iz-sjeverne-makedonije-u-posjetu-ministarstvu-demografije-i-useljenistva-razmjena-iskustava-o-povratku-i-suradnji-s-iseljenistvom/7712
-Ministar među Hrvatima u Peruu: San vaših predaka danas može postati vaša stvarnost | https://mdu.gov.hr/vijesti-4693/ministar-medju-hrvatima-u-peruu-san-vasih-predaka-danas-moze-postati-vasa-stvarnost/7711
 1 | https://mdu.gov.hr/vijesti-4693/4693?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mdu.gov.hr/vijesti-4693/4693?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mdu.gov.hr/vijesti-4693/4693?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

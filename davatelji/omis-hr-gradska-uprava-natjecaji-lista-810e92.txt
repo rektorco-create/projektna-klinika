@@ -1,5 +1,5 @@
 URL: https://omis.hr/gradska-uprava/natjecaji-lista/
-Snimljeno: 2026-12-04T13:21:23+00:00
+Snimljeno: 2026-12-05T10:35:37+00:00
 Naslov: Natječaji – Grad Omiš
 
 Natječaji – Grad Omiš
@@ -125,6 +125,11 @@ Natječaji
 Natječaji
 Javna objava rješenja o prijmu u službu
 JAVNA OBJAVA RJEŠENJA O PRIJMU U SLUŽBU
+04.12.2026
+NATJEČAJ ZA ADVENT U OMIŠU 2026.g
+Dokumenti
+NATJEČAJ ADVENT U OMIŠU 2026.-ugost. šankovi (.doc)
+SKICA ADVENT 2026 (.pdf)
 02.12.2026
 Javni natječaj za dodjelu prostora na području Grada Omiša na korištenje udrugama
 Dokumenti
@@ -204,10 +209,6 @@ opširnije
 Poziv na prethodnu provjeru znanja i sposobnosti
 Dokumenti
 Poziv na prethodnu provjeru znanja i spsobnosti (.pdf)
-13.05.2026
-JAVNI NATJEČAJ za prijam službenika na neodređeno vrijeme
-Dokumenti
-JAVNI NATJEČAJ za prijam službenika na neodređeno vrijeme (.pdf)
 1
 2
 3
@@ -355,6 +356,9 @@ Hrvatska gorska služba spašavanja | https://omis.hr/gradska-uprava/upravna-tij
 Primarno zdravstvena zaštita | https://omis.hr/gradska-uprava/upravna-tijela/upravni-odjel-za-gospodarstvo-i-drustvene-djelatnosti/zastita-i-sigurnost-gradana/primarna-zdravstvena-zastita/
 Kontakt | https://omis.hr/kontakt/
 Javna objava rješenja o prijmu u službuJAVNA OBJAVA RJEŠENJA O PRIJMU U SLUŽBU | https://omis.hr/gradska-uprava/natjecaji-lista/javna-objava-rjesenja-o-prijmu-u-sluzbu/
+NATJEČAJ ZA ADVENT U OMIŠU 2026.g | https://omis.hr/natjecaji/natjecaj-za-advent-u-omisu-2026-g/
+NATJEČAJ ADVENT U OMIŠU 2026.-ugost. šankovi (.doc) | https://omis.hr/wp-content/uploads/2026/12/NATJECAJ-ADVENT-U-OMISU-2026.-ugost.-sankovi.doc
+SKICA ADVENT 2026 (.pdf) | https://omis.hr/wp-content/uploads/2026/12/SKICA-ADVENT-2026.pdf
 Javni natječaj za dodjelu prostora na području Grada Omiša na korištenje udrugama | https://omis.hr/natjecaji/javni-natjecaj-za-dodjelu-prostora-na-podrucju-grada-omisa-na-koristenje-udrugama-3/
 Natječaj za dodjelu gradskih prostora na korištenje udrugama-GRAD OMIŠ (.pdf) | https://omis.hr/wp-content/uploads/2026/12/Natjecaj-za-dodjelu-gradskih-prostora-na-koristenje-udrugama-GRAD-OMIS.pdf
 1 Obrazac prijave na javni natječaj-Udruge (.docx) | https://omis.hr/wp-content/uploads/2026/12/1-Obrazac-prijave-na-javni-natjecaj-Udruge.docx
@@ -402,8 +406,6 @@ https://som-natjecaj.eu/authentication/register | https://som-natjecaj.eu/authen
 opširnije | https://omis.hr/natjecaji/javni-poziv-za-iskaz-interesa-za-volontiranjem-na-podrucju-grada-omisa/
 Poziv na prethodnu provjeru znanja i sposobnosti | https://omis.hr/natjecaji/poziv-na-prethodnu-provjeru-znanja-i-sposobnosti-3/
 Poziv na prethodnu provjeru znanja i spsobnosti (.pdf) | https://omis.hr/wp-content/uploads/2026/05/Poziv-na-prethodnu-provjeru-znanja-i-spsobnosti-1.pdf
-JAVNI NATJEČAJ za prijam službenika na neodređeno vrijeme | https://omis.hr/natjecaji/javni-natjecaj-za-prijam-sluzbenika-na-neodredeno-vrijeme/
-JAVNI NATJEČAJ za prijam službenika na neodređeno vrijeme (.pdf) | https://omis.hr/wp-content/uploads/2026/05/natjecaj26.-porezi-natjecaj-za-www.pdf
 1 | https://omis.hr/gradska-uprava/natjecaji-lista/
 2 | https://omis.hr/gradska-uprava/natjecaji-lista/page/2/
 3 | https://omis.hr/gradska-uprava/natjecaji-lista/page/3/

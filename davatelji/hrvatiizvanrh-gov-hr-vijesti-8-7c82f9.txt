@@ -1,5 +1,5 @@
 URL: https://hrvatiizvanrh.gov.hr/vijesti/8
-Snimljeno: 2026-12-04T13:18:37+00:00
+Snimljeno: 2026-12-05T10:33:00+00:00
 Naslov: Središnji državni ured za Hrvate izvan Republike Hrvatske - Vijesti
 
 Središnji državni ured za Hrvate izvan Republike Hrvatske - Vijesti
@@ -32,7 +32,9 @@ Sve teme
 Društvo i zajednica EkonomijaJednakost, prava i državljanstvoKaznena djela i zakonLokalna upravaMeđunarodna pomoć i razvoj Obrana i vojskaOdgoj i obrazovanjeOkolišPlaniranje i izgradnjaPoduzetništvo i obrtPotrošačka pravaPromet i vozilaRad i mirovineStambeno zbrinjavanjeTrgovina i investicijeVanjski i europski posloviZnanost i inovacije
 Od:
 Do:
-Pronađeno 751 vijesti.
+Pronađeno 753 vijesti.
+Obavijest o internim oglasimaNa temelju članka 7. stavka 2. Uredbe o postupku zapošljavanja u državnoj službi (Narodne novine, broj 124/2024 i 99/2026) Središnji državni ured za Hrvate izvan Republike Hrvatske objavljuje Obavijesti o internim oglasima. 04.12.2026. | Pisane vijesti
+Vlada Republike Hrvatske nastavlja jačati odnose i suradnju te pružati snažnu potporu Hrvatima izvan Republike HrvatskeNa 231. sjednici Vlada Republike Hrvatske donijela odluke koje unapređuju položaj i kvalitetu života, doprinose očuvanju i njegovanju nacionalnog identiteta, hrvatskog jezika, kulturnog stvaralaštva i baštine te utječu na jačanje povezanosti Hrvata izvan Republike Hrvatske s Hrvatskom. 04.12.2026. | Pisane vijesti
 Obavijest o internom oglasu​Na temelju članka 7. stavka 2. Uredbe o postupku zapošljavanja u državnoj službi (Narodne novine, broj 124/2024 i 99/2026)  Središnji državni ured za Hrvate izvan Republike Hrvatske objavljuje Obavijest o internom oglasu. 12.10.2026. | Pisane vijesti
 Održane radionice hrvatskoga jezika i kulture za učitelje i učenike u Argentini i ČileuU organizaciji Središnjega državnog ureda za Hrvate izvan Republike Hrvatske, u suradnji s Ministarstvom znanosti, obrazovanja i mladih te Hrvatskom maticom iseljenika od 17. do 26. rujna 2026. organiziran je posjet stručnoga tima nastavi hrvatskoga jezika i kulture - hrvatskoj nastavi u Buenos Airesu, Santiagu da Chile i Punta Arenasu te su održane radionice za zainteresirane učenike i učitelje. 07.10.2026. | Pisane vijesti
 Objavljen je Javni poziv za prijavu posebnih potreba i projekata od interesa za Hrvate izvan Republike Hrvatske u svrhu ostvarenja financijske potpore za 2026. godinuSredišnji državni ured za Hrvate izvan Republike Hrvatske objavio je Javni poziv za prijavu posebnih potreba i projekata od interesa za Hrvate izvan Republike Hrvatske u svrhu ostvarenja financijske potpore za 2026. godinu. 07.09.2026. | Pisane vijesti
@@ -42,8 +44,6 @@ Održana konstituirajuća sjednica prvog saziva Savjeta mladih Hrvata izvan Repu
 Odluka o dodjeli financijskih sredstava programima/projektima organizacija hrvatskog iseljeništva u prekomorskim i europskim državama za 2026. godinuSredišnji državni ured za Hrvate izvan Republike Hrvatske donio je Odluku o dodjeli financijskih sredstava programima/projektima organizacija hrvatskog iseljeništva za 2026. godinu
 21.07.2026. | Pisane vijesti
 Najava održavanja prve, konstituirajuće sjednice Savjeta mladih Hrvata izvan Republike Hrvatske​Konstituirajuća sjednica Savjeta mladih Hrvata izvan Republike Hrvatske održat će se 22. i 23. srpnja 2026. u hotelu Hilton Garden Inn, Radnička cesta 21, Zagreb. 23.06.2026. | Pisane vijesti
-Obavijest o internom oglasuNa temelju članka 7. stavka 2. Uredbe o postupku zapošljavanja u državnoj službi (Narodne novine, broj 124/2024) Središnji državni ured za Hrvate izvan Republike Hrvatske objavljuje Obavijest o javnom natječaju. 23.06.2026. | Pisane vijesti
-Potpisivanje i dodjela ugovora o stipendiranju studentima – pripadnicima hrvatskog naroda iz Republike Srbije za akademsku godinu 2025./2026. koji studiraju na javnim visokim učilištima u Republici SrbijiU Hrvatskom domu - Matici u Subotici 19. lipnja 2026. organizirat će se potpisivanje i dodjela ugovora stipendistima-pripadnicima hrvatskog naroda iz Republike Srbije. 16.06.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -94,6 +94,8 @@ Dokumenti | https://hrvatiizvanrh.gov.hr/dokumenti/10
 Odluka o dodjeli financijske potpore za posebne potrebe i projekte od interesa za Hrvate izvan Republike Hrvatske za 2014. godinu | https://hrvatiizvanrh.gov.hr/odluka-o-dodjeli-financijske-potpore-za-posebne-potrebe-i-projekte-od-interesa-za-hrvate-izvan-republike-hrvatske-za-2014-godinu/6383
 Korisne informacije | https://hrvatiizvanrh.gov.hr/korisne-informacije/1439
 Kontakti | https://hrvatiizvanrh.gov.hr/kontakti/782
+Obavijest o internim oglasima | https://hrvatiizvanrh.gov.hr/vijesti/obavijest-o-internim-oglasima-6588/6588
+Vlada Republike Hrvatske nastavlja jačati odnose i suradnju te pružati snažnu potporu Hrvatima izvan Republike Hrvatske | https://hrvatiizvanrh.gov.hr/vijesti/vlada-republike-hrvatske-nastavlja-jacati-odnose-i-suradnju-te-pruzati-snaznu-potporu-hrvatima-izvan-republike-hrvatske-6586/6586
 Obavijest o internom oglasu | https://hrvatiizvanrh.gov.hr/vijesti/obavijest-o-internom-oglasu-6584/6584
 Održane radionice hrvatskoga jezika i kulture za učitelje i učenike u Argentini i Čileu | https://hrvatiizvanrh.gov.hr/vijesti/odrzane-radionice-hrvatskoga-jezika-i-kulture-za-ucitelje-i-ucenike-u-argentini-i-cileu/6583
 Objavljen je Javni poziv za prijavu posebnih potreba i projekata od interesa za Hrvate izvan Republike Hrvatske u svrhu ostvarenja financijske potpore za 2026. godinu | https://hrvatiizvanrh.gov.hr/vijesti/objavljen-je-javni-poziv-za-prijavu-posebnih-potreba-i-projekata-od-interesa-za-hrvate-izvan-republike-hrvatske-u-svrhu-ostvarenja-financijske-potpore-za-2026-godinu-6580/6580
@@ -102,8 +104,6 @@ Završena konstituirajuća sjednica prvog saziva Savjeta mladih Hrvata izvan Rep
 Održana konstituirajuća sjednica prvog saziva Savjeta mladih Hrvata izvan Republike Hrvatske | https://hrvatiizvanrh.gov.hr/vijesti/odrzana-konstituirajuca-sjednica-prvog-saziva-savjeta-mladih-hrvata-izvan-republike-hrvatske-6569/6569
 Odluka o dodjeli financijskih sredstava programima/projektima organizacija hrvatskog iseljeništva u prekomorskim i europskim državama za 2026. godinu | https://hrvatiizvanrh.gov.hr/vijesti/odluka-o-dodjeli-financijskih-sredstava-programima-projektima-organizacija-hrvatskog-iseljenistva-u-prekomorskim-i-europskim-drzavama-za-2026-godinu/6566
 Najava održavanja prve, konstituirajuće sjednice Savjeta mladih Hrvata izvan Republike Hrvatske | https://hrvatiizvanrh.gov.hr/vijesti/najava-odrzavanja-prve-konstituirajuce-sjednice-savjeta-mladih-hrvata-izvan-republike-hrvatske/6563
-Obavijest o internom oglasu | https://hrvatiizvanrh.gov.hr/vijesti/obavijest-o-internom-oglasu-6562/6562
-Potpisivanje i dodjela ugovora o stipendiranju studentima – pripadnicima hrvatskog naroda iz Republike Srbije za akademsku godinu 2025./2026. koji studiraju na javnim visokim učilištima u Republici Srbiji | https://hrvatiizvanrh.gov.hr/vijesti/6561
 1 | https://hrvatiizvanrh.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://hrvatiizvanrh.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://hrvatiizvanrh.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3
