@@ -10,4 +10,51 @@ X-WR-CALDESC:Rokovi otvorenih natječaja i javnih poziva (hrvati izvan rh)
 X-WR-TIMEZONE:Europe/Zagreb
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:esf-tematska-mreza-povratak-iseljavanje-2027-rok@projektnaklinika.enter
+ .fit
+DTSTAMP:20261206T064454Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Rok: Ured za udruge / ESF+ – tematska mreža za prevenciju iselja
+ vanja\, povratak i kružne migracije (SF.3.4.08.31)
+DESCRIPTION:SF.3.4.08.31 Tematska mreža za prevenciju iseljavanja\, povrat
+ ak i kružne migracije\, potrebe tržišta rada\, zadržavanje talenata i 
+ uključivanje povratnika u hrvatsko društvo\n\nDavatelj: Ured za udruge V
+ lade Republike Hrvatske (ESF+\, Program „Učinkoviti ljudski potencijali
+  2021.–2027.“)\nRok: projektni prijedlozi zaprimaju se do 2. 2. 2027. 
+ (sat nije naveden u objavi)\nIznos: ukupno 555.000 €\; iznos po projektu
+  nije naveden\nTko se može prijaviti: nije navedeno u objavi (opći cilj 
+ poziva: jačanje kapaciteta organizacija civilnoga društva za dijalog i p
+ artnersku suradnju s javnom upravom te ustanovama visokog obrazovanja i zn
+ anosti)\n\nŠto se financira:\n– jačanje kapaciteta organizacija civiln
+ oga društva za učinkovit dijalog s javnom upravom\n– partnerske suradn
+ je s javnom upravom te ustanovama visokog obrazovanja i znanosti u oblikov
+ anju i provođenju reformi\n– tema: prevencija iseljavanja\, povratak i 
+ kružne migracije\, zadržavanje talenata i uključivanje povratnika\n\nDe
+ talji na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/esf
+ -tematska-mreza-povratak-iseljavanje-2027.html\nSlužbena objava: https://
+ esf.hr/esfplus/ured-za-udruge-vlade-rh-objavio-27-poziva-na-dostavu-projek
+ tnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj/#sf-3-4-08
+ -31\n\nPomoć s prijavom: rektor.co@gmail.com · https://projektnaklinika.
+ enter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 
+ 6. 12. 2026.
+URL:https://projektnaklinika.enter.fit/pozivi/esf-tematska-mreza-povratak-i
+ seljavanje-2027.html
+CATEGORIES:Hrvati izvan RH
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Za 7 dana ističe rok: Ured za udruge / ESF+ – tematska mrež
+ a za prevenciju iseljavanja\, povratak i kružne migracije (SF.3.4.08.31)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sutra ističe rok: Ured za udruge / ESF+ – tematska mreža za
+  prevenciju iseljavanja\, povratak i kružne migracije (SF.3.4.08.31)
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
 END:VCALENDAR

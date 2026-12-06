@@ -18,4 +18,4 @@
 - Službena objava: https://mdu.gov.hr/javni-pozivi/poziv-za-dodjelu-bespovratnih-sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-roditeljstvu-u-2027-godini/7721
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/mdu-podrska-roditeljstvu-2027.html
 
-Podaci provjereni 5. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 6. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
