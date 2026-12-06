@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/natjecaji
-Snimljeno: 2026-12-05T10:33:42+00:00
+Snimljeno: 2026-12-06T10:15:04+00:00
 Naslov: Agencija za mobilnost i programe Europske Unije - Natječaji
 
 Agencija za mobilnost i programe Europske Unije - Natječaji
@@ -156,7 +156,6 @@ ROK JE PROŠAO
 17.04.2026.
 Javni natječaj za zapošljavanje - travanj 2026.
 ROK JE PROŠAO
-Područja programa Erasmus+
 26.11.2024.
 Poziv na podnošenje prijedloga za program Erasmus+ za 2025. godinu
 ROK JE PROŠAO
@@ -168,7 +167,6 @@ Obzor Europa
 08.05.2025.
 Poziv na godišnju konferenciju programa Obzor Europa i projektnu radionicu, 20. i 21. svibnja 2025.
 ROK JE PROŠAO
-Područja programa Erasmus+
 01.12.2023.
 Poziv na podnošenje prijedloga za program Erasmus+ za 2024. godinu
 ROK JE PROŠAO
@@ -393,10 +391,10 @@ Bilateralni program akademske mobilnosti 06.11.2026. Natječaj za stipendije Nar
 23.11.2026. Javni natječaj za zapošljavanje - studeni 2026. Rok: 07.12.2026. | https://www.ampeu.hr/natjecaji/javni-natjecaj-za-zaposljavanje-studeni-2026
 Erasmus+ 14.11.2025. Poziv na podnošenje prijedloga za program Erasmus+ za 2026. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2026-godinu
 17.04.2026. Javni natječaj za zapošljavanje - travanj 2026. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/javni-natjecaj-za-zaposljavanje-travanj-2026
-Područja programa Erasmus+ 26.11.2024. Poziv na podnošenje prijedloga za program Erasmus+ za 2025. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2025-godinu
+26.11.2024. Poziv na podnošenje prijedloga za program Erasmus+ za 2025. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2025-godinu
 Mladi 01.09.2025. Poziv na prijavu za sudjelovanje na treningu “Aktivnosti sudjelovanja mladih: Korak po korak do uspješnih KA154 projekata“ ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-prijavu-za-sudjelovanje-na-treningu-aktivnosti-sudjelovanja-mladih-korak-po-korak-do-uspjesnih-ka154-projekata-90
 Obzor Europa 08.05.2025. Poziv na godišnju konferenciju programa Obzor Europa i projektnu radionicu, 20. i 21. svibnja 2025. ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-godisnju-konferenciju-programa-obzor-europa-i-projektnu-radionicu-20-i-21-svibnja-2025
-Područja programa Erasmus+ 01.12.2023. Poziv na podnošenje prijedloga za program Erasmus+ za 2024. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2024-godinu
+01.12.2023. Poziv na podnošenje prijedloga za program Erasmus+ za 2024. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2024-godinu
 06.03.2024. Natječaj za radna mjesta ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/natjecaj-za-radna-mjesta
 Erasmus+ 23.11.2022. Poziv na podnošenje prijedloga za program Erasmus+ za 2023. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2023-godinu
 Aktivnosti suradnje i osposobljavanja (TCA) 05.09.2023. Poziv na edukaciju „Kako razvijati E+ projekte uključivanja i raznolikosti“ ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-edukaciju-kako-razvijati-e-projekte-ukljucivanja-i-raznolikosti
