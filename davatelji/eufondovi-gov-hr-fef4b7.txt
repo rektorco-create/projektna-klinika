@@ -1,5 +1,5 @@
 URL: https://eufondovi.gov.hr/
-Snimljeno: 2026-12-06T10:13:34+00:00
+Snimljeno: 2026-12-07T11:23:23+00:00
 Naslov: EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
 
 EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
@@ -60,6 +60,12 @@ e-Savjetovanja
 Ulaz u sustav
 Arhiva 2014.-2020.
 Vijesti
+Ured za udruge Vlade RH objavio 27 Poziva za tematske mreže za društveno-ekonomski razvoj
+07.12.2026.
+Dana 4. prosinca 2026. Ured za udruge Vlade RH objavio je sljedeće Pozive na dostavu projektnih prijedloga: SF.3.4.08.16 Tematska mreža…
+Odluka o financiranju u okviru Poziva “Uključivanje djece i mladih u riziku od socijalne isključenosti u sport”
+07.12.2026.
+Dana 3. prosinca 2026. godine Ministarstvo turizma i sporta, kao Posredničko tijelo razine 1 Programa “Učinkoviti ljudski potencijali 2021.-2027.” donijelo…
 U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“
 03.12.2026.
 Ukupna vrijednost projekta je 12,6 milijuna eura, od čega bespovratna sredstva iznose 10,7 milijuna eura. U sklopu proslave Dana grada…
@@ -72,12 +78,6 @@ U srijedu, 2. prosinca 2026. godine, na Hrvatskom katoličkom sveučilištu odr�
 CARNET predstavio rezultate projekta e-Sveučilišta vrijednog 84 milijuna eura: nova digitalna infrastruktura na 103 visoka učilišta
 02.12.2026.
 Modernizacija mrežne infrastrukture, opremanje visokih učilišta, razvoj digitalnih usluga i kompetencija te jačanje kibernetičke sigurnosti stvaraju temelje za daljnji razvoj…
-Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu
-28.11.2026.
-Europska komisija objavila je 18. studenoga 2026. Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu, s proračunom većim…
-VAŽNO! IV. izmjene i dopune natječajne dokumentacije u okviru Poziva “ Prevencija diskriminacije i pružanje potpore žrtvama diskriminacije“
-26.11.2026.
-VAŽNO! Dana 26. studenoga 2026. godine Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike kao Posredničko tijelo razine 1 objavilo…
 Pozivi na dodjelu bespovratnih sredstava
 <br />
 Svi pozivi
@@ -141,12 +141,12 @@ Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr/
 Nabave | https://eufondovi.gov.hr/nabave/
 e-Savjetovanja | https://eufondovi.gov.hr/e-savjetovanja/
 Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr
+Ured za udruge Vlade RH objavio 27 Poziva za tematske mreže za društveno-ekonomski razvoj | https://eufondovi.gov.hr/ured-za-udruge-vlade-rh-objavio-27-poziva-za-tematske-mreze-za-drustveno-ekonomski-razvoj/
+Odluka o financiranju u okviru Poziva “Uključivanje djece i mladih u riziku od socijalne isključenosti u sport” | https://eufondovi.gov.hr/odluka-o-financiranju-u-okviru-poziva-ukljucivanje-djece-i-mladih-u-riziku-od-socijalne-iskljucenosti-u-sport-2/
 U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“ | https://eufondovi.gov.hr/u-sklopu-proslave-dana-grada-urucen-ugovor-za-itu-projekt-gradska-knjiznica-osijek/
 3. Odluka o financiranju u okviru Poziva „Širenje mreže socijalnih usluga za djecu“ | https://eufondovi.gov.hr/3-odluka-o-financiranju-u-okviru-poziva-sirenje-mreze-socijalnih-usluga-za-djecu/
 Dodijeljeno 58 novih ugovora vrijednih više od 12 milijuna eura za širenje mreže socijalnih usluga | https://eufondovi.gov.hr/dodijeljeno-58-novih-ugovora-vrijednih-vise-od-12-milijuna-eura-za-sirenje-mreze-socijalnih-usluga/
 CARNET predstavio rezultate projekta e-Sveučilišta vrijednog 84 milijuna eura: nova digitalna infrastruktura na 103 visoka učilišta | https://eufondovi.gov.hr/carnet-predstavio-rezultate-projekta-e-sveucilista-vrijednog-84-milijuna-eura-nova-digitalna-infrastruktura-na-103-visoka-ucilista/
-Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu | https://eufondovi.gov.hr/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu/
-VAŽNO! IV. izmjene i dopune natječajne dokumentacije u okviru Poziva “ Prevencija diskriminacije i pružanje potpore žrtvama diskriminacije“ | https://eufondovi.gov.hr/vazno-iv-izmjene-i-dopune-natjecajne-dokumentacije-u-okviru-poziva-prevencija-diskriminacije-i-pruzanje-potpore-zrtvama-diskriminacije/
 Pozivi na dodjelu bespovratnih sredstava | https://eufondovi.gov.hr/pozivi/
 Svi pozivi | https://eufondovi.gov.hr/pozivi/
 ITU – Integrirana teritorijalna ulaganja | https://eufondovi.gov.hr/itu-integrirana-teritorijalna-ulaganja/

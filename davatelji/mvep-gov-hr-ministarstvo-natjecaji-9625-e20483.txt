@@ -1,5 +1,5 @@
 URL: https://mvep.gov.hr/ministarstvo/natjecaji/9625
-Snimljeno: 2026-12-06T10:14:29+00:00
+Snimljeno: 2026-12-07T11:24:27+00:00
 Naslov: Ministarstvo vanjskih i europskih poslova RH - Natječaji
 
 Ministarstvo vanjskih i europskih poslova RH - Natječaji
@@ -47,6 +47,7 @@ Natječaji za nacionalne stručnjake (SNE) u EK i drugim institucijama EU
 Arhiva natječaja
 Vodič za hrvatske državljane o radu u EU
 Natječaji
+7. prosinca 2026. - Obavijest o javnom natječaju za prijam u državnu službu na određeno vrijeme u Ministarstvu vanjskih i europskih poslova
 1. prosina 2026. - 6. javni poziv za financiranje projekata međunarodne razvojno-humanitarne suradnje organizacija civilnog društva
 - Odluka
 - Tekst Javnog poziva
@@ -1128,6 +1129,7 @@ Natječaji EU i međunarodnih organizacija | https://mvep.gov.hr/ministarstvo/na
 Natječaji za nacionalne stručnjake (SNE) u EK i drugim institucijama EU | https://mvep.gov.hr/ministarstvo/natjecaji/natjecaji-za-nacionalne-strucnjake-sne-u-ek-i-drugim-institucijama-eu/9628
 Arhiva natječaja | https://mvep.gov.hr/ministarstvo/natjecaji/arhiva-natjecaja/9631
 Vodič za hrvatske državljane o radu u EU | https://mvep.gov.hr/ministarstvo/natjecaji/vodic-za-hrvatske-drzavljane-o-radu-u-eu/53040
+Obavijest o javnom natječaju za prijam u državnu službu na određeno vrijeme u Ministarstvu vanjskih i europskih poslova | https://mvep.gov.hr/UserDocsImages/2025/datoteke/Dopis JN.pdf
 Odluka | https://mvep.gov.hr/UserDocsImages/2026/datoteke/Odluka MVEP o raspisivanju 6. javnog poziva.pdf
 Tekst Javnog poziva | https://mvep.gov.hr/UserDocsImages/2026/datoteke/Tekst 6. Javnog poziva za financiranje projekata međunarodne razvojno-humanitarne suradnje.docx
 Upute za prijavitelje | https://mvep.gov.hr/UserDocsImages/2026/datoteke/UPUTE ZA PRIJAVITELJE 2026 JP OCD.docx

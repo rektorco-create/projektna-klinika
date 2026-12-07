@@ -1,0 +1,25 @@
+{
+ "dan": "2026-12-06",
+ "snimljeno": "2026-12-07T11:23:17+00:00",
+ "razdoblje": {
+  "start": "2026-12-05T23:00:00Z",
+  "end": "2026-12-06T23:00:00Z"
+ },
+ "ukupno": {
+  "greska": "HTTP 404",
+  "tijelo": "{\"error\":\"not found\"}"
+ },
+ "stranice": {
+  "hits": [],
+  "total": 0,
+  "more": false
+ },
+ "izvori": {
+  "stats": [],
+  "more": false
+ },
+ "drzave": {
+  "stats": [],
+  "more": false
+ }
+}
