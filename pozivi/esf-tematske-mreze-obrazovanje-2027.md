@@ -20,4 +20,4 @@
 - Službena objava: https://esf.hr/esfplus/ured-za-udruge-vlade-rh-objavio-27-poziva-na-dostavu-projektnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj/
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/esf-tematske-mreze-obrazovanje-2027.html
 
-Podaci provjereni 6. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 7. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
