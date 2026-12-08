@@ -1,5 +1,5 @@
 URL: https://esf.hr/esfplus/naslovnica/
-Snimljeno: 2026-12-07T11:23:33+00:00
+Snimljeno: 2026-12-08T13:04:41+00:00
 Naslov: NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
 
 NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
@@ -55,25 +55,25 @@ Natječaji
 Projekti
 Socijalno uključivanje
 Posebna se važnost pridaje projektima koje doprinose višoj razini zapošljivosti, te stvaranju boljih uvjeta za zapošljavane skupina u nepovoljnom položaju, kao i većoj dostupnosti socijalnih usluga.
-29 otvorenih natječaja
+30 otvorenih natječaja
 Projekti
 Obrazovanje i cjeloživotno učenje
 Ciljevi prioriteta iz područja obrazovanja usmjereni su na  unapređenje kvalitete cjelokupnoga sustava odgoja i obrazovanja i znanosti, kao i poboljšanje njegove učinkovitosti te usklađenosti s potrebama na tržištu rada.
 Natječaji
 Projekti
 Posljednja novost
+8. prosinca 2026.
+Objavljen Poziv „Uspostava integracijskog okvira za migracije, povratak i hrvatsko iseljeništvo“ za izravnu dodjelu bespovratnih sredstava
+Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike objavilo je 8. prosinca 2026. godine Poziv na dostavu projektnih prijedloga SF.3.4.11.06 „Uspostava integracijskog okvira za migracije, povratak i hrvatsko iseljeništvo“, u okviru Programa Učinkoviti ljudski potencijali 2021.-2027., Prioriteta P3. Socijalno uključivanje, Specifičnog cilja ESO4.11 3.k). Poboljšanje jednakog i pravodobnog pristupa kvalitetnim, održivim i cjenovno pristupačnim uslugama, među […]
+Starije novosti
+7. prosinca 2026.
+Odluka o izmjeni treće Odluke o financiranju projekata u okviru otvorenog (privremenog) Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“
 7. prosinca 2026.
 Četvrta Odluka o financiranju projekata u okviru otvorenog (privremenog) Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“
-Dana 3. prosinca 2026. godine, Ministarstvo kulture i medija, Posredničko tijelo razine 1, donijelo je četvrtu Odluku o financiranju projekata za otvoreni (privremeni) Poziv na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“ (referentni broj: SF.3.4.08.04) koji je objavljen u okviru Programa „Učinkoviti ljudski potencijali“ 2021. – 2027., Prioritet 03. Socijalno uključivanje, Specifični cilj 3h: […]
-Starije novosti
 7. prosinca 2026.
 Odluka o financiranju u okviru Poziva “Uključivanje djece i mladih u riziku od socijalne isključenosti u sport”
 4. prosinca 2026.
 Ured za udruge Vlade RH objavio 27 Poziva za tematske mreže za društveno-ekonomski razvoj
-3. prosinca 2026.
-3. Odluka o financiranju u okviru Poziva „Širenje mreže socijalnih usluga za djecu“
-3. prosinca 2026.
-Dodijeljeno 58 novih ugovora vrijednih više od 12 milijuna eura za širenje mreže socijalnih usluga
 Arhiva novosti
 Opći uvjeti korištenja mrežne stranice
 Obavijest o obradi osobnih podataka
@@ -230,14 +230,14 @@ Inkluzivno tržište rada i poticanje zapošljavanja | https://esf.hr/esfplus/za
 Natječaji | https://esf.hr/esfplus/natjecaji/zaposljavanje/
 Projekti | https://esf.hr/esfplus/projekti/
 Socijalno uključivanje | https://esf.hr/esfplus/socijalno-ukljucivanje/
-29 otvorenih natječaja | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
+30 otvorenih natječaja | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
 Obrazovanje i cjeloživotno učenje | https://esf.hr/esfplus/obrazovanje/
 Natječaji | https://esf.hr/esfplus/natjecaji/obrazovanje/
+Objavljen Poziv „Uspostava integracijskog okvira za migracije, povratak i hrvatsko iseljeništvo“ za izravnu dodjelu bespovratnih sredstava | https://esf.hr/esfplus/objavljen-poziv-uspostava-integracijskog-okvira-za-migracije-povratak-i-hrvatsko-iseljenistvo-za-izravnu-dodjelu-bespovratnih-sredstava/
+Odluka o izmjeni treće Odluke o financiranju projekata u okviru otvorenog (privremenog) Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“ | https://esf.hr/esfplus/odluka-o-izmjeni-trece-odluke-o-financiranju-projekata-u-okviru-otvorenog-privremenog-poziva-na-dostavu-projektnih-prijedloga-inkluzivne-usluge-ustanova-u-kulturi/
 Četvrta Odluka o financiranju projekata u okviru otvorenog (privremenog) Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“ | https://esf.hr/esfplus/cetvrta-odluka-o-financiranju-projekata-u-okviru-otvorenog-privremenog-poziva-na-dostavu-projektnih-prijedloga-inkluzivne-usluge-ustanova-u-kulturi/
 Odluka o financiranju u okviru Poziva “Uključivanje djece i mladih u riziku od socijalne isključenosti u sport” | https://esf.hr/esfplus/odluka-o-financiranju-u-okviru-poziva-ukljucivanje-djece-i-mladih-u-riziku-od-socijalne-iskljucenosti-u-sport-2/
 Ured za udruge Vlade RH objavio 27 Poziva za tematske mreže za društveno-ekonomski razvoj | https://esf.hr/esfplus/ured-za-udruge-vlade-rh-objavio-27-poziva-na-dostavu-projektnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj/
-3. Odluka o financiranju u okviru Poziva „Širenje mreže socijalnih usluga za djecu“ | https://esf.hr/esfplus/3-odluka-o-financiranju-u-okviru-poziva-sirenje-mreze-socijalnih-usluga-za-djecu/
-Dodijeljeno 58 novih ugovora vrijednih više od 12 milijuna eura za širenje mreže socijalnih usluga | https://esf.hr/esfplus/dodijeljeno-58-novih-ugovora-vrijednih-vise-od-12-milijuna-eura-za-sirenje-mreze-socijalnih-usluga/
 Arhiva novosti | https://esf.hr/esfplus/vijesti/
 Opći uvjeti korištenja mrežne stranice | https://esf.hr/esfplus/opci-uvjeti-koristenja-mrezne-stranice/
 Obavijest o obradi osobnih podataka | https://esf.hr/esfplus/obavijest-o-obradi-osobnih-podataka/

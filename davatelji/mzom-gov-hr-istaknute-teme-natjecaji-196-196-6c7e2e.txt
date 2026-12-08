@@ -1,5 +1,5 @@
 URL: https://mzom.gov.hr/istaknute-teme/natjecaji-196/196
-Snimljeno: 2026-12-07T11:23:56+00:00
+Snimljeno: 2026-12-08T13:04:59+00:00
 Naslov: Ministarstvo znanosti, obrazovanja i mladih - Natječaji
 
 Ministarstvo znanosti, obrazovanja i mladih - Natječaji
@@ -48,7 +48,8 @@ Pozivi na intervju
 Javna objava rješenja
 Od:
 Do:
-Pronađeno 1564 natječaja.
+Pronađeno 1565 natječaja.
+Javni poziv za predlaganje kandidata za imenovanje članova matičnih povjerenstavaRok: 7. siječnja 2027.  08.12.2026. | Javni pozivi | Stručna i radna tijela i povjerenstva
 Odluka o dodjeli bespovratnih sredstava projektima udruga u području izvaninstitucionalnoga odgoja i obrazovanja djece i mladih u školskoj godini 2026./2027.Datum završetka natječaja: 21. kolovoza 2026. 04.12.2026. | Stranica
 Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima)Rok: 17. prosinca 2026. 03.12.2026. | Javni pozivi | Znanost i tehnologija
 Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028.Rok: 23. travnja 2027. 30.11.2026. | Natječaji | Međunarodna suradnja
@@ -58,10 +59,6 @@ Natječaj za sufinanciranje znanstveno-istraživačkih projekata u sklopu zajedn
 Javni poziv za sufinanciranje projekata poticanja obrazovanja nacionalnih manjina u Republici Hrvatskoj u 2026./2027. školskoj godiniRok: 8. prosinca 2026. 13.11.2026. | Javni pozivi | Nacionalne manjine
 Javni poziv za dodjelu novčane potpore za pokriće dijela troškova prijevoza za studente s invaliditetom za akademsku godinu 2026./2027.Rok: 13. siječnja 2027. do 12.00 sati 12.11.2026. | Javni pozivi | Odgoj i obrazovanje
 Natječaj za stipendije Narodne Republike Kine u akademskoj godini 2027./2028.Rok: 29. siječnja 2027. 06.11.2026. | Natječaji | Međunarodna suradnja
-Poziv na dostavu projektnih prijedloga u sklopu RCH poziva 2027. godine
-Rok za podnošenje projektnih prijedloga u prvoj fazi prijave (pretprijava): 11. siječnja 2027. godine do 14:00 sati
-Rok za podnošenje projektnih prijedloga u drugoj fazi prijave: 16. lipnja 2027. godine do 14:00 sati
-05.11.2026. | Javni pozivi | Znanost i tehnologija
 « Prethodna
 1
 2
@@ -112,6 +109,7 @@ Istaknute teme | https://mzom.gov.hr/istaknute-teme/11
 Kontakti | https://mzom.gov.hr/kontakti/177
 Ustanove | https://mzom.gov.hr/ustanove/103
 HITNI KONTAKTI | https://mzom.gov.hr/hitni-kontakti/3611
+Javni poziv za predlaganje kandidata za imenovanje članova matičnih povjerenstava | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-predlaganje-kandidata-za-imenovanje-clanova-maticnih-povjerenstava/8227
 Odluka o dodjeli bespovratnih sredstava projektima udruga u području izvaninstitucionalnoga odgoja i obrazovanja djece i mladih u školskoj godini 2026./2027. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-dodjeli-bespovratnih-sredstava-projektima-udruga-u-podrucju-izvaninstitucionalnoga-odgoja-i-obrazovanja-djece-i-mladih-u-skolskoj-godini-2026-2027/8220
 Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima) | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/8212
 Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-2028/8206
@@ -121,7 +119,6 @@ Natječaj za sufinanciranje znanstveno-istraživačkih projekata u sklopu zajedn
 Javni poziv za sufinanciranje projekata poticanja obrazovanja nacionalnih manjina u Republici Hrvatskoj u 2026./2027. školskoj godini | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-sufinanciranje-projekata-poticanja-obrazovanja-nacionalnih-manjina-u-republici-hrvatskoj-u-2026-2027-skolskoj-godini/8173
 Javni poziv za dodjelu novčane potpore za pokriće dijela troškova prijevoza za studente s invaliditetom za akademsku godinu 2026./2027. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-dodjelu-novcane-potpore-za-pokrice-dijela-troskova-prijevoza-za-studente-s-invaliditetom-za-akademsku-godinu-2026-2027-8168/8168
 Natječaj za stipendije Narodne Republike Kine u akademskoj godini 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-narodne-republike-kine-u-akademskoj-godini-2027-2028/8156
-Poziv na dostavu projektnih prijedloga u sklopu RCH poziva 2027. godine | https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-dostavu-projektnih-prijedloga-u-sklopu-rch-poziva-2027-godine/8153
 1 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

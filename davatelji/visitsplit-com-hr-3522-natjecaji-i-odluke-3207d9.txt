@@ -1,9 +1,9 @@
 URL: https://visitsplit.com/hr/3522/natjecaji-i-odluke
-Snimljeno: 2026-12-07T11:26:04+00:00
+Snimljeno: 2026-12-08T13:06:55+00:00
 Naslov: Turistička zajednica grada Splita - Natječaji i odluke
 
 Turistička zajednica grada Splita - Natječaji i odluke
-10°C
+12°C
 Facebook
 Twitter
 YouTube
@@ -161,14 +161,8 @@ Kreativni HUB Prostor - PROGRAM U PROSINCU 2026.
 PORAT CLUB SPLIT - koncerti u prosincu
 1.12.26. - 31.12.26.
 IZLOŽBE U PROSINCU 2026.
-4.12.26. - 6.12.26.
-UMI NO BUSHI 2026 – KENDO TURNIR
-5.12.26. - 5.12.26.
-BOŽIČNI JUDO TURNIR
 5.12.26. - 3.1.27.
 ADVENTSKO RAZGLEDAVANJE VELOG VAROŠA
-5.12.26. - 5.12.26.
-HUMANITARNI BUVLJAK ETNOGRAFSKOG
 5.12.26. - 19.12.26.
 Božićne radionice u Muzeju grada Splita
 5.12.26. - 31.12.26.
@@ -187,6 +181,12 @@ UKOLO 2026– Zimsko skate natjecanje i koncerti
 Mini ZVJERINJAK predstavlja Sataraxz – audiovizualni eksperiment u Beton kinu
 12.12.26. - 19.12.26.
 CANDELIGHT KONCERTI U SPLITU - prosinac
+12.12.26. - 12.12.26.
+A DI SI TI? - tradicionalna humanitarna akcija
+15.12.26. - 18.12.26.
+EUROPSKO PRVENSTVO U TAEKWONDO U21
+28.12.26. - 5.1.27.
+Božićne kreative radionice u Prirodoslovnom muzeju Split
 Ostanite u kontaktu
 Facebook
 Twitter
@@ -306,10 +306,7 @@ HRVATSKI DOM SPLIT: koncertni program za prosinac | https://visitsplit.com/hr/82
 Kreativni HUB Prostor - PROGRAM U PROSINCU 2026. | https://visitsplit.com/hr/7032/kreativni-hub-prostor-program-u-prosincu-2026
 PORAT CLUB SPLIT - koncerti u prosincu | https://visitsplit.com/hr/8291/porat-club-split-koncerti-u-prosincu
 IZLOŽBE U PROSINCU 2026. | https://visitsplit.com/hr/6704/izlozbe-u-studenom-2025
-UMI NO BUSHI 2026 – KENDO TURNIR | https://visitsplit.com/hr/8316/umi-no-bushi-2026-kendo-turnir
-BOŽIČNI JUDO TURNIR | https://visitsplit.com/hr/8347/bozicni-judo-turnir
 ADVENTSKO RAZGLEDAVANJE VELOG VAROŠA | https://visitsplit.com/hr/8355/adventsko-razgledavanje-velog-varosa
-HUMANITARNI BUVLJAK ETNOGRAFSKOG | https://visitsplit.com/hr/8360/humanitarni-buvljak-etnografskog
 Božićne radionice u Muzeju grada Splita | https://visitsplit.com/hr/8363/bozicne-radionice-u-muzeju-grada-splita
 Blagdani kod Meštrovića | https://visitsplit.com/hr/8369/blagdani-kod-mestrovica
 BLAGDANSKA ČAROLIJA U ZOO VRTU SPLIT | https://visitsplit.com/hr/8357/blagdanska-carolija-u-zoo-vrtu-split
@@ -319,6 +316,9 @@ PRVI SPLITSKI KNJIŽEVNI ADVENT BY SPLITSKI KANTUN! | https://visitsplit.com/hr/
 UKOLO 2026– Zimsko skate natjecanje i koncerti | https://visitsplit.com/hr/8339/ukolo-2026-zimsko-skate-natjecanje-i-koncerti
 Mini ZVJERINJAK predstavlja Sataraxz – audiovizualni eksperiment u Beton kinu | https://visitsplit.com/hr/8359/mini-zvjerinjak-predstavlja-sataraxz-audiovizualni-eksperiment-u-beton-kinu
 CANDELIGHT KONCERTI U SPLITU - prosinac | https://visitsplit.com/hr/8293/candelight-koncerti-u-splitu-prosinac
+A DI SI TI? - tradicionalna humanitarna akcija | https://visitsplit.com/hr/8338/a-di-si-ti-tradicionalna-humanitarna-akcija
+EUROPSKO PRVENSTVO U TAEKWONDO U21 | https://visitsplit.com/hr/8349/europsko-prvenstvo-u-taekwondo-u21
+Božićne kreative radionice u Prirodoslovnom muzeju Split | https://visitsplit.com/hr/8366/bozicne-kreative-radionice-u-prirodoslovnom-muzeju-split
 Linkovi | https://visitsplit.com/hr/1318/linkovi
 Cookie policy | https://visitsplit.com/hr/1069/cookie-policy
 Zaštita osobnih podataka - GDPR | https://visitsplit.com/hr/4419/zastita-osobnih-podataka-gdpr

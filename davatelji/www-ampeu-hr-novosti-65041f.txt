@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/novosti
-Snimljeno: 2026-12-07T11:25:10+00:00
+Snimljeno: 2026-12-08T13:06:04+00:00
 Naslov: Novosti - Agencija za mobilnost i programe Europske Unije
 
 Novosti - Agencija za mobilnost i programe Europske Unije
@@ -125,6 +125,12 @@ Erasmus+26.11.2026.
 Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura
 DOZNAJ VIŠE
 Novosti
+Obrazovanje odraslih
+08.12.2026.
+Jačanje demokracije i uključivosti kroz obrazovanje odraslih
+Visoko obrazovanje
+08.12.2026.
+Održane Erasmus+ godišnja konferencija za područje visokog obrazovanja i radionica o održivosti projekata
 Euroguidance
 07.12.2026.
 Objavljena nova publikacija o profesionalnom usmjeravanju u školama
@@ -178,12 +184,6 @@ Agencija za mobilnost i programe EU-a sudjelovala na stručnom skupu „Novi kod
 Odgoj i opće obrazovanje
 10.11.2026.
 Europska komisija predstavlja Paket za obrazovanje i vještine
-Erasmus+
-06.11.2026.
-Mogućnosti financiranja iz programa i instrumenata EU-a: konferencija MRRFEU-a uz predstavljanje programa Erasmus+, Europske snage solidarnosti i Obzor Europa
-Obrazovanje odraslih
-06.11.2026.
-Projekti mobilnosti u obrazovanju odraslih: održana radionica u Slavonskom Brodu, ne propustite radionicu u Zagrebu
 12345678
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
@@ -343,6 +343,8 @@ Izjava o pristupačnosti | https://www.ampeu.hr/o-nama/izjava-o-pristupacnosti
 Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
 DOZNAJ VIŠE | https://www.ampeu.hr/novosti/kroz-erasmus-i-europske-snage-solidarnosti-hrvatskoj-u-2027-na-raspolaganju-vise-od-56-milijuna-eura
+Obrazovanje odraslih 08.12.2026. Jačanje demokracije i uključivosti kroz obrazovanje odraslih | https://www.ampeu.hr/novosti/jacanje-demokracije-i-ukljucivosti-kroz-obrazovanje-odraslih
+Visoko obrazovanje 08.12.2026. Održane Erasmus+ godišnja konferencija za područje visokog obrazovanja i radionica o održivosti projekata | https://www.ampeu.hr/novosti/odrzana-erasmus-godisnja-konferencija-za-podrucje-visokog-obrazovanja
 Euroguidance 07.12.2026. Objavljena nova publikacija o profesionalnom usmjeravanju u školama | https://www.ampeu.hr/novosti/objavljena-nova-publikacija-o-profesionalnom-usmjeravanju-u-skolama
 Okoliš i borba protiv klimatskih promjena 04.12.2026. Udruga Argonauta s projektom Eko-patrola na 1. godišnjoj konferenciji SALTO Green „Go Green: Knowledge into Practice” u Parizu osvojila drugo mjesto | https://www.ampeu.hr/novosti/udruga-argonauta-s-projektom-eko-patrola-na-1-godisnjoj-konferenciji-salto-green-go-green-knowledge-into-practice-u-parizu-osvojila-drugo-mjesto
 Erasmus+ 03.12.2026. Gruzijskim vlastima i dalje onemogućeno primanje financijske potpore u okviru programa Erasmus+ | https://www.ampeu.hr/novosti/gruzijskim-vlastima-i-dalje-onemoguceno-primanje-financijske-potpore-u-okviru-programa-erasmus
@@ -361,8 +363,6 @@ Mladi 20.11.2026. Europski parlament objavio nove obrazovne materijale za rad s 
 16.11.2026. Agencija za mobilnost i programe Europske unije na 31. Smotri Sveučilišta u Zagrebu | https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-europske-unije-na-31-smotri-sveucilista-u-zagrebu
 Odgoj i opće obrazovanje 12.11.2026. Agencija za mobilnost i programe EU-a sudjelovala na stručnom skupu „Novi kod za ravnatelje” u Šibeniku | https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-eu-a-sudjelovala-na-strucnom-skupu-novi-kod-za-ravnatelje-u-sibeniku
 Odgoj i opće obrazovanje 10.11.2026. Europska komisija predstavlja Paket za obrazovanje i vještine | https://www.ampeu.hr/novosti/europska-komisija-predstavlja-paket-za-obrazovanje-i-vjestine
-Erasmus+ 06.11.2026. Mogućnosti financiranja iz programa i instrumenata EU-a: konferencija MRRFEU-a uz predstavljanje programa Erasmus+, Europske snage solidarnosti i Obzor Europa | https://www.ampeu.hr/novosti/mogucnosti-financiranja-iz-programa-i-instrumenata-eu-a-konferencija-mrrfeu-a-uz-predstavljanje-programa-erasmus-europske-snage-solidarnosti-i-obzor-europa
-Obrazovanje odraslih 06.11.2026. Projekti mobilnosti u obrazovanju odraslih: održana radionica u Slavonskom Brodu, ne propustite radionicu u Zagrebu | https://www.ampeu.hr/novosti/projekti-mobilnosti-u-obrazovanju-odraslih-odrzana-radionica-u-slavonskom-brodu-ne-propustite-radionicu-u-zagrebu
 1 | https://www.ampeu.hr/novosti
 2 | https://www.ampeu.hr/novosti?page=1
 3 | https://www.ampeu.hr/novosti?page=2

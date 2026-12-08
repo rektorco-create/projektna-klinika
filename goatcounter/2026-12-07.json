@@ -1,0 +1,36 @@
+{
+ "dan": "2026-12-07",
+ "snimljeno": "2026-12-08T13:04:28+00:00",
+ "razdoblje": {
+  "start": "2026-12-06T23:00:00Z",
+  "end": "2026-12-07T23:00:00Z"
+ },
+ "ukupno": {
+  "greska": "HTTP 404",
+  "tijelo": "{\"error\":\"not found\"}"
+ },
+ "stranice": {
+  "hits": [],
+  "total": 0,
+  "more": false
+ },
+ "izvori": {
+  "stats": [],
+  "more": false
+ },
+ "drzave": {
+  "stats": [
+   {
+    "id": "HR",
+    "name": "Croatia",
+    "count": 7
+   },
+   {
+    "id": "US",
+    "name": "United States",
+    "count": 1
+   }
+  ],
+  "more": false
+ }
+}

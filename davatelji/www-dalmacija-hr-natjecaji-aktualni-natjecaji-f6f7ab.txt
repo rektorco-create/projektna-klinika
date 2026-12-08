@@ -1,5 +1,5 @@
 URL: https://www.dalmacija.hr/natjecaji/aktualni-natjecaji
-Snimljeno: 2026-12-07T11:25:39+00:00
+Snimljeno: 2026-12-08T13:06:29+00:00
 Naslov: Splitsko-dalmatinska županija > Natječaji > Aktualni natječaji
 
 Splitsko-dalmatinska županija > Natječaji > Aktualni natječaji
@@ -408,7 +408,7 @@ Youtube | https://www.youtube.com/user/SDZupanija
 2 | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/2
 3 | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/3
 Slijedeći | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/2
-Zadnji | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/141
+Zadnji | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/8
 Izdvojeni linkovi | https://www.dalmacija.hr/izdvojeni-linkovi
 Uvjeti korištenja | https://www.dalmacija.hr/opci-uvjeti-koristenja
 Izjava o privatnosti | https://www.dalmacija.hr/izjava-o-privatnosti
