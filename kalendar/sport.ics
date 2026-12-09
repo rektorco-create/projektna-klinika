@@ -12,7 +12,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:npoo-skolske-sportske-dvorane-grupa-2-rok@projektnaklinika.enter.fit
-DTSTAMP:20261206T064454Z
+DTSTAMP:20261209T064554Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Rok do 23:59: NPOO – izgradnja i opremanje školskih sportskih dv
@@ -32,7 +32,7 @@ DESCRIPTION:Izgradnja\, rekonstrukcija i opremanje osnovnih škola za potre
  : https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane-
  grupa-2.html\nSlužbena objava: https://fondovieu.gov.hr/pozivi/114\n\nPom
  oć s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.fit/
- #kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 6. 12. 202
+ #kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 9. 12. 202
  6.
 URL:https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane
  -grupa-2.html
@@ -54,7 +54,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-2027-sport-rok@projektnaklinika.enter.fit
-DTSTAMP:20261206T064454Z
+DTSTAMP:20261209T064554Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Rok do 17:00: Erasmus+ 2027 – sport: lokalna sportska događanja\
@@ -75,7 +75,7 @@ DESCRIPTION:Poziv na podnošenje prijedloga za program Erasmus+ za 2027. go
  html\nSlužbena objava: https://www.ampeu.hr/natjecaji/poziv-na-podnosenje
  -prijedloga-za-program-erasmus-za-2027-godinu\n\nPomoć s prijavom: rektor
  .co@gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan j
- e izvorni tekst poziva. Podaci provjereni 6. 12. 2026.
+ e izvorni tekst poziva. Podaci provjereni 9. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/erasmus-2027-sport.html
 CATEGORIES:Sport
 TRANSP:TRANSPARENT
