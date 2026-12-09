@@ -1,5 +1,5 @@
 URL: https://mzozt.gov.hr/novosti-8/8
-Snimljeno: 2026-12-08T13:05:43+00:00
+Snimljeno: 2026-12-09T14:42:23+00:00
 Naslov: Ministarstvo zaštite okoliša i zelene tranzicije Republike Hrvatske - Novosti
 
 Ministarstvo zaštite okoliša i zelene tranzicije Republike Hrvatske - Novosti
@@ -21,7 +21,8 @@ Sve teme
 EnergetikaEUKlimaMoreOkolišOtpadPrirodaVodePoduzetništvo i obrtRobne zaliheGospodarstvoInvesticijeInovacijeIndustrijaTrgovinaTržište
 Od:
 Do:
-Pronađeno 3249 vijesti.
+Pronađeno 3250 vijesti.
+Hrvatska na UN-ovoj konferenciji o vodama: ulaganja, sigurnost opskrbe i dostupnost vode za sveAbu Dhabi, 9. prosinca 2026. - Od 8. do 10. prosinca 2026., u Abu Dhabiju održava se Konferencija Ujedinjenih naroda o vodama 2026., pod supredsjedanjem Ujedinjenih Arapskih Emirata i Senegala. Konferencija okuplja predstavnike država i međunarodnih organizacija s ciljem ubrzavanja globalnih aktivnosti za ostvarivanje 6. cilja održivog razvoja UN-a - osiguravanja dostupnosti zdravstveno ispravne vode za piće i odgovarajućih sanitarnih uvjeta za sve. 08.12.2026. | Stranica
 Objavljen Nacrt nacionalnog plana obnove prirodeJavnosti na uvid dostupan je Nacrt nacionalnog plana obnove prirode (NPOP), strateškog dokumenta kojim Republika Hrvatska planira provedbu ciljeva i obveza iz Uredbe (EU) o obnovi prirode. Nakon opsežnog stručnog i participativnog procesa, dokument je objavljen na mrežnim stranicama Ministarstva zaštite okoliša i zelene tranzicije Republike Hrvatske. 07.12.2026. | Stranica
 Fond osigurao novih 4,8 milijuna eura za kućne fotonaponske elektraneFond za zaštitu okoliša i energetsku učinkovitost je objavio novi Javni poziv za sufinanciranje ugradnje fotonaponskih elektrana u obiteljskim kućama vrijedan 4,8 milijuna eura. Riječ je o retroaktivnom sufinanciranju elektrana koje su ugrađene u razdoblju od 1. rujna 2025. do 21. srpnja 2026. godine te puštene u pogon između 2. prosinca 2025. do 31. prosinca 2026. godine. Prijave kreću 17. prosinca. 07.12.2026. | Stranica
 Održan 5. godišnji sastanak partnera projekta „Očuvanje plemenite periske u Jadranskom moru”Od 2. do 3. prosinca 2026. godine u Dubrovniku održan je 5. godišnji sastanak partnera projekta „Očuvanje plemenite periske (Pinna nobilis) u Jadranskom moru”. 07.12.2026. | Stranica
@@ -32,7 +33,6 @@ Završena aglomeracija Požega: gotovo 30 milijuna eura za bolju vodoopskrbu, od
 Završeni veliki radovi na aglomeraciji Đakovo, u pogon pušten novi uređaj za pročišćivanje otpadnih vodaBudrovci, 23. studenog 2026. - Državna tajnica Ministarstva zaštite okoliša i zelene tranzicije Anja Bagarić svečano je obilježila završetak radova na aglomeraciji Đakovo vrijednih gotovo 38 milijuna eura. Projektom je izgrađeno i rekonstruirano 8 kilometara vodovodnih cijevi te 62 kilometara kanalizacije, uz tri retencije i 22 crpne stanice. Ujedno je izgrađen i pušten u pogon novi pročišćivač otpadnih voda UPOV Đakovo.
 23.11.2026. | Stranica
 Izaslanstvo Ureda pučkog pravobranitelja Republike Moldove u posjetu Ministarstvu zaštite okoliša i zelene tranzicijeU okviru studijskog posjeta Republici Hrvatskoj, 20. studenoga 2026. godine u Ministarstvu zaštite okoliša i zelene tranzicije održan je sastanak s izaslanstvom Ureda pučkog pravobranitelja Republike Moldove, predvođenim pučkim pravobraniteljem Ceslavom Panicom. U izaslanstvu su sudjelovali i predstavnici Ministarstva zaštite okoliša Republike Moldove te nevladine organizacije EcoContact. Hrvatsko izaslanstvo predvodile su državna tajnica Tanja Radić Lakoš i ravnateljica Uprave za EU projekte, europsku i međunarodnu suradnju Anamarija Šopron Bognar. 20.11.2026. | Stranica
-Nastavljen COP31: Hrvatska pokazala kako se brani od poplava prirodnim retencijama, predstavljeni i sustavi za praćenje klimatskih ekstremaAntalya, Turska, 19. studenog 2026. - Hrvatska delegacija nastavila je svoje aktivnosti na 31. Konferenciji Ujedinjenih naroda o klimatskim promjenama COP31. Državna tajnica Tanja Radić Lakoš održala je govor na plenarnoj sjednici konferencije, istaknuvši daljnju hrvatsku spremnost na međunarodnu suradnju u ostvarenju globalnih klimatskih ciljeva. U sklopu Mediteranskog paviljona, Hrvatska je predstavila vlastite primjere razvoja prirodnih retencija za obranu od poplava, kao i napredne meteorološke sustave za praćenje, predviđanje i rano upozoravanje na klimatske ekstreme.  19.11.2026. | Stranica
 « Prethodna
 1
 2
@@ -79,6 +79,7 @@ Istaknute teme | https://mzozt.gov.hr/istaknute-teme/4928
 E-servisi | https://mzozt.gov.hr/e-servisi/6939
 Javni pozivi i natječaji | https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/7371
 Kontakti | https://mzozt.gov.hr/kontakti-4929/4929
+Hrvatska na UN-ovoj konferenciji o vodama: ulaganja, sigurnost opskrbe i dostupnost vode za sve | https://mzozt.gov.hr/novosti-8/hrvatska-na-un-ovoj-konferenciji-o-vodama-ulaganja-sigurnost-opskrbe-i-dostupnost-vode-za-sve/10957
 Objavljen Nacrt nacionalnog plana obnove prirode | https://mzozt.gov.hr/novosti-8/objavljen-nacrt-nacionalnog-plana-obnove-prirode/10956
 Fond osigurao novih 4,8 milijuna eura za kućne fotonaponske elektrane | https://mzozt.gov.hr/novosti-8/fond-osigurao-novih-4-8-milijuna-eura-za-kucne-fotonaponske-elektrane/10955
 Održan 5. godišnji sastanak partnera projekta „Očuvanje plemenite periske u Jadranskom moru” | https://mzozt.gov.hr/novosti-8/odrzan-5-godisnji-sastanak-partnera-projekta-ocuvanje-plemenite-periske-u-jadranskom-moru/10954
@@ -88,7 +89,6 @@ Hrvatska dobiva novi Park prirode Zagorske gore, predstavljen i Nacrt Naputka o 
 Završena aglomeracija Požega: gotovo 30 milijuna eura za bolju vodoopskrbu, odvodnju i zaštitu okoliša | https://mzozt.gov.hr/novosti-8/zavrsena-aglomeracija-pozega-gotovo-30-milijuna-eura-za-bolju-vodoopskrbu-odvodnju-i-zastitu-okolisa/10946
 Završeni veliki radovi na aglomeraciji Đakovo, u pogon pušten novi uređaj za pročišćivanje otpadnih voda | https://mzozt.gov.hr/novosti-8/zavrseni-veliki-radovi-na-aglomeraciji-djakovo-u-pogon-pusten-novi-uredjaj-za-prociscivanje-otpadnih-voda/10943
 Izaslanstvo Ureda pučkog pravobranitelja Republike Moldove u posjetu Ministarstvu zaštite okoliša i zelene tranzicije | https://mzozt.gov.hr/novosti-8/izaslanstvo-ureda-puckog-pravobranitelja-republike-moldove-u-posjetu-ministarstvu-zastite-okolisa-i-zelene-tranzicije/10947
-Nastavljen COP31: Hrvatska pokazala kako se brani od poplava prirodnim retencijama, predstavljeni i sustavi za praćenje klimatskih ekstrema | https://mzozt.gov.hr/novosti-8/nastavljen-cop31-hrvatska-pokazala-kako-se-brani-od-poplava-prirodnim-retencijama-predstavljeni-i-sustavi-za-pracenje-klimatskih-ekstrema/10941
 1 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

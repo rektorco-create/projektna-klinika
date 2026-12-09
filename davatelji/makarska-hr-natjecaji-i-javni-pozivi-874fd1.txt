@@ -1,5 +1,5 @@
 URL: https://makarska.hr/natjecaji-i-javni-pozivi
-Snimljeno: 2026-12-08T13:07:53+00:00
+Snimljeno: 2026-12-09T14:44:14+00:00
 Naslov: Natječaji i javni pozivi | Grad Makarska
 
 Natječaji i javni pozivi | Grad Makarska
@@ -54,6 +54,9 @@ Proračun
 E-glasnik
 Komunikacija s građanima
 GIS
+Rješenje o prijmu u službu - Savjetnik za evidenciju i naplatu pri Upravnom odjel za razvoj Grada
+9. prosinca 2026.
+Rješenje o prijmu u službu - Savjetnik za evidenciju i naplatu pri Upravnom odjelu za razvoj Grada (211,9 kB)
 Obavijest o provođenju prethodne provjere znanja i sposobnosti kandidata - Referent Upravni odjel za opće poslove i imovinu Grada
 2. prosinca 2026.
 Obavijest o provođenju prethodne provjere znanja i sposobnosti kandidata - Referent Upravni odjel za opće poslove i imovinu Grada (134,058 kB)
@@ -105,9 +108,6 @@ JAVNI NATJEČAJ za prijam u službu - Stručni suradnik pri UO za razvoj Grada (
 Javni natječaj - Referent pri Upravnom odjelu za opće poslove i imovinu Grada
 4. studenoga 2026.
 Javni natječaj - Referent pri Upravnom odjelu za opće poslove i imovinu Grada (383,11 kB)
-Upute i obavijesti kandidatima prijavljenim na oglas za prijam u službu u Upravni odjel za razvoj grada na radno mjesto Referent zadužen za komunalno gospodarstvo
-27. listopada 2026.
-Upute i obavijesti kandidatima prijavljenim na oglas za prijam u službu u Upravni odjel za razvoj grada na radno mjesto Referent zadužen za komunalno gospodarstvo (312,858 kB)
 1
 2
 3
@@ -128,16 +128,16 @@ Kontakt
 Obala kralja Tomislava 1
 HR - 21300 Makarska
 Makarska
-11,5°C
-Vlažnost: 47 %
-Tlak: 1.028 hPa
-S 6,48 km/h
-uto
-9°C
+10,3°C
+Vlažnost: 62 %
+Tlak: 1.021 hPa
+SE 5,04 km/h
 sri
 10°C
 čet
-10°C
+11°C
+pet
+11°C
 Izvor: DHMZ
 Linkovi
 Mjesni odbori
@@ -190,6 +190,8 @@ E-glasnik | https://makarska.hr/e-glasnik
 Komunikacija s građanima | https://makarska.hr/komunikacija-s-gradanima
 GIS | https://gis.infokarta.hr/
 Home | https://makarska.hr/
+Rješenje o prijmu u službu - Savjetnik za evidenciju i naplatu pri Upravnom odjel za razvoj Grada | https://makarska.hr/natjecaji-i-javni-pozivi/rjesenje-o-prijmu-u-sluzbu-savjetnik-za-evidenciju-i-naplatu-pri-upravnom-odjel-za-razvoj-grada
+Rješenje o prijmu u službu - Savjetnik za evidenciju i naplatu pri Upravnom odjelu za razvoj Grada (211,9 kB) | https://makarska.hr/media/document/11203/rjesenje-o-prijmu-u-sluzbu-savjetnik-za-evidenciju-i-naplatu-pri-uo-za-razvoj.pdf
 Obavijest o provođenju prethodne provjere znanja i sposobnosti kandidata - Referent Upravni odjel za opće poslove i imovinu Grada | https://makarska.hr/natjecaji-i-javni-pozivi/obavijest-o-provodenju-prethodne-provjere-znanja-i-sposobnosti-kandidata-referent-upravni-odjel-za-opce-poslove-i-imovinu-grada
 Obavijest o provođenju prethodne provjere znanja i sposobnosti kandidata - Referent Upravni odjel za opće poslove i imovinu Grada (134,058 kB) | https://makarska.hr/media/document/11198/obavijest-o-provodenju-prethodne-provjere-znanja-i-sposobnosti-kandidata.pdf
 Odluka o dodjeli stipendija učenicima srednjih škola za školsku godinu 2026./2027. | https://makarska.hr/natjecaji-i-javni-pozivi/odluka-o-dodjeli-stipendija-ucenicima-srednjih-skola-za-skolsku-godinu-20262027
@@ -229,8 +231,6 @@ JAVNI NATJEČAJ za prijam u službu - Stručni suradnik pri UO za razvoj Grada |
 JAVNI NATJEČAJ za prijam u službu - Stručni suradnik pri UO za razvoj Grada (376,525 kB) | https://makarska.hr/media/document/11159/javni-natjecaj-za-prijam-u-sluzbu-strucni-suradnik-pri-uo-za-razvoj-grada.zip
 Javni natječaj - Referent pri Upravnom odjelu za opće poslove i imovinu Grada | https://makarska.hr/natjecaji-i-javni-pozivi/javni-natjecaj-referent-pri-upravnom-odjelu-za-opce-poslove-i-imovinu-grada
 Javni natječaj - Referent pri Upravnom odjelu za opće poslove i imovinu Grada (383,11 kB) | https://makarska.hr/media/document/11156/javni-natjecaj-referent-pri-uo-za-opce-poslove-i-imovinu-grada.zip
-Upute i obavijesti kandidatima prijavljenim na oglas za prijam u službu u Upravni odjel za razvoj grada na radno mjesto Referent zadužen za komunalno gospodarstvo | https://makarska.hr/natjecaji-i-javni-pozivi/upute-i-obavijesti-kandidatima-prijavljenim-na-oglas-za-prijam-u-sluzbu-u-upravni-odjel-za-razvoj-grada-na-radno-mjesto-referent-zaduzen-za-komunalno-gospodarstvo
-Upute i obavijesti kandidatima prijavljenim na oglas za prijam u službu u Upravni odjel za razvoj grada na radno mjesto Referent zadužen za komunalno gospodarstvo (312,858 kB) | https://makarska.hr/media/document/11147/upute-i-obavijesti-kandidatima-prijavljenim-na-oglas.pdf
 2 | https://makarska.hr/natjecaji-i-javni-pozivi?page=2&archived=0
 3 | https://makarska.hr/natjecaji-i-javni-pozivi?page=3&archived=0
 4 | https://makarska.hr/natjecaji-i-javni-pozivi?page=4&archived=0
