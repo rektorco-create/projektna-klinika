@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/natjecaji
-Snimljeno: 2026-12-10T08:55:59+00:00
+Snimljeno: 2026-12-10T16:47:08+00:00
 Naslov: Agencija za mobilnost i programe Europske Unije - Natječaji
 
 Agencija za mobilnost i programe Europske Unije - Natječaji
@@ -137,6 +137,10 @@ Erasmus+
 23.11.2026.
 Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu
 VIŠE ROKOVA
+Bilateralni program akademske mobilnosti
+10.12.2026.
+Natječaj za stipendije zaklade „British Scholarship Trust“ za istraživački boravak u Velikoj Britaniji u akademskoj godini 2027./2028.
+Rok: 26.02.2027.
 Bilateralni program akademske mobilnosti
 02.11.2026.
 Program „Fulbright Specialist“ u 2027. i 2028. godini
@@ -348,7 +352,7 @@ EURAXESS | https://www.euraxess.hr/
 Bilateralni program akademske mobilnosti | https://www.ampeu.hr/programi/bilateralni-program-akademske-mobilnosti
 CEEPUS | https://www.ampeu.hr/programi/ceepus
 CEEPUS Mreže | https://www.ampeu.hr/programi/ceepus/ceepus-mreze
-Primjeri dobre prakse | https://www.hajtek-studio.com/ampeu/primjeri-dobre-prakse
+Primjeri dobre prakse | https://www.ampeu.hr/primjeri-dobre-prakse
 Natječaji | https://www.ampeu.hr/natjecaji
 Novosti | https://www.ampeu.hr/novosti
 Događanja | https://www.ampeu.hr/dogadanja
@@ -382,6 +386,7 @@ DOZNAJ VIŠE | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-
 Bilateralni program akademske mobilnosti 01.12.2026. Natječaj za stipendije Rumunjske u akademskoj godini 2027./2028. Rok: 23.04.2027. | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-2028
 CEEPUS 25.11.2024. Poziv za vanjske stručnjake za ocjenjivanje projektnih prijedloga mreža visokih učilišta u okviru programa CEEPUS za razdoblje od 2025. do 2032. godine Rok: 31.12.2030. | https://www.ampeu.hr/natjecaji/poziv-za-vanjske-strucnjake-za-ocjenjivanje-projektnih-prijedloga-mreza-visokih-ucilista-u-okviru-programa-ceepus-za-razdoblje-od-2025-do-2032-godine
 Erasmus+ 23.11.2026. Poziv na podnošenje prijedloga za program Erasmus+ za 2027. godinu VIŠE ROKOVA | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu
+Bilateralni program akademske mobilnosti 10.12.2026. Natječaj za stipendije zaklade „British Scholarship Trust“ za istraživački boravak u Velikoj Britaniji u akademskoj godini 2027./2028. Rok: 26.02.2027. | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-zaklade-british-scholarship-trust-za-istrazivacki-boravak-u-velikoj-britaniji-u-akademskoj-godini-2027-2028
 Bilateralni program akademske mobilnosti 02.11.2026. Program „Fulbright Specialist“ u 2027. i 2028. godini Rok: 31.01.2027. | https://www.ampeu.hr/natjecaji/program-fulbright-specialist-u-2027-i-2028-godini
 Bilateralni program akademske mobilnosti 06.11.2026. Natječaj za stipendije Narodne Republike Kine u akademskoj godini 2027./2028. Rok: 29.01.2027. | https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-narodne-republike-kine-u-akademskoj-godini-2027-2028
 Erasmus+ 14.11.2025. Poziv na podnošenje prijedloga za program Erasmus+ za 2026. godinu ROK JE PROŠAO | https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2026-godinu

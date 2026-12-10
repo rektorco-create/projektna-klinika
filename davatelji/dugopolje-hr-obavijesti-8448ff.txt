@@ -1,5 +1,5 @@
 URL: https://dugopolje.hr/obavijesti/
-Snimljeno: 2026-12-10T08:58:54+00:00
+Snimljeno: 2026-12-10T16:50:12+00:00
 Naslov: Obavijesti Archive - Općina Dugopolje | Općina Dugopolje
 
 Obavijesti Archive - Općina Dugopolje | Općina Dugopolje
@@ -92,6 +92,14 @@ VPS Minerva
 Pretraga
 Pretraži stranicu:
 Obavijesti
+09.12.2026.
+Javni poziv
+Javni poziv za financiranje javnih potreba u kulturi i civilnom društvu Općine Dugopolje u 2027. godini
+Na temelju članka 33. Zakona o udrugama (Narodne novine br. 74/14, 70/17, 98/19 i 151/22), […]
+09.12.2026.
+Javni poziv
+Javni poziv za financiranje javnih potreba u sportu Općine Dugopolje u 2027. godini
+Na temelju članka 75. Zakona o sportu (Narodne novine br. 141/22), članka 33. Zakona o […]
 08.12.2026.
 Odluka
 Popis izdanih dozvola za autotaksi prijevoz na području Općine Dugopolje
@@ -122,19 +130,13 @@ Javni poziv za podnošenje prijedloga za dodjelu javnih priznanja Općine Dugopo
 Javna rasprava
 Javna rasprava o Prijedlogu Urbanističkog plana uređenja područja ”Kosiak”
 REPUBLIKA HRVATSKA Splitsko-dalmatinska županija Općina Dugopolje Jedinstveni upravni odjel KLASA: 350-03/24-09/1 URBROJ: 2181-23-03/1-26-22 Dugopolje, 07.07.2026. […]
-02.06.2026.
-Odluka
-Odluka o imenovanju odgovorne osobe za elektronički unos i ažuriranje podataka u Središnji registar državne imovine
-23.04.2026.
-Javni natječaj
-Odluka o iznosu pojedinačnih financijskih sredstava za financiranje programskih sadržaja elektroničkih medija u 2026. godini
 Posts pagination
 1
 2
 3
 4
 …
-39
+40
 >>
 Projekt BRICS
 Projekt ADRIAMOVE
@@ -162,6 +164,10 @@ Izmjena linije 35A Prometa Split
 23.01.2026.
 LAG natječaja za INT 1.1. – PRESS clip za stranice Općine Dugopolje i informativna radionica za prijavitelje
 Zadnje obavijesti
+09.12.2026.
+Javni poziv za financiranje javnih potreba u kulturi i civilnom društvu Općine Dugopolje u 2027. godini
+09.12.2026.
+Javni poziv za financiranje javnih potreba u sportu Općine Dugopolje u 2027. godini
 08.12.2026.
 Popis izdanih dozvola za autotaksi prijevoz na području Općine Dugopolje
 01.12.2026.
@@ -170,10 +176,6 @@ Javni poziv za podnošenje zahtjeva za potpore u svrhu poticanja korištenja obn
 Odluka o proglašenju sajamskih dana na području Općine Dugopolje za razdoblje od 27. studenoga 2026. do 6. siječnja 2027. godine
 20.11.2026.
 Odluka o organizaciji Adventa 2026.
-30.10.2026.
-Odluke o proglašenju sajamskog dana – 1. studenoga 2026. Općina Dugopolje
-27.10.2026.
-Natječaj za dodjelu stipendija učenicima i studentima s područja Općine Dugopolje u školskoj/akademskoj godini 2026./2027.
 Kontakt info
 Općina Dugopolje
 Trg Franje Tuđmana 1
@@ -285,9 +287,11 @@ Organizacija | https://dugopolje.hr/obrazovanje/djecji-vrtic/organizacija/
 Aktivnosti | https://dugopolje.hr/obrazovanje/djecji-vrtic/aktivnosti/
 Zgrada | https://dugopolje.hr/obrazovanje/djecji-vrtic/zgrada/
 VPS Minerva | http://www.vps-minerva.hr/
+Javni poziv | https://dugopolje.hr/obavijesti_categories/javni-poziv/
+Javni poziv za financiranje javnih potreba u kulturi i civilnom društvu Općine Dugopolje u 2027. godini | https://dugopolje.hr/obavijesti/javni-poziv-za-financiranje-javnih-potreba-u-kulturi-i-civilnom-drustvu-opcine-dugopolje-u-2027-godini/
+Javni poziv za financiranje javnih potreba u sportu Općine Dugopolje u 2027. godini | https://dugopolje.hr/obavijesti/javni-poziv-za-financiranje-javnih-potreba-u-sportu-opcine-dugopolje-u-2027-godini/
 Odluka | https://dugopolje.hr/obavijesti_categories/odluka/
 Popis izdanih dozvola za autotaksi prijevoz na području Općine Dugopolje | https://dugopolje.hr/obavijesti/popis-izdanih-dozvola-za-autotaksi-prijevoz-na-podrucju-opcine-dugopolje/
-Javni poziv | https://dugopolje.hr/obavijesti_categories/javni-poziv/
 Javni poziv za podnošenje zahtjeva za potpore u svrhu poticanja korištenja obnovljivih izvora energije u obiteljskim kućama – Fotonaponske elektrane za potrebe kućanstva | https://dugopolje.hr/obavijesti/javni-poziv-za-podnosenje-zahtjeva-za-potpore-u-svrhu-poticanja-koristenja-obnovljivih-izvora-energije-u-obiteljskim-kucama-fotonaponske-elektrane-za-potrebe-kucanstva-2/
 Odluka o proglašenju sajamskih dana na području Općine Dugopolje za razdoblje od 27. studenoga 2026. do 6. siječnja 2027. godine | https://dugopolje.hr/obavijesti/odluka-o-proglasenju-sajamskih-dana-na-podrucju-opcine-dugopolje-za-razdoblje-od-27-studenoga-2026-do-6-sijecnja-2027-godine/
 Odluka o organizaciji Adventa 2026. | https://dugopolje.hr/obavijesti/odluka-o-organizaciji-adventa-2026/
@@ -297,12 +301,10 @@ Natječaj za dodjelu stipendija učenicima i studentima s područja Općine Dugo
 Javni poziv za podnošenje prijedloga za dodjelu javnih priznanja Općine Dugopolje u 2026. godini | https://dugopolje.hr/obavijesti/javni-poziv-za-podnosenje-prijedloga-za-dodjelu-javnih-priznanja-opcine-dugopolje-u-2026-godini/
 Javna rasprava | https://dugopolje.hr/obavijesti_categories/javna-rasprava/
 Javna rasprava o Prijedlogu Urbanističkog plana uređenja područja ”Kosiak” | https://dugopolje.hr/obavijesti/javna-rasprava-o-prijedlogu-urbanistickog-plana-uredenja-podrucja-kosiak/
-Odluka o imenovanju odgovorne osobe za elektronički unos i ažuriranje podataka u Središnji registar državne imovine | https://dugopolje.hr/obavijesti/odluka-o-imenovanju-odgovorne-osobe-za-elektronicki-unos-i-azuriranje-podataka-u-sredisnji-registar-drzavne-imovine/
-Odluka o iznosu pojedinačnih financijskih sredstava za financiranje programskih sadržaja elektroničkih medija u 2026. godini | https://dugopolje.hr/obavijesti/odluka-o-iznosu-pojedinacnih-financijskih-sredstava-za-financiranje-programskih-sadrzaja-elektronickih-medija-u-2026-godini/
 2 | https://dugopolje.hr/obavijesti/page/2/
 3 | https://dugopolje.hr/obavijesti/page/3/
 4 | https://dugopolje.hr/obavijesti/page/4/
-39 | https://dugopolje.hr/obavijesti/page/39/
+40 | https://dugopolje.hr/obavijesti/page/40/
 >> | https://dugopolje.hr/obavijesti/page/2/
 Projekt BRICS | https://dugopolje.hr/projekt-brics/
 Projekt ADRIAMOVE | https://dugopolje.hr/novosti/projekt-adriamove/
@@ -321,12 +323,12 @@ Izjava o pristupačnosti internetskih stranica Općine Dugopolje | https://dugop
 27.05.2026. Sportsko srce urbane aglomeracije Split | https://dugopolje.hr/novosti/sportsko-srce-urbane-aglomeracije-split/
 12.03.2026. Izmjena linije 35A Prometa Split | https://dugopolje.hr/novosti/izmjena-linije-35a-prometa-split/
 23.01.2026. LAG natječaja za INT 1.1. – PRESS clip za stranice Općine Dugopolje i informativna radionica za prijavitelje | https://dugopolje.hr/novosti/lag-natjecaja-za-int-1-1-press-clip-za-stranice-opcine-dugopolje-i-informativna-radionica-za-prijavitelje/
+09.12.2026. Javni poziv za financiranje javnih potreba u kulturi i civilnom društvu Općine Dugopolje u 2027. godini | https://dugopolje.hr/obavijesti/javni-poziv-za-financiranje-javnih-potreba-u-kulturi-i-civilnom-drustvu-opcine-dugopolje-u-2027-godini/
+09.12.2026. Javni poziv za financiranje javnih potreba u sportu Općine Dugopolje u 2027. godini | https://dugopolje.hr/obavijesti/javni-poziv-za-financiranje-javnih-potreba-u-sportu-opcine-dugopolje-u-2027-godini/
 08.12.2026. Popis izdanih dozvola za autotaksi prijevoz na području Općine Dugopolje | https://dugopolje.hr/obavijesti/popis-izdanih-dozvola-za-autotaksi-prijevoz-na-podrucju-opcine-dugopolje/
 01.12.2026. Javni poziv za podnošenje zahtjeva za potpore u svrhu poticanja korištenja obnovljivih izvora energije u obiteljskim kućama – Fotonaponske elektrane za potrebe kućanstva | https://dugopolje.hr/obavijesti/javni-poziv-za-podnosenje-zahtjeva-za-potpore-u-svrhu-poticanja-koristenja-obnovljivih-izvora-energije-u-obiteljskim-kucama-fotonaponske-elektrane-za-potrebe-kucanstva-2/
 23.11.2026. Odluka o proglašenju sajamskih dana na području Općine Dugopolje za razdoblje od 27. studenoga 2026. do 6. siječnja 2027. godine | https://dugopolje.hr/obavijesti/odluka-o-proglasenju-sajamskih-dana-na-podrucju-opcine-dugopolje-za-razdoblje-od-27-studenoga-2026-do-6-sijecnja-2027-godine/
 20.11.2026. Odluka o organizaciji Adventa 2026. | https://dugopolje.hr/obavijesti/odluka-o-organizaciji-adventa-2026/
-30.10.2026. Odluke o proglašenju sajamskog dana – 1. studenoga 2026. Općina Dugopolje | https://dugopolje.hr/obavijesti/odluke-o-proglasenju-sajamskog-dana-1-studenoga-2026-opcina-dugopolje/
-27.10.2026. Natječaj za dodjelu stipendija učenicima i studentima s područja Općine Dugopolje u školskoj/akademskoj godini 2026./2027. | https://dugopolje.hr/obavijesti/natjecaj-za-dodjelu-stipendija-ucenicima-i-studentima-s-podrucja-opcine-dugopolje-u-skolskoj-akademskoj-godini-2026-2027/
 Vatrogasci | https://dugopolje.hr/vatrogasci/
 KUD Pleter Galerija | https://dugopolje.hr/kud-pleter-galerija/
 Dugopolje | https://dugopolje.hr/dugopolje/

@@ -1,5 +1,5 @@
 URL: https://aem.hr/
-Snimljeno: 2026-12-10T08:56:20+00:00
+Snimljeno: 2026-12-10T16:47:26+00:00
 Naslov: Agencija za medije
 
 Agencija za medije
@@ -71,12 +71,12 @@ Tko smo?
 Što radimo?
 Vijesti
 Pretražite najnovije vijesti
+10/12/2026
+Vijeće otvorilo ponude temeljem Obavijesti broj 6/26
 07/12/2026
 Otvaranje ponuda za koncesije za radio
 04/12/2026
 Javno savjetovanje o nacrtu Pravilnika o upisniku pravnih zast…
-03/12/2026
-Dodijeljena koncesija Laudato TV-u
 Zapisnici sa
 sjednica Vijeća
 Prazan paragraf
@@ -167,9 +167,9 @@ Javno savjetovanje o nacrtu Pravilnika o upisniku pravnih zastupnika pružatelja
 Tko smo? | https://aem.hr/tko-smo/
 Što radimo? | https://aem.hr/sto-radimo/
 Pretražite najnovije vijesti | https://aem.hr/vijesti/
+10/12/2026Vijeće otvorilo ponude temeljem Obavijesti broj 6/26 | https://aem.hr/blog/2026/12/10/vijece-otvorilo-ponude-temeljem-obavijesti-broj-6-26/
 07/12/2026Otvaranje ponuda za koncesije za radio | https://aem.hr/blog/2026/12/07/otvaranje-ponuda-za-koncesije-za-radio/
 04/12/2026Javno savjetovanje o nacrtu Pravilnika o upisniku pravnih zast… | https://aem.hr/blog/2026/12/04/javno-savjetovanje-o-nacrtu-pravilnika-o-upisniku-pravnih-zastupnika-pruzatelja-usluga-politickog-oglasavanja/
-03/12/2026Dodijeljena koncesija Laudato TV-u | https://aem.hr/blog/2026/12/03/dodijeljena-koncesija-laudato-tv-u/
 Zapisnici sasjednica Vijeća | https://aem.hr/kategorija/sjednice-vijeca/
 AEM | https://www.youtube.com/channel/UC-31kNIVe52GcO-4t8skAxw
 medijskapismenost.hr | https://www.facebook.com/medijskapismenost.hr/
