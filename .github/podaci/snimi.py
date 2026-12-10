@@ -246,6 +246,11 @@ def goatcounter():
             except Exception as e:
                 rez[k] = {"greska": f"{type(e).__name__}: {e}"[:300]}
             time.sleep(1)
+        # /stats/total povremeno vraća 404 („not found“) za isto razdoblje za koje /stats/hits radi.
+        # /stats/hits vraća isti „total“ (provjereno 3. i 5. 12.: jednaki brojevi), pa ga koristimo kao zamjenu.
+        u, s = rez.get("ukupno"), rez.get("stranice")
+        if isinstance(u, dict) and "greska" in u and isinstance(s, dict) and isinstance(s.get("total"), int):
+            rez["ukupno"] = {"total": s["total"], "izvor": "stats/hits (stats/total: " + u["greska"] + ")"}
     json.dump(rez, open(os.path.join(d, f"{jucer}.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(rez, open(os.path.join(d, "zadnje.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
