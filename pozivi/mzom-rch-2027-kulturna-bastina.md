@@ -18,4 +18,4 @@
 - Službena objava: https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-dostavu-projektnih-prijedloga-u-sklopu-rch-poziva-2027-godine/8153
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/mzom-rch-2027-kulturna-bastina.html
 
-Podaci provjereni 9. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 10. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).

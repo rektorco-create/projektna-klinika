@@ -18,4 +18,4 @@
 - Službena objava: https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-podnosenje-prijava-za-odobravanje-koristenja-udzbenika-u-skoli-i-uvrstavanje-udzbenika-u-katalog-odobrenih-udzbenika-za-sk-god-2027-2028/8116
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/mzom-udzbenici-katalog-2027-2028.html
 
-Podaci provjereni 9. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 10. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
