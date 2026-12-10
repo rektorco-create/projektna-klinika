@@ -1,5 +1,5 @@
 URL: https://www.klis.hr/natjecaji/
-Snimljeno: 2026-12-09T14:45:13+00:00
+Snimljeno: 2026-12-10T08:58:40+00:00
 Naslov: Natječaji | Općina KLIS
 
 Natječaji | Općina KLIS
@@ -28,6 +28,10 @@ Savjet mladih
 Projekti
 Tražilica
 Natječaji
+Zaključak o raspisivanju javnog natječaja za prodaju nekretnina u vlasništvu Općine Klis prikupljanjem pisanih ponuda
+Skica 1
+Skica 2
+Skica 3
 Javni natječaj za imenovanje pročelnika/ce Upravnog odjela za financije i računovodstvo u Općini Klis
 Obavijest i upute kandidatima
 Zaključak o raspisivanju javnog natječaja za prodaju nekretnina u vlasništvu Općine Klis prikupljanjem pisanih ponuda
@@ -488,6 +492,10 @@ Planovi razvoja | https://www.klis.hr/plan-razvoja-2014-2020/
 Savjet mladih | https://www.klis.hr/savjet-mladih/
 Projekti | https://www.klis.hr/projekti/
 Natječaji | https://www.klis.hr/natjecaji/
+Zaključak o raspisivanju javnog natječaja za prodaju nekretnina u vlasništvu Općine Klis prikupljanjem pisanih ponuda | https://www.klis.hr/wp-content/uploads/2026/12/Tekst-javnog-natjecaja-10-12-26.pdf
+Skica 1 | https://www.klis.hr/wp-content/uploads/2026/12/Skica-cest.zem_.-3845-k.o-Klis.pdf
+Skica 2 | https://www.klis.hr/wp-content/uploads/2026/12/Skica-cest.zem_.-5543_8-k.o-Klis.pdf
+Skica 3 | https://www.klis.hr/wp-content/uploads/2026/12/Skica-dio-cest.zem_.-3313-k.o-Klis_lik-A.pdf
 Javni natječaj za imenovanje pročelnika/ce Upravnog odjela za financije i računovodstvo u Općini Klis | https://www.klis.hr/wp-content/uploads/2026/11/natjecaj-procelnik-financije.pdf
 Obavijest i upute kandidatima | https://www.klis.hr/wp-content/uploads/2026/11/upute-kandidatima-procelnik-financije.pdf
 Zaključak o raspisivanju javnog natječaja za prodaju nekretnina u vlasništvu Općine Klis prikupljanjem pisanih ponuda | https://www.klis.hr/wp-content/uploads/2026/10/Tekst-javnog-natjecaja-8-10-2026.doc

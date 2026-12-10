@@ -1,5 +1,5 @@
 URL: https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati
-Snimljeno: 2026-12-09T14:43:15+00:00
+Snimljeno: 2026-12-10T08:56:39+00:00
 Naslov: Splitsko-dalmatinska županija > Natječaji > Obavijesti i rezultati
 
 Splitsko-dalmatinska županija > Natječaji > Obavijesti i rezultati
@@ -75,7 +75,7 @@ Statut
 Institucije
 Međunarodne aktivnosti
 Natječaji
-Aktualni natječaji
+Otvoreni natječaji
 Arhiva natječaja
 Natječaji za zaposlenje
 Obavijesti i rezultati
@@ -167,7 +167,7 @@ Statut
 Institucije
 Međunarodne aktivnosti
 Natječaji
-Aktualni natječaji
+Otvoreni natječaji
 Arhiva natječaja
 Natječaji za zaposlenje
 Obavijesti i rezultati
@@ -191,7 +191,7 @@ Dokumenti
 Obavijesti i rezultati
 Natječaji
 Obavijesti i rezultati
-Aktualni natječaji
+Otvoreni natječaji
 Arhiva natječaja
 Natječaji za zaposlenje
 Obavijesti i rezultati
@@ -326,8 +326,8 @@ Povijest | https://www.dalmacija.hr/zupanija/povijest
 Statut | https://www.dalmacija.hr/zupanija/statut
 Institucije | https://www.dalmacija.hr/zupanija/institucije
 Međunarodne aktivnosti | https://www.dalmacija.hr/zupanija/medunarodne-aktivnosti
-Natječaji | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji
-Aktualni natječaji | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji
+Natječaji | https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji
+Otvoreni natječaji | https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji
 Arhiva natječaja | https://www.dalmacija.hr/natjecaji/arhiva-natjecaja
 Natječaji za zaposlenje | https://www.dalmacija.hr/natjecaji/natjecaji-za-zaposlenje
 Obavijesti i rezultati | https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati

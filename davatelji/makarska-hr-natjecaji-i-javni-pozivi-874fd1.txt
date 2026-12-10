@@ -1,5 +1,5 @@
 URL: https://makarska.hr/natjecaji-i-javni-pozivi
-Snimljeno: 2026-12-09T14:44:14+00:00
+Snimljeno: 2026-12-10T08:57:43+00:00
 Naslov: Natječaji i javni pozivi | Grad Makarska
 
 Natječaji i javni pozivi | Grad Makarska
@@ -128,15 +128,15 @@ Kontakt
 Obala kralja Tomislava 1
 HR - 21300 Makarska
 Makarska
-10,3°C
-Vlažnost: 62 %
-Tlak: 1.021 hPa
-SE 5,04 km/h
-sri
-10°C
+10,9°C
+Vlažnost: 76 %
+Tlak: 1.015 hPa
+SE 5,40 km/h
 čet
-11°C
+10°C
 pet
+12°C
+sub
 11°C
 Izvor: DHMZ
 Linkovi

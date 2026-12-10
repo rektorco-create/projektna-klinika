@@ -1,8 +1,8 @@
-URL: https://www.dalmacija.hr/natjecaji/aktualni-natjecaji
-Snimljeno: 2026-12-09T14:43:11+00:00
-Naslov: Splitsko-dalmatinska županija > Natječaji > Aktualni natječaji
+URL: https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji
+Snimljeno: 2026-12-10T08:56:33+00:00
+Naslov: Splitsko-dalmatinska županija > Natječaji > Otvoreni natječaji
 
-Splitsko-dalmatinska županija > Natječaji > Aktualni natječaji
+Splitsko-dalmatinska županija > Natječaji > Otvoreni natječaji
 Search
 Ustroj
 Skupština
@@ -75,7 +75,7 @@ Statut
 Institucije
 Međunarodne aktivnosti
 Natječaji
-Aktualni natječaji
+Otvoreni natječaji
 Arhiva natječaja
 Natječaji za zaposlenje
 Obavijesti i rezultati
@@ -167,7 +167,7 @@ Statut
 Institucije
 Međunarodne aktivnosti
 Natječaji
-Aktualni natječaji
+Otvoreni natječaji
 Arhiva natječaja
 Natječaji za zaposlenje
 Obavijesti i rezultati
@@ -188,70 +188,82 @@ Dokumenti
 Glasnik
 Obrasci
 Dokumenti
-Aktualni natječaji
+Otvoreni natječaji
 Natječaji
-Aktualni natječaji
-Aktualni natječaji
+Otvoreni natječaji
+Otvoreni natječaji
 Arhiva natječaja
 Natječaji za zaposlenje
 Obavijesti i rezultati
 Traži
-prosinac
-7.
+listopad
+19.
 2026.
-REZULTATI Javnog poziva za podnošenje zahtjeva za potpore iz Mjere 5. iz Programa potpore poljoprivredi i ruralnom razvoju na području Splitsko-dalmatinske županije (2021.-2027.) za 2026. godinu.
-Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-prosinac
+OTVOREN
+Prijave traju od
+19.10.2026.
+do
+11.12.2026.
+Javni poziv za pomoć u sufinanciranju projekata jedinica lokalne samouprave za izgradnju i/ili rekonstrukciju stambenih jedinica za stambeno zbrinjavanje mladih osoba i mladih obitelji na području SDŽ
+NATJEČAJI, Upravni odjel za upravljanje nepokretnom imovinom, izgradnju i imovinsko-pravne poslove, Pravo misto
+kolovoz
+3.
+2026.
+OTVOREN
+Prijave traju od
+3.8.2026.
+do
+16.12.2026.
+JAVNI POZIV za podnošenje prijava za dodjelu sredstava u svrhu sufinanciranja zapošljavanja deficitarnih zanimanja JLS U SDŽ
+NATJEČAJI, Upravni odjel za prosvjetu, Pravo misto
+travanj
+21.
+2026.
+OTVOREN
+Prijave traju od
+21.4.2026.
+do
+31.12.2026.
+Mjera 2. Program potpora za aktivnosti organiziranja i sudjelovanja na sajmovima i sličnim manifestacijama u poljoprivredi SDŽ
+NATJEČAJI, Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu, Pravo misto
+travanj
+20.
+2026.
+OTVOREN
+Prijave traju od
+20.4.2026.
+do
+31.12.2026.
+Javni poziv za podnošenje zahtjeva za potpore iz Mjere 1. Programa potpore za aktivnosti organiziranja i sudjelovanja na sajmovima i sličnim manifestacijama u SDŽ (2023.-2027.) za 2026.
+NATJEČAJI, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu, Pravo misto
+veljača
 4.
 2026.
 OTVOREN
 Prijave traju od
-2.12.2026.
+4.2.2026.
 do
-13.12.2026.
-e-Građani | Praktična edukacija u sklopu projekta e-Umirovljenik
-Pravo misto
-prosinac
-4.
+31.12.2026.
+JAVNI POZIV na podnošenje zahtjeva za bespovratna sredstva iz Programa potpore događanjima u turizmu od interesa za Splitsko – dalmatinsku županiju u 2026. godini
+NATJEČAJI, Obavijesti i rezultati, Upravni odjel za turizam, pomorstvo i promet, Pravo misto
+siječanj
+19.
 2026.
-Privremeni rezultati Javnog poziva za podnošenje zahtjeva za potpore iz Programa potpore JLS-ovima, tvrtkama u njihovom većinskom vlasništvu te LAG-ovima i FLAG-ovima za 2026
-Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-prosinac
-2.
-2026.
-Privremeni rezultati Javnog poziva za podnošenje zahtjeva za potpore iz Programa Istraživanje, razvoj, inovacije (IRI) (2023-2027.)
-NATJEČAJI, Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-studeni
-24.
-2026.
-PRIVREMENI rezultati Javnog poziva iz Programa poticanja izgradnje poduzetničkih zona u SDŽ za razdoblje 2026.-2030.
-NATJEČAJI, Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-studeni
-23.
-2026.
-REZULTATI MJERE 3.Posebne mjere pomoći za sektor stočarstva
-NATJEČAJI, Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-studeni
-20.
-2026.
-Privremeni rezultati iz Programa jačanja poduzetničkih kompetencija 2026.-2030.
-NATJEČAJI, Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-studeni
-13.
-2026.
-OBAVIJEST O ZAKLJUČIVANJU JAVNOG POZIVA za podnošenje zahtjeva za potpore iz Programa Istraživanje, razvoj i inovacije (IRI) (2023.-2027.)
-NATJEČAJI, Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-studeni
-13.
-2026.
-Javni poziv za podnošenje zahtjeva za potpore iz Programa potpore JLS-ovima, tvrtkama u njihovom većinskom vlasništvu te LAG-ovima i FLAG-ovima za 2026. godinu
-NATJEČAJI, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu, Pravo misto
-studeni
-12.
-2026.
-Privremeni rezultati Javnog poziva za podnošenje zahtjeva za sufinanciranje projekata iz domene lovstva za 2026. godinu
-NATJEČAJI, Obavijesti i rezultati, Upravni odjel za gospodarstvo, EU fondove i poljoprivredu
-123SlijedećiZadnji
+OTVOREN
+Prijave traju od
+19.1.2026.
+do
+31.12.2026.
+Javni poziv za prijavu projekata i aktivnosti iz programskih područja zaštite okoliša, smanjenja onečišćenja, ublažavanje i prilagodba klimatskim promjenama i razvoja komunalne infrastrukture
+NATJEČAJI, Upravni odjel za zaštitu okoliša, komunalne poslove i infrastrukturu, Pravo misto
+travanj
+26.
+2024.
+OTVOREN
+Prijave traju od
+1.1.2026.
+Pomoć za novorođenu djecu
+Upravni odjel za zdravstvo, socijalnu skrb i demografiju, Pravo misto
 Županija
 Kontakt
 Izdvojeni linkovi
@@ -331,8 +343,8 @@ Povijest | https://www.dalmacija.hr/zupanija/povijest
 Statut | https://www.dalmacija.hr/zupanija/statut
 Institucije | https://www.dalmacija.hr/zupanija/institucije
 Međunarodne aktivnosti | https://www.dalmacija.hr/zupanija/medunarodne-aktivnosti
-Natječaji | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji
-Aktualni natječaji | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji
+Natječaji | https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji
+Otvoreni natječaji | https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji
 Arhiva natječaja | https://www.dalmacija.hr/natjecaji/arhiva-natjecaja
 Natječaji za zaposlenje | https://www.dalmacija.hr/natjecaji/natjecaji-za-zaposlenje
 Obavijesti i rezultati | https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati
@@ -404,11 +416,6 @@ Sustav kvalitete | https://www.dalmacija.hr/sustav-kvalitete
 Impressum | https://www.dalmacija.hr/impressum
 Facebook | https://www.facebook.com/sdzupanija
 Youtube | https://www.youtube.com/user/SDZupanija
-1 | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/1
-2 | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/2
-3 | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/3
-Slijedeći | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/2
-Zadnji | https://www.dalmacija.hr/natjecaji/aktualni-natjecaji/pgrid/6572/pageid/8
 Izdvojeni linkovi | https://www.dalmacija.hr/izdvojeni-linkovi
 Uvjeti korištenja | https://www.dalmacija.hr/opci-uvjeti-koristenja
 Izjava o privatnosti | https://www.dalmacija.hr/izjava-o-privatnosti

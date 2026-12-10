@@ -1,18 +1,83 @@
 {
- "dan": "2026-12-08",
- "snimljeno": "2026-12-09T14:41:07+00:00",
+ "dan": "2026-12-09",
+ "snimljeno": "2026-12-10T08:54:19+00:00",
  "razdoblje": {
-  "start": "2026-12-07T23:00:00Z",
-  "end": "2026-12-08T23:00:00Z"
+  "start": "2026-12-08T23:00:00Z",
+  "end": "2026-12-09T23:00:00Z"
  },
  "ukupno": {
-  "greska": "HTTP 404",
-  "tijelo": "{\"error\":\"not found\"}"
+  "total": 1,
+  "total_events": 0,
+  "total_utc": 1,
+  "stats": [
+   {
+    "day": "2026-12-09",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 1,
+    "weekly": 1,
+    "monthly": 1
+   },
+   {
+    "day": "2026-12-10",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   }
+  ]
  },
  "stranice": {
   "hits": [
    {
-    "count": 2,
+    "count": 1,
     "path_id": 117256599,
     "path": "/",
     "event": false,
@@ -20,79 +85,7 @@
     "max": 1,
     "stats": [
      {
-      "day": "2026-12-08",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 2,
-      "weekly": 2,
-      "monthly": 2
-     },
-     {
       "day": "2026-12-09",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 133379470,
-    "path": "/arhiva/2026-12-01-natjecaji-u-fokusu.html",
-    "event": false,
-    "title": "Stranica nije pronađena – Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-08",
       "hourly": [
        0,
        0,
@@ -124,367 +117,7 @@
       "monthly": 1
      },
      {
-      "day": "2026-12-09",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120316378,
-    "path": "naslovnica-vodic-mdu-aktivnosti-za-djecu-2026",
-    "event": true,
-    "title": "<div class=\"vg-art\"><svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Ilustracija: knjiga, lopta i note – aktivnosti za djecu\">\n<circle cx=\"160\" cy=\"124\" r=\"104\" fill=\"#fff\" opacity=\".1\"></circle>\n<g ",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-08",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-09",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120291443,
-    "path": "/vodici/mdu-aktivnosti-za-djecu-2026",
-    "event": false,
-    "title": "Kako se prijaviti na MDU poziv za edukativne, kulturne i sportske aktivnosti za djecu 2026. | Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-08",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-09",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120277838,
-    "path": "naslovnica-kalendar",
-    "event": true,
-    "title": "Rokovi u vašem kalendaru →",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-08",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-09",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120266545,
-    "path": "/kalendar",
-    "event": false,
-    "title": "Kalendar rokova natječaja – pretplata za Google, Apple i Outlook | Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-08",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-09",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 117263625,
-    "path": "arhiva-izdanje",
-    "event": true,
-    "title": "Pročitaj cijelo izdanje →",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-08",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-09",
+      "day": "2026-12-10",
       "hourly": [
        0,
        0,
@@ -516,14 +149,14 @@
     ]
    }
   ],
-  "total": 8,
+  "total": 1,
   "more": false
  },
  "izvori": {
   "stats": [
    {
     "name": "",
-    "count": 5,
+    "count": 1,
     "ref_scheme": "o"
    }
   ],
@@ -534,11 +167,6 @@
    {
     "id": "HR",
     "name": "Croatia",
-    "count": 8
-   },
-   {
-    "id": "US",
-    "name": "United States",
     "count": 1
    }
   ],

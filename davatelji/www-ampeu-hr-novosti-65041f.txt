@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/novosti
-Snimljeno: 2026-12-09T14:42:45+00:00
+Snimljeno: 2026-12-10T08:56:04+00:00
 Naslov: Novosti - Agencija za mobilnost i programe Europske Unije
 
 Novosti - Agencija za mobilnost i programe Europske Unije
@@ -125,6 +125,12 @@ Erasmus+26.11.2026.
 Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura
 DOZNAJ VIŠE
 Novosti
+Mladi
+10.12.2026.
+Odluka o dodjeli Erasmus akreditacija u području mladih u okviru Erasmus+ natječaja – rok 29. rujna 2026.
+Mladi
+10.12.2026.
+Odluka o dodjeli bespovratnih sredstava za projektne prijedloge za 2026. za program Erasmus+ - Ključna aktivnost 1 za područje mladih
 Okoliš i borba protiv klimatskih promjena
 09.12.2026.
 Nagradni natječaj „Moj zeleni zaokret“ - iskustva koja potiču na promjenu
@@ -179,11 +185,6 @@ RAY dan: istraživanje, praksa i politike za bolje programe za mlade
 Mladi
 20.11.2026.
 Europski parlament objavio nove obrazovne materijale za rad s mladima
-16.11.2026.
-Agencija za mobilnost i programe Europske unije na 31. Smotri Sveučilišta u Zagrebu
-Odgoj i opće obrazovanje
-12.11.2026.
-Agencija za mobilnost i programe EU-a sudjelovala na stručnom skupu „Novi kod za ravnatelje” u Šibeniku
 12345678
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
@@ -343,6 +344,8 @@ Izjava o pristupačnosti | https://www.ampeu.hr/o-nama/izjava-o-pristupacnosti
 Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
 DOZNAJ VIŠE | https://www.ampeu.hr/novosti/kroz-erasmus-i-europske-snage-solidarnosti-hrvatskoj-u-2027-na-raspolaganju-vise-od-56-milijuna-eura
+Mladi 10.12.2026. Odluka o dodjeli Erasmus akreditacija u području mladih u okviru Erasmus+ natječaja – rok 29. rujna 2026. | https://www.ampeu.hr/novosti/odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-mladih-u-okviru-erasmus-natjecaja-rok-29-rujna-2026
+Mladi 10.12.2026. Odluka o dodjeli bespovratnih sredstava za projektne prijedloge za 2026. za program Erasmus+ - Ključna aktivnost 1 za područje mladih | https://www.ampeu.hr/novosti/odluka-o-dodjeli-bespovratnih-sredstava-za-projektne-prijedloge-u-okviru-poziva-za-podnosenje-prijedloga-za-2026-za-program-erasmus-kljucna-aktivnost-1-za-podrucje-mladih
 Okoliš i borba protiv klimatskih promjena 09.12.2026. Nagradni natječaj „Moj zeleni zaokret“ - iskustva koja potiču na promjenu | https://www.ampeu.hr/novosti/nagradni-natjecaj-moj-zeleni-zaokret-iskustva-koja-poticu-na-promjenu
 Obrazovanje odraslih 08.12.2026. Jačanje demokracije i uključivosti kroz obrazovanje odraslih | https://www.ampeu.hr/novosti/jacanje-demokracije-i-ukljucivosti-kroz-obrazovanje-odraslih
 Visoko obrazovanje 08.12.2026. Održane Erasmus+ godišnja konferencija za područje visokog obrazovanja i radionica o održivosti projekata | https://www.ampeu.hr/novosti/odrzana-erasmus-godisnja-konferencija-za-podrucje-visokog-obrazovanja
@@ -361,8 +364,6 @@ Obrazovanje odraslih 25.11.2026. Projekti mobilnosti u obrazovanju odraslih: odr
 Erasmus+ sport 25.11.2026. Europska komisija usvojila Komunikaciju o jačanju europskog modela sporta | https://www.ampeu.hr/novosti/europska-komisija-usvojila-komunikaciju-o-jacanju-europskog-modela-sporta
 Analize i istraživanja 25.11.2026. RAY dan: istraživanje, praksa i politike za bolje programe za mlade | https://www.ampeu.hr/novosti/ray-dan-istrazivanje-praksa-i-politike-za-bolje-programe-za-mlade
 Mladi 20.11.2026. Europski parlament objavio nove obrazovne materijale za rad s mladima | https://www.ampeu.hr/novosti/europski-parlament-objavio-nove-obrazovne-materijale-za-rad-s-mladima
-16.11.2026. Agencija za mobilnost i programe Europske unije na 31. Smotri Sveučilišta u Zagrebu | https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-europske-unije-na-31-smotri-sveucilista-u-zagrebu
-Odgoj i opće obrazovanje 12.11.2026. Agencija za mobilnost i programe EU-a sudjelovala na stručnom skupu „Novi kod za ravnatelje” u Šibeniku | https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-eu-a-sudjelovala-na-strucnom-skupu-novi-kod-za-ravnatelje-u-sibeniku
 1 | https://www.ampeu.hr/novosti
 2 | https://www.ampeu.hr/novosti?page=1
 3 | https://www.ampeu.hr/novosti?page=2

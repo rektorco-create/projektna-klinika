@@ -1,5 +1,5 @@
 URL: https://eufondovi.gov.hr/
-Snimljeno: 2026-12-09T14:41:13+00:00
+Snimljeno: 2026-12-10T08:54:25+00:00
 Naslov: EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
 
 EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
@@ -60,6 +60,9 @@ e-Savjetovanja
 Ulaz u sustav
 Arhiva 2014.-2020.
 Vijesti
+Najava za Webinar o centraliziranim instrumentima i programima Europske unije
+09.12.2026.
+Ministarstvo regionalnoga razvoja i fondova Europske unije, u suradnji s tijelima nadležnima za pojedine centralizirane instrumente i programe Europske unije,…
 Predstavljen projekt uređenja i rekonstrukcije objekata Nastavnog nacionalnog središta civilne zaštite u Jastrebarskom
 08.12.2026.
 Projekt je vrijedan 29,2 milijuna eura, od čega bespovratna EU sredstva iznose 24,8 milijuna eura. Ministrica regionalnoga razvoja i fondova…
@@ -75,9 +78,6 @@ Dana 4. prosinca 2026. godine, Ministarstvo kulture i medija, Posredničko tijel
 Četvrta Odluka o financiranju projekata u okviru otvorenog (privremenog) Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“
 07.12.2026.
 Dana 3. prosinca 2026. godine, Ministarstvo kulture i medija, Posredničko tijelo razine 1, donijelo je četvrtu Odluku o financiranju projekata…
-Ured za udruge Vlade RH objavio 27 Poziva za tematske mreže za društveno-ekonomski razvoj
-07.12.2026.
-Dana 4. prosinca 2026. Ured za udruge Vlade RH objavio je sljedeće Pozive na dostavu projektnih prijedloga: SF.3.4.08.16 Tematska mreža…
 Pozivi na dodjelu bespovratnih sredstava
 <br />
 Svi pozivi
@@ -141,12 +141,12 @@ Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr/
 Nabave | https://eufondovi.gov.hr/nabave/
 e-Savjetovanja | https://eufondovi.gov.hr/e-savjetovanja/
 Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr
+Najava za Webinar o centraliziranim instrumentima i programima Europske unije | https://eufondovi.gov.hr/najava-za-webinar-o-centraliziranim-instrumentima-i-programima-europske-unije/
 Predstavljen projekt uređenja i rekonstrukcije objekata Nastavnog nacionalnog središta civilne zaštite u Jastrebarskom | https://eufondovi.gov.hr/predstavljen-projekt-uredenja-i-rekonstrukcije-objekata-nastavnog-nacionalnog-sredista-civilne-zastite-u-jastrebarskom/
 Objavljen Poziv „Uspostava integracijskog okvira za migracije, povratak i hrvatsko iseljeništvo“ za izravnu dodjelu bespovratnih sredstava | https://eufondovi.gov.hr/objavljen-poziv-uspostava-integracijskog-okvira-za-migracije-povratak-i-hrvatsko-iseljenistvo-za-izravnu-dodjelu-bespovratnih-sredstava/
 Ministrica Mikuš Žigman na konferenciji Economist Croatia Summit | https://eufondovi.gov.hr/ministrica-mikus-zigman-na-konferenciji-economist-croatia-summit/
 Odluka o izmjeni treće Odluke o financiranju projekata u okviru otvorenog (privremenog) Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“ | https://eufondovi.gov.hr/odluka-o-izmjeni-trece-odluke-o-financiranju-projekata-u-okviru-otvorenog-privremenog-poziva-na-dostavu-projektnih-prijedloga-inkluzivne-usluge-ustanova-u-kulturi/
 Četvrta Odluka o financiranju projekata u okviru otvorenog (privremenog) Poziva na dostavu projektnih prijedloga „Inkluzivne usluge ustanova u kulturi“ | https://eufondovi.gov.hr/cetvrta-odluka-o-financiranju-projekata-u-okviru-otvorenog-privremenog-poziva-na-dostavu-projektnih-prijedloga-inkluzivne-usluge-ustanova-u-kulturi/
-Ured za udruge Vlade RH objavio 27 Poziva za tematske mreže za društveno-ekonomski razvoj | https://eufondovi.gov.hr/ured-za-udruge-vlade-rh-objavio-27-poziva-za-tematske-mreze-za-drustveno-ekonomski-razvoj/
 Pozivi na dodjelu bespovratnih sredstava | https://eufondovi.gov.hr/pozivi/
 Svi pozivi | https://eufondovi.gov.hr/pozivi/
 ITU – Integrirana teritorijalna ulaganja | https://eufondovi.gov.hr/itu-integrirana-teritorijalna-ulaganja/

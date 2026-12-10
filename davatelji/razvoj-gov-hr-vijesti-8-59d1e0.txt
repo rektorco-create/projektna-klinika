@@ -1,5 +1,5 @@
 URL: https://razvoj.gov.hr/vijesti/8
-Snimljeno: 2026-12-09T14:42:37+00:00
+Snimljeno: 2026-12-10T08:55:57+00:00
 Naslov: Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
 
 Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
@@ -28,7 +28,8 @@ Sve teme
 Društvo i zajednica EkonomijaEU fondoviFinancijeJednakost, prava i državljanstvoKaznena djela i zakonLokalna upravaMeđunarodna pomoć i razvoj Obrana i vojskaOdgoj i obrazovanjeOkolišPlaniranje i izgradnjaPoduzetništvo i obrtPotrošačka pravaProjekti i investicijePromet i vozilaRad i mirovineRegionalni razvojStambeno zbrinjavanjeTrgovina i investicijeVanjski i europski posloviZnanost i inovacije
 Od:
 Do:
-Pronađeno 3019 vijesti.
+Pronađeno 3020 vijesti.
+Potpisan ugovor za ulaganje u kapacitete za pružanje primarne i specijalističko-konzilijarne zdravstvene zaštite na potpomognutim i brdsko-planinskim područjima Splitsko-dalmatinske županijeUkupna vrijednost projekta je više od 2,7 milijuna eura. 09.12.2026. | Pisane vijesti
 Predstavljen projekt uređenja i rekonstrukcije objekata Nastavnog nacionalnog središta civilne zaštite u JastrebarskomProjekt je vrijedan 29,2 milijuna eura, od čega bespovratna EU sredstva iznose 24,8 milijuna eura. 08.12.2026. | Pisane vijesti
 Ministrica Mikuš Žigman na konferenciji Economist Croatia SummitNa panelu se raspravljalo o razvoju i perspektivi infrastrukture ključne za povezanost i suradnju među državama i regijama. 07.12.2026. | Pisane vijesti
 U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“ Ukupna vrijednost projekta je 12,6 milijuna eura, od čega bespovratna sredstva iznose 10,7 milijuna eura. 02.12.2026. | Pisane vijesti
@@ -38,7 +39,6 @@ Ministrica Mikuš Žigman sastala se s povjerenicom Dubravkom ŠuicomRazgovaralo
 Ministrica Mikuš Žigman primila predsjednika Sobranja Nj. E. Afrima GashijaNa sastanku je izražena potpora europskom putu Sjeverne Makedonije. 24.11.2026. | Pisane vijesti
 Ministrica Mikuš Žigman na sastanku Vijeća za opće poslove u sastavu ministara nadležnih za Kohezijsku politikuRaspravljalo se o oblikovanju pristupačnije i učinkovitije Kohezijske politike za programsko razdoblje 2028. - 2034. 23.11.2026. | Pisane vijesti
 Potpisan ugovor za uređenje sportsko-obrazovne zone TrsatIz ITU mehanizma osigurano 7,2 milijuna eura. 20.11.2026. | Pisane vijesti
-Objava Poziva „Jačanje STEP strateških partnerstva za inovacije u procesu industrijske tranzicije“ ( IP.5.1.01)Ministarstvo regionalnoga razvoja i fondova Europske unije je dana 19. studenog 2026. godine objavilo Poziv na dostavu projektnih prijedloga „Jačanje STEP strateških partnerstva za inovacije u procesu industrijske tranzicije“ (IP.5.1.01).  19.11.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -87,6 +87,7 @@ Dokumenti | https://razvoj.gov.hr/dokumenti/10
 Pristup informacijama | https://razvoj.gov.hr/pristup-informacijama/16
 Istaknute teme | https://razvoj.gov.hr/istaknute-teme/11
 Kontakti | https://razvoj.gov.hr/kontakti-1880/1880
+Potpisan ugovor za ulaganje u kapacitete za pružanje primarne i specijalističko-konzilijarne zdravstvene zaštite na potpomognutim i brdsko-planinskim područjima Splitsko-dalmatinske županije | https://razvoj.gov.hr/vijesti/potpisan-ugovor-za-ulaganje-u-kapacitete-za-pruzanje-primarne-i-specijalisticko-konzilijarne-zdravstvene-zastite-na-potpomognutim-i-brdsko-planinskim-podrucjima-splitsko-dalmatinske-zupanije/6249
 Predstavljen projekt uređenja i rekonstrukcije objekata Nastavnog nacionalnog središta civilne zaštite u Jastrebarskom | https://razvoj.gov.hr/vijesti/predstavljen-projekt-uredjenja-i-rekonstrukcije-objekata-nastavnog-nacionalnog-sredista-civilne-zastite-u-jastrebarskom/6248
 Ministrica Mikuš Žigman na konferenciji Economist Croatia Summit | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-konferenciji-economist-croatia-summit/6247
 U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“ | https://razvoj.gov.hr/vijesti/u-sklopu-proslave-dana-grada-urucen-ugovor-za-itu-projekt-gradska-knjiznica-osijek/6244
@@ -96,7 +97,6 @@ Ministrica Mikuš Žigman sastala se s povjerenicom Dubravkom Šuicom | https://
 Ministrica Mikuš Žigman primila predsjednika Sobranja Nj. E. Afrima Gashija | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-primila-predsjednika-sobranja-nj-e-afrima-gashija/6236
 Ministrica Mikuš Žigman na sastanku Vijeća za opće poslove u sastavu ministara nadležnih za Kohezijsku politiku | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-sastanku-vijeca-za-opce-poslove-u-sastavu-ministara-nadleznih-za-kohezijsku-politiku-6235/6235
 Potpisan ugovor za uređenje sportsko-obrazovne zone Trsat | https://razvoj.gov.hr/vijesti/potpisan-ugovor-za-uredjenje-sportsko-obrazovne-zone-trsat/6233
-Objava Poziva „Jačanje STEP strateških partnerstva za inovacije u procesu industrijske tranzicije“ ( IP.5.1.01) | https://razvoj.gov.hr/vijesti/objava-poziva-jacanje-step-strateskih-partnerstva-za-inovacije-u-procesu-industrijske-tranzicije-ip-5-1-01/6234
 1 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

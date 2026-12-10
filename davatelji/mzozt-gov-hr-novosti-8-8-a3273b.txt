@@ -1,5 +1,5 @@
 URL: https://mzozt.gov.hr/novosti-8/8
-Snimljeno: 2026-12-09T14:42:23+00:00
+Snimljeno: 2026-12-10T08:55:42+00:00
 Naslov: Ministarstvo zaštite okoliša i zelene tranzicije Republike Hrvatske - Novosti
 
 Ministarstvo zaštite okoliša i zelene tranzicije Republike Hrvatske - Novosti
@@ -21,7 +21,8 @@ Sve teme
 EnergetikaEUKlimaMoreOkolišOtpadPrirodaVodePoduzetništvo i obrtRobne zaliheGospodarstvoInvesticijeInovacijeIndustrijaTrgovinaTržište
 Od:
 Do:
-Pronađeno 3250 vijesti.
+Pronađeno 3251 vijesti.
+Uskoro počinje odvoz rasutog otpada iz GospićaGospić, 9. prosinca 2026. - U Gospiću je danas održan redoviti koordinacijski sastanak o tijeku sanacije lokacije s nelegalno odloženim otpadom, na kojem je predstavljen plan uklanjanja i zbrinjavanja približno 4.500 tona rasutog otpada uz silos, koji ima i opasna svojstva. 09.12.2026. | Stranica
 Hrvatska na UN-ovoj konferenciji o vodama: ulaganja, sigurnost opskrbe i dostupnost vode za sveAbu Dhabi, 9. prosinca 2026. - Od 8. do 10. prosinca 2026., u Abu Dhabiju održava se Konferencija Ujedinjenih naroda o vodama 2026., pod supredsjedanjem Ujedinjenih Arapskih Emirata i Senegala. Konferencija okuplja predstavnike država i međunarodnih organizacija s ciljem ubrzavanja globalnih aktivnosti za ostvarivanje 6. cilja održivog razvoja UN-a - osiguravanja dostupnosti zdravstveno ispravne vode za piće i odgovarajućih sanitarnih uvjeta za sve. 08.12.2026. | Stranica
 Objavljen Nacrt nacionalnog plana obnove prirodeJavnosti na uvid dostupan je Nacrt nacionalnog plana obnove prirode (NPOP), strateškog dokumenta kojim Republika Hrvatska planira provedbu ciljeva i obveza iz Uredbe (EU) o obnovi prirode. Nakon opsežnog stručnog i participativnog procesa, dokument je objavljen na mrežnim stranicama Ministarstva zaštite okoliša i zelene tranzicije Republike Hrvatske. 07.12.2026. | Stranica
 Fond osigurao novih 4,8 milijuna eura za kućne fotonaponske elektraneFond za zaštitu okoliša i energetsku učinkovitost je objavio novi Javni poziv za sufinanciranje ugradnje fotonaponskih elektrana u obiteljskim kućama vrijedan 4,8 milijuna eura. Riječ je o retroaktivnom sufinanciranju elektrana koje su ugrađene u razdoblju od 1. rujna 2025. do 21. srpnja 2026. godine te puštene u pogon između 2. prosinca 2025. do 31. prosinca 2026. godine. Prijave kreću 17. prosinca. 07.12.2026. | Stranica
@@ -32,7 +33,6 @@ Hrvatska dobiva novi Park prirode Zagorske gore, predstavljen i Nacrt Naputka o 
 Završena aglomeracija Požega: gotovo 30 milijuna eura za bolju vodoopskrbu, odvodnju i zaštitu okolišaU Požegi je danas, 24. studenoga 2026., ministrica zaštite okoliša i zelene tranzicije Marija Vučković s generalnim direktorom Hrvatskih voda Zoranom Đurokovićem, sudjelovala na završnoj konferenciji projekta „Razvoj vodnokomunalne infrastrukture aglomeracije Požega“, vrijednog gotovo 30 milijuna eura. Projektom je značajno unaprijeđena vodoopskrbna i odvodna infrastruktura na području Požege i Velike, povećana dostupnost komunalnih usluga građanima te podignuta razina zaštite okoliša. 24.11.2026. | Stranica
 Završeni veliki radovi na aglomeraciji Đakovo, u pogon pušten novi uređaj za pročišćivanje otpadnih vodaBudrovci, 23. studenog 2026. - Državna tajnica Ministarstva zaštite okoliša i zelene tranzicije Anja Bagarić svečano je obilježila završetak radova na aglomeraciji Đakovo vrijednih gotovo 38 milijuna eura. Projektom je izgrađeno i rekonstruirano 8 kilometara vodovodnih cijevi te 62 kilometara kanalizacije, uz tri retencije i 22 crpne stanice. Ujedno je izgrađen i pušten u pogon novi pročišćivač otpadnih voda UPOV Đakovo.
 23.11.2026. | Stranica
-Izaslanstvo Ureda pučkog pravobranitelja Republike Moldove u posjetu Ministarstvu zaštite okoliša i zelene tranzicijeU okviru studijskog posjeta Republici Hrvatskoj, 20. studenoga 2026. godine u Ministarstvu zaštite okoliša i zelene tranzicije održan je sastanak s izaslanstvom Ureda pučkog pravobranitelja Republike Moldove, predvođenim pučkim pravobraniteljem Ceslavom Panicom. U izaslanstvu su sudjelovali i predstavnici Ministarstva zaštite okoliša Republike Moldove te nevladine organizacije EcoContact. Hrvatsko izaslanstvo predvodile su državna tajnica Tanja Radić Lakoš i ravnateljica Uprave za EU projekte, europsku i međunarodnu suradnju Anamarija Šopron Bognar. 20.11.2026. | Stranica
 « Prethodna
 1
 2
@@ -79,6 +79,7 @@ Istaknute teme | https://mzozt.gov.hr/istaknute-teme/4928
 E-servisi | https://mzozt.gov.hr/e-servisi/6939
 Javni pozivi i natječaji | https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/7371
 Kontakti | https://mzozt.gov.hr/kontakti-4929/4929
+Uskoro počinje odvoz rasutog otpada iz Gospića | https://mzozt.gov.hr/novosti-8/uskoro-pocinje-odvoz-rasutog-otpada-iz-gospica/10958
 Hrvatska na UN-ovoj konferenciji o vodama: ulaganja, sigurnost opskrbe i dostupnost vode za sve | https://mzozt.gov.hr/novosti-8/hrvatska-na-un-ovoj-konferenciji-o-vodama-ulaganja-sigurnost-opskrbe-i-dostupnost-vode-za-sve/10957
 Objavljen Nacrt nacionalnog plana obnove prirode | https://mzozt.gov.hr/novosti-8/objavljen-nacrt-nacionalnog-plana-obnove-prirode/10956
 Fond osigurao novih 4,8 milijuna eura za kućne fotonaponske elektrane | https://mzozt.gov.hr/novosti-8/fond-osigurao-novih-4-8-milijuna-eura-za-kucne-fotonaponske-elektrane/10955
@@ -88,7 +89,6 @@ Predstavljene izmjene i dopune Uredbe o naknadi gospodarenja otpadom i povratnoj
 Hrvatska dobiva novi Park prirode Zagorske gore, predstavljen i Nacrt Naputka o utvrđivanju sastava komunalnog otpada | https://mzozt.gov.hr/novosti-8/hrvatska-dobiva-novi-park-prirode-zagorske-gore-predstavljen-i-nacrt-naputka-o-utvrdjivanju-sastava-komunalnog-otpada/10948
 Završena aglomeracija Požega: gotovo 30 milijuna eura za bolju vodoopskrbu, odvodnju i zaštitu okoliša | https://mzozt.gov.hr/novosti-8/zavrsena-aglomeracija-pozega-gotovo-30-milijuna-eura-za-bolju-vodoopskrbu-odvodnju-i-zastitu-okolisa/10946
 Završeni veliki radovi na aglomeraciji Đakovo, u pogon pušten novi uređaj za pročišćivanje otpadnih voda | https://mzozt.gov.hr/novosti-8/zavrseni-veliki-radovi-na-aglomeraciji-djakovo-u-pogon-pusten-novi-uredjaj-za-prociscivanje-otpadnih-voda/10943
-Izaslanstvo Ureda pučkog pravobranitelja Republike Moldove u posjetu Ministarstvu zaštite okoliša i zelene tranzicije | https://mzozt.gov.hr/novosti-8/izaslanstvo-ureda-puckog-pravobranitelja-republike-moldove-u-posjetu-ministarstvu-zastite-okolisa-i-zelene-tranzicije/10947
 1 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3
@@ -100,7 +100,7 @@ Izaslanstvo Ureda pučkog pravobranitelja Republike Moldove u posjetu Ministarst
 9 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=9
 10 | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=10
 Sljedeća » | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
-»» | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=325
+»» | https://mzozt.gov.hr/novosti-8/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=326
 e-Građani | https://pretinac.gov.hr/KorisnickiPretinac/eGradani.html
 e-Savjetovanja | https://savjetovanja.gov.hr/
 Portal otvorenih podataka RH | http://data.gov.hr/

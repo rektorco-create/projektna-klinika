@@ -1,5 +1,5 @@
 URL: https://rrvz.hr/
-Snimljeno: 2026-12-09T14:42:10+00:00
+Snimljeno: 2026-12-10T08:55:26+00:00
 Naslov: JURA
 
 JURA
@@ -131,6 +131,9 @@ Otvoreno e-Savjetovanje o Nacrtu Pravilnika o izmjenama i dopunama Pravilnika o 
 Prva izmjena Programa dodjele državnih potpora za projekte kolaborativnih znanstvenih istraživanja
 03.12.2026.
 NATJEČAJI
+EUREKA Poticaj – Jačanje inovacijskih kapaciteta hrvatskog gospodarstva kroz poticanje Eureka mrežnih projekata
+08.12.2026.
+PROČITAJTE VIŠE
 Natječaj „Poslodavac prijatelj obitelji“ u 2026. godini
 07.12.2026.
 PROČITAJTE VIŠE
@@ -144,9 +147,6 @@ Tematska mreža za suzbijanje energetskog siromaštva kroz socijalnu potporu, sa
 04.12.2026.
 PROČITAJTE VIŠE
 Tematska mreža za razvoj lokalnih zajednica, sudjelovanje građana i jednake mogućnosti kroz lokalno vođeni razvoj, partnersko načelo, društvene inovacije i teritorijalnu koheziju
-04.12.2026.
-PROČITAJTE VIŠE
-Tematska mreža za prevenciju nasilja nad mladima i među mladima, uključujući međuvršnjačko nasilje, kroz usluge u školama te sustave potpore u obrazovanju i lokalnim zajednicama
 04.12.2026.
 PROČITAJTE VIŠE
 DOGAĐAJI
@@ -357,12 +357,12 @@ Poziv na završno godišnje druženje s JURA-om | https://rrvz.hr/poziv-na-zavrs
 Otvoreno e-Savjetovanje o Nacrtu Pravilnika o izmjenama i dopunama Pravilnika o provedbi Programa potpore za proizvođače šećerne repe za razdoblje od 2023. do 2027. godine | https://rrvz.hr/otvoreno-e-savjetovanje-o-nacrtu-pravilnika-o-izmjenama-i-dopunama-pravilnika-o-provedbi-programa-potpore-za-proizvodace-secerne-repe-za-razdoblje-od-2023-do-2027-godine/
 Prva izmjena Programa dodjele državnih potpora za projekte kolaborativnih znanstvenih istraživanja | https://rrvz.hr/prva-izmjena-programa-dodjele-drzavnih-potpora-za-projekte-kolaborativnih-znanstvenih-istrazivanja/
 NATJEČAJI | https://rrvz.hr/category/natjecaji/
+PROČITAJTE VIŠE | https://rrvz.hr/eureka-poticaj-jacanje-inovacijskih-kapaciteta-hrvatskog-gospodarstva-kroz-poticanje-eureka-mreznih-projekata/
 PROČITAJTE VIŠE | https://rrvz.hr/natjecaj-poslodavac-prijatelj-obitelji-u-2026-godini/
 PROČITAJTE VIŠE | https://rrvz.hr/tematska-mreza-za-priustivo-stanovanje-za-mlade-i-socijalno-stanovanje-za-ranjive-skupine-i-osobe-koje-ne-mogu-samostalno-rijesiti-stambeno-pitanje/
 PROČITAJTE VIŠE | https://rrvz.hr/tematska-mreza-za-odrzivi-razvoj-i-pravednu-zelenu-tranziciju-razvoj-zelenih-vjestina-i-zaposljavanja-ublazavanje-socijalnih-posljedica-tranzicije-ukljucivanje-ranjivih-skupina-i-razvoj-kruznog-gos/
 PROČITAJTE VIŠE | https://rrvz.hr/tematska-mreza-za-suzbijanje-energetskog-siromastva-kroz-socijalnu-potporu-savjetovanje-i-osnazivanje-kucanstava/
 PROČITAJTE VIŠE | https://rrvz.hr/tematska-mreza-za-razvoj-lokalnih-zajednica-sudjelovanje-gradana-i-jednake-mogucnosti-kroz-lokalno-vodeni-razvoj-partnersko-nacelo-drustvene-inovacije-i-teritorijalnu-koheziju/
-PROČITAJTE VIŠE | https://rrvz.hr/tematska-mreza-za-prevenciju-nasilja-nad-mladima-i-medu-mladima-ukljucujuci-meduvrsnjacko-nasilje-kroz-usluge-u-skolama-te-sustave-potpore-u-obrazovanju-i-lokalnim-zajednicama/
 DOGAĐAJI | https://rrvz.hr/category/dogadaji/
 04.12.2026. | https://rrvz.hr/2026/12/04/
 PROČITAJTE VIŠE | https://rrvz.hr/poziv-na-zavrsno-godisnje-druzenje-s-jura-om-3/
