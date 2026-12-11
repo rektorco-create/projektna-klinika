@@ -1,5 +1,5 @@
 URL: https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/
-Snimljeno: 2026-12-10T16:47:35+00:00
+Snimljeno: 2026-12-11T04:16:03+00:00
 Naslov: EUREKA Poticaj | HAMAG BICRO
 
 EUREKA Poticaj | HAMAG BICRO
@@ -129,6 +129,7 @@ Poduzetnički impuls 2012. - 2015.
 HAMAG-BICRO kao korisnik sredstava tehničke pomoći
 Prijava nepravilnosti
 DIGIT
+Warning: unserialize(): Error at offset 32754 of 32768 bytes in /home/hamaghr/public_html/wp-content/plugins/fresh-framework/framework/dataStorage/class.ffDataStorage_Cache.php on line 193
 EUREKA Poticaj
 Opis programa
 Eureka je:
