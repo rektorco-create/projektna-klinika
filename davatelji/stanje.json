@@ -1,55 +1,55 @@
 {
- "pokrenuto": "2026-12-11T04:13:50+00:00",
+ "pokrenuto": "2026-12-11T17:59:13+00:00",
  "izvori": {
   "eufondovi": [
    {
     "url": "https://eufondovi.gov.hr/",
     "datoteka": "davatelji/eufondovi-gov-hr-fef4b7.txt",
-    "snimljeno": "2026-12-11T04:13:50+00:00",
+    "snimljeno": "2026-12-11T17:59:13+00:00",
     "status": 200,
     "konacni_url": "https://eufondovi.gov.hr/",
     "tip": "text/html",
-    "naslov": "EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj",
-    "znakova": 4404
+    "naslov": "One moment, please...",
+    "znakova": 73
    },
    {
     "url": "https://eufondovi.gov.hr/pozivi/",
     "datoteka": "davatelji/eufondovi-gov-hr-pozivi-89c7e5.txt",
-    "snimljeno": "2026-12-11T04:13:56+00:00",
+    "snimljeno": "2026-12-11T17:59:16+00:00",
     "status": 200,
     "konacni_url": "https://eufondovi.gov.hr/pozivi/",
     "tip": "text/html",
-    "naslov": "Pozivi – EU fondovi Hrvatska",
-    "znakova": 2397
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "esf": [
    {
     "url": "https://esf.hr/esfplus/naslovnica/",
     "datoteka": "davatelji/esf-hr-esfplus-naslovnica-5a259f.txt",
-    "snimljeno": "2026-12-11T04:14:01+00:00",
+    "snimljeno": "2026-12-11T17:59:18+00:00",
     "status": 200,
     "konacni_url": "https://esf.hr/esfplus/naslovnica/",
     "tip": "text/html",
-    "naslov": "NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond",
-    "znakova": 10246
+    "naslov": "One moment, please...",
+    "znakova": 73
    },
    {
     "url": "https://esf.hr/esfplus/natjecaji/",
     "datoteka": "davatelji/esf-hr-esfplus-natjecaji-49d623.txt",
-    "snimljeno": "2026-12-11T04:14:10+00:00",
+    "snimljeno": "2026-12-11T17:59:21+00:00",
     "status": 200,
-    "konacni_url": "https://esf.hr/esfplus/natjecaji/zdravstvo/",
+    "konacni_url": "https://esf.hr/esfplus/natjecaji/",
     "tip": "text/html",
-    "naslov": "Zdravstvo - Europski socijalni fond",
-    "znakova": 14419
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "fondovieu": [
    {
     "url": "https://fondovieu.gov.hr/",
     "datoteka": "davatelji/fondovieu-gov-hr-ad36ac.txt",
-    "snimljeno": "2026-12-11T04:14:16+00:00",
+    "snimljeno": "2026-12-11T17:59:24+00:00",
     "status": 200,
     "konacni_url": "https://fondovieu.gov.hr/",
     "tip": "text/html",
@@ -59,7 +59,7 @@
    {
     "url": "https://fondovieu.gov.hr/pozivi",
     "datoteka": "davatelji/fondovieu-gov-hr-pozivi-c0369e.txt",
-    "snimljeno": "2026-12-11T04:14:19+00:00",
+    "snimljeno": "2026-12-11T17:59:26+00:00",
     "status": 200,
     "konacni_url": "https://fondovieu.gov.hr/pozivi",
     "tip": "text/html",
@@ -71,19 +71,19 @@
    {
     "url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/196",
     "datoteka": "davatelji/mzom-gov-hr-istaknute-teme-natjecaji-196-196-6c7e2e.txt",
-    "snimljeno": "2026-12-11T04:14:23+00:00",
+    "snimljeno": "2026-12-11T17:59:29+00:00",
     "status": 200,
     "konacni_url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/196",
     "tip": "text/html",
     "naslov": "Ministarstvo znanosti, obrazovanja i mladih - Natječaji",
-    "znakova": 3227
+    "znakova": 3046
    }
   ],
   "mints": [
    {
     "url": "https://mints.gov.hr/javni-pozivi-i-natjecaji-11414/11414",
     "datoteka": "davatelji/mints-gov-hr-javni-pozivi-i-natjecaji-11414-11414-06293f.txt",
-    "snimljeno": "2026-12-11T04:14:28+00:00",
+    "snimljeno": "2026-12-11T17:59:32+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/javni-pozivi-i-natjecaji-11414/11414",
     "tip": "text/html",
@@ -93,7 +93,7 @@
    {
     "url": "https://mint.gov.hr/javni-pozivi-i-natjecaji-11414/s-p-o-r-t/22182",
     "datoteka": "davatelji/mint-gov-hr-javni-pozivi-i-natjecaji-11414-s-p-o-r-t-22182-77a88d.txt",
-    "snimljeno": "2026-12-11T04:14:31+00:00",
+    "snimljeno": "2026-12-11T17:59:35+00:00",
     "status": 200,
     "konacni_url": "https://mint.gov.hr/javni-pozivi-i-natjecaji-11414/s-p-o-r-t/22182",
     "tip": "text/html",
@@ -103,7 +103,7 @@
    {
     "url": "https://mints.gov.hr/sport-21838/21838",
     "datoteka": "davatelji/mints-gov-hr-sport-21838-21838-cb88e8.txt",
-    "snimljeno": "2026-12-11T04:14:35+00:00",
+    "snimljeno": "2026-12-11T17:59:38+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/sport-21680/21680",
     "tip": "text/html",
@@ -113,7 +113,7 @@
    {
     "url": "https://mints.gov.hr/turizam-21837/21837",
     "datoteka": "davatelji/mints-gov-hr-turizam-21837-21837-68b42d.txt",
-    "snimljeno": "2026-12-11T04:14:39+00:00",
+    "snimljeno": "2026-12-11T17:59:41+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/istaknute-teme-turizam/11",
     "tip": "text/html",
@@ -125,7 +125,7 @@
    {
     "url": "https://hrvatiizvanrh.gov.hr/natjecaji-574/574",
     "datoteka": "davatelji/hrvatiizvanrh-gov-hr-natjecaji-574-574-9d79a5.txt",
-    "snimljeno": "2026-12-11T04:14:42+00:00",
+    "snimljeno": "2026-12-11T17:59:44+00:00",
     "status": 200,
     "konacni_url": "https://hrvatiizvanrh.gov.hr/natjecaji-574/574",
     "tip": "text/html",
@@ -135,7 +135,7 @@
    {
     "url": "https://hrvatiizvanrh.gov.hr/vijesti/8",
     "datoteka": "davatelji/hrvatiizvanrh-gov-hr-vijesti-8-7c82f9.txt",
-    "snimljeno": "2026-12-11T04:14:46+00:00",
+    "snimljeno": "2026-12-11T17:59:46+00:00",
     "status": 200,
     "konacni_url": "https://hrvatiizvanrh.gov.hr/vijesti/8",
     "tip": "text/html",
@@ -147,7 +147,7 @@
    {
     "url": "https://mdu.gov.hr/javni-pozivi/5923",
     "datoteka": "davatelji/mdu-gov-hr-javni-pozivi-5923-c778b5.txt",
-    "snimljeno": "2026-12-11T04:14:48+00:00",
+    "snimljeno": "2026-12-11T17:59:49+00:00",
     "status": 200,
     "konacni_url": "https://mdu.gov.hr/javni-pozivi/5923",
     "tip": "text/html",
@@ -157,19 +157,19 @@
    {
     "url": "https://mdu.gov.hr/vijesti-4693/4693",
     "datoteka": "davatelji/mdu-gov-hr-vijesti-4693-4693-906b23.txt",
-    "snimljeno": "2026-12-11T04:14:52+00:00",
+    "snimljeno": "2026-12-11T17:59:52+00:00",
     "status": 200,
     "konacni_url": "https://mdu.gov.hr/vijesti-4693/4693",
     "tip": "text/html",
     "naslov": "Ministarstvo demografije i useljeništva - Vijesti",
-    "znakova": 2399
+    "znakova": 2363
    }
   ],
   "mvep": [
    {
     "url": "https://mvep.gov.hr/ministarstvo/natjecaji/9625",
     "datoteka": "davatelji/mvep-gov-hr-ministarstvo-natjecaji-9625-e20483.txt",
-    "snimljeno": "2026-12-11T04:14:55+00:00",
+    "snimljeno": "2026-12-11T17:59:54+00:00",
     "status": 200,
     "konacni_url": "https://mvep.gov.hr/ministarstvo/natjecaji/9625",
     "tip": "text/html",
@@ -181,19 +181,19 @@
    {
     "url": "https://rrvz.hr/",
     "datoteka": "davatelji/rrvz-hr-8fb561.txt",
-    "snimljeno": "2026-12-11T04:14:58+00:00",
+    "snimljeno": "2026-12-11T17:59:57+00:00",
     "status": 200,
     "konacni_url": "https://rrvz.hr/",
     "tip": "text/html",
     "naslov": "JURA",
-    "znakova": 11162
+    "znakova": 10865
    }
   ],
   "mingo": [
    {
     "url": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "datoteka": "davatelji/mingo-gov-hr-javni-pozivi-i-natjecaji-7371-javni-pozivi-i-natjecaji-ministarstva-otvoreni--68aa51.txt",
-    "snimljeno": "2026-12-11T04:15:03+00:00",
+    "snimljeno": "2026-12-11T18:00:01+00:00",
     "status": 200,
     "konacni_url": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "tip": "text/html",
@@ -205,7 +205,7 @@
    {
     "url": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "datoteka": "davatelji/mzozt-gov-hr-javni-pozivi-i-natjecaji-7371-javni-pozivi-i-natjecaji-ministarstva-otvoreni--6e101f.txt",
-    "snimljeno": "2026-12-11T04:15:09+00:00",
+    "snimljeno": "2026-12-11T18:00:05+00:00",
     "status": 200,
     "konacni_url": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "tip": "text/html",
@@ -215,7 +215,7 @@
    {
     "url": "https://mzozt.gov.hr/novosti-8/8",
     "datoteka": "davatelji/mzozt-gov-hr-novosti-8-8-a3273b.txt",
-    "snimljeno": "2026-12-11T04:15:13+00:00",
+    "snimljeno": "2026-12-11T18:00:10+00:00",
     "status": 200,
     "konacni_url": "https://mzozt.gov.hr/novosti-8/8",
     "tip": "text/html",
@@ -227,17 +227,17 @@
    {
     "url": "https://mrosp.gov.hr/",
     "datoteka": "davatelji/mrosp-gov-hr-d5d0ff.txt",
-    "snimljeno": "2026-12-11T04:15:16+00:00",
+    "snimljeno": "2026-12-11T18:00:12+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/",
     "tip": "text/html",
     "naslov": "Ministarstvo rada, mirovinskog sustava, obitelji i socijalne politike - Naslovna",
-    "znakova": 3036
+    "znakova": 3067
    },
    {
     "url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/udruge-u-sustavu-socijalne-skrbi-natjecaji-pozivi-i-obrasci/11791",
     "datoteka": "davatelji/mrosp-gov-hr-pristup-informacijama-16-natjecaji-pozivi-i-zaposljavanje-udruge-u-sustavu-so-c46f8b.txt",
-    "snimljeno": "2026-12-11T04:15:19+00:00",
+    "snimljeno": "2026-12-11T18:00:15+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/udruge-u-sustavu-socijalne-skrbi-natjecaji-pozivi-i-obrasci/11791",
     "tip": "text/html",
@@ -247,63 +247,63 @@
    {
     "url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/ostali-natjecaji-i-pozivi/13690",
     "datoteka": "davatelji/mrosp-gov-hr-pristup-informacijama-16-natjecaji-pozivi-i-zaposljavanje-ostali-natjecaji-i--83fa49.txt",
-    "snimljeno": "2026-12-11T04:15:22+00:00",
+    "snimljeno": "2026-12-11T18:00:18+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/ostali-natjecaji-i-pozivi/13690",
     "tip": "text/html",
     "naslov": "Ministarstvo rada, mirovinskog sustava, obitelji i socijalne politike - Ostali natječaji i pozivi",
-    "znakova": 5611
+    "znakova": 5695
    }
   ],
   "razvoj": [
    {
     "url": "https://razvoj.gov.hr/",
     "datoteka": "davatelji/razvoj-gov-hr-ed0a1f.txt",
-    "snimljeno": "2026-12-11T04:15:25+00:00",
+    "snimljeno": "2026-12-11T18:00:20+00:00",
     "status": 200,
     "konacni_url": "https://razvoj.gov.hr/",
     "tip": "text/html",
     "naslov": "Ministarstvo regionalnoga razvoja i fondova Europske unije - Naslovna",
-    "znakova": 3330
+    "znakova": 3371
    },
    {
     "url": "https://razvoj.gov.hr/vijesti/8",
     "datoteka": "davatelji/razvoj-gov-hr-vijesti-8-59d1e0.txt",
-    "snimljeno": "2026-12-11T04:15:28+00:00",
+    "snimljeno": "2026-12-11T18:00:23+00:00",
     "status": 200,
     "konacni_url": "https://razvoj.gov.hr/vijesti/8",
     "tip": "text/html",
     "naslov": "Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti",
-    "znakova": 3866
+    "znakova": 3851
    }
   ],
   "ampeu": [
    {
     "url": "https://www.ampeu.hr/natjecaji",
     "datoteka": "davatelji/www-ampeu-hr-natjecaji-cca685.txt",
-    "snimljeno": "2026-12-11T04:15:31+00:00",
+    "snimljeno": "2026-12-11T18:00:26+00:00",
     "status": 200,
     "konacni_url": "https://www.ampeu.hr/natjecaji",
     "tip": "text/html",
     "naslov": "Agencija za mobilnost i programe Europske Unije - Natječaji",
-    "znakova": 9008
+    "znakova": 9189
    },
    {
     "url": "https://www.ampeu.hr/novosti",
     "datoteka": "davatelji/www-ampeu-hr-novosti-65041f.txt",
-    "snimljeno": "2026-12-11T04:15:36+00:00",
+    "snimljeno": "2026-12-11T18:00:29+00:00",
     "status": 200,
     "konacni_url": "https://www.ampeu.hr/novosti",
     "tip": "text/html",
     "naslov": "Novosti - Agencija za mobilnost i programe Europske Unije",
-    "znakova": 8043
+    "znakova": 8103
    }
   ],
   "udruge": [
    {
     "url": "https://udruge.gov.hr/natjecaji-5503/5503",
     "datoteka": "davatelji/udruge-gov-hr-natjecaji-5503-5503-5a883a.txt",
-    "snimljeno": "2026-12-11T04:15:40+00:00",
+    "snimljeno": "2026-12-11T18:00:32+00:00",
     "status": 200,
     "konacni_url": "https://udruge.gov.hr/natjecaji-5503/5503",
     "tip": "text/html",
@@ -315,7 +315,7 @@
    {
     "url": "https://min-kulture.gov.hr/natjecaji-16274/javni-pozivi-404/404",
     "datoteka": "davatelji/min-kulture-gov-hr-natjecaji-16274-javni-pozivi-404-404-6f5599.txt",
-    "snimljeno": "2026-12-11T04:15:44+00:00",
+    "snimljeno": "2026-12-11T18:00:35+00:00",
     "status": 200,
     "konacni_url": "https://min-kulture.gov.hr/natjecaji-16274/javni-pozivi-404/404",
     "tip": "text/html",
@@ -327,31 +327,31 @@
    {
     "url": "https://www.asoo.hr/",
     "datoteka": "davatelji/www-asoo-hr-c8fe30.txt",
-    "snimljeno": "2026-12-11T04:15:47+00:00",
+    "snimljeno": "2026-12-11T18:00:37+00:00",
     "status": 200,
     "konacni_url": "https://www.asoo.hr/",
     "tip": "text/html",
-    "naslov": "ASOO - Agencija za strukovno obrazovanje i obrazovanje odraslih -",
-    "znakova": 58409
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "aem": [
    {
     "url": "https://aem.hr/",
     "datoteka": "davatelji/aem-hr-75ab87.txt",
-    "snimljeno": "2026-12-11T04:15:53+00:00",
+    "snimljeno": "2026-12-11T18:00:41+00:00",
     "status": 200,
     "konacni_url": "https://aem.hr/",
     "tip": "text/html",
-    "naslov": "Agencija za medije",
-    "znakova": 3558
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "hamagbicro": [
    {
     "url": "https://hamagbicro.hr/otvoreni-natjecaji/",
     "datoteka": "davatelji/hamagbicro-hr-otvoreni-natjecaji-5d72ac.txt",
-    "snimljeno": "2026-12-11T04:15:57+00:00",
+    "snimljeno": "2026-12-11T18:00:43+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/otvoreni-natjecaji/",
     "tip": "text/html",
@@ -361,7 +361,7 @@
    {
     "url": "https://hamagbicro.hr/vijesti-i-najave/",
     "datoteka": "davatelji/hamagbicro-hr-vijesti-i-najave-4735de.txt",
-    "snimljeno": "2026-12-11T04:16:00+00:00",
+    "snimljeno": "2026-12-11T18:00:46+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/vijesti-i-najave/",
     "tip": "text/html",
@@ -371,63 +371,63 @@
    {
     "url": "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/",
     "datoteka": "davatelji/hamagbicro-hr-bespovratne-potpore-eureka-poticaj-cadd40.txt",
-    "snimljeno": "2026-12-11T04:16:03+00:00",
+    "snimljeno": "2026-12-11T18:00:49+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/",
     "tip": "text/html",
     "naslov": "EUREKA Poticaj | HAMAG BICRO",
-    "znakova": 12954
+    "znakova": 12765
    }
   ],
   "sdz-zupanija": [
    {
     "url": "https://www.dalmacija.hr/natjecaji/aktualni-natjecaji",
     "datoteka": "davatelji/www-dalmacija-hr-natjecaji-aktualni-natjecaji-f6f7ab.txt",
-    "snimljeno": "2026-12-11T04:16:06+00:00",
+    "snimljeno": "2026-12-11T18:00:52+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji",
     "tip": "text/html",
     "naslov": "Splitsko-dalmatinska županija > Natječaji > Otvoreni natječaji",
-    "znakova": 6124
+    "znakova": 6148
    },
    {
     "url": "https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati",
     "datoteka": "davatelji/www-dalmacija-hr-natjecaji-obavijesti-i-rezultati-747353.txt",
-    "snimljeno": "2026-12-11T04:16:13+00:00",
+    "snimljeno": "2026-12-11T18:00:56+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati",
     "tip": "text/html",
     "naslov": "Splitsko-dalmatinska županija > Natječaji > Obavijesti i rezultati",
-    "znakova": 6434
+    "znakova": 6436
    }
   ],
   "sdz-zajednica-sportova": [
    {
     "url": "https://sport-sdz.hr/",
     "datoteka": "davatelji/sport-sdz-hr-b4ba0f.txt",
-    "snimljeno": "2026-12-11T04:16:17+00:00",
+    "snimljeno": "2026-12-11T18:01:00+00:00",
     "status": 200,
     "konacni_url": "https://sport-sdz.hr/",
     "tip": "text/html",
-    "naslov": "Zajednica športskih saveza i udruga SDŽ",
-    "znakova": 2741
+    "naslov": "One moment, please...",
+    "znakova": 73
    },
    {
     "url": "https://sport-sdz.hr/natjecaji/",
     "datoteka": "davatelji/sport-sdz-hr-natjecaji-be4176.txt",
-    "snimljeno": "2026-12-11T04:16:22+00:00",
+    "snimljeno": "2026-12-11T18:01:03+00:00",
     "status": 200,
     "konacni_url": "https://sport-sdz.hr/natjecaji/",
     "tip": "text/html",
-    "naslov": "Natječaji – Zajednica športskih saveza i udruga SDŽ",
-    "znakova": 24883
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-tz-zupanije": [
    {
     "url": "https://www.dalmatia.hr/",
     "datoteka": "davatelji/www-dalmatia-hr-49556c.txt",
-    "snimljeno": "2026-12-11T04:16:25+00:00",
+    "snimljeno": "2026-12-11T18:01:05+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmatia.hr/",
     "tip": "text/html",
@@ -439,7 +439,7 @@
    {
     "url": "https://split.hr/natjecaji-i-oglasi",
     "datoteka": "davatelji/split-hr-natjecaji-i-oglasi-af6a5c.txt",
-    "snimljeno": "2026-12-11T04:16:28+00:00",
+    "snimljeno": "2026-12-11T18:01:07+00:00",
     "status": 200,
     "konacni_url": "https://split.hr/natjecaji-i-oglasi",
     "tip": "text/html",
@@ -451,79 +451,79 @@
    {
     "url": "https://visitsplit.com/hr/3522/natjecaji-i-odluke",
     "datoteka": "davatelji/visitsplit-com-hr-3522-natjecaji-i-odluke-3207d9.txt",
-    "snimljeno": "2026-12-11T04:16:32+00:00",
+    "snimljeno": "2026-12-11T18:01:11+00:00",
     "status": 200,
     "konacni_url": "https://visitsplit.com/hr/3522/natjecaji-i-odluke",
     "tip": "text/html",
-    "naslov": "Turistička zajednica grada Splita - Natječaji i odluke",
-    "znakova": 3466
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-kastela": [
    {
     "url": "https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/",
     "datoteka": "davatelji/kastela-hr-javni-pozivi-natjecaji-i-oglasi-b8aaac.txt",
-    "snimljeno": "2026-12-11T04:16:36+00:00",
+    "snimljeno": "2026-12-11T18:01:14+00:00",
     "status": 200,
     "konacni_url": "https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/",
     "tip": "text/html",
-    "naslov": "Javni pozivi, natječaji i oglasi – Grad Kaštela",
-    "znakova": 5954
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-solin": [
    {
     "url": "https://www.solin.hr/natjecaji/",
     "datoteka": "davatelji/www-solin-hr-natjecaji-1cbcd6.txt",
-    "snimljeno": "2026-12-11T04:16:42+00:00",
+    "snimljeno": "2026-12-11T18:01:17+00:00",
     "status": 200,
     "konacni_url": "https://www.solin.hr/natjecaji/",
     "tip": "text/html",
-    "naslov": "Natječaji – Grad Solin",
-    "znakova": 7741
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-trogir": [
    {
     "url": "https://trogir.hr/natjecaji/",
     "datoteka": "davatelji/trogir-hr-natjecaji-c45ffa.txt",
-    "snimljeno": "2026-12-11T04:16:48+00:00",
+    "snimljeno": "2026-12-11T18:01:20+00:00",
     "status": 200,
     "konacni_url": "https://trogir.hr/natjecaji/",
     "tip": "text/html",
-    "naslov": "Natječaji - Trogir",
-    "znakova": 67060
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-sinj": [
    {
     "url": "https://www.sinj.hr/natjecaji-i-javni-pozivi/",
     "datoteka": "davatelji/www-sinj-hr-natjecaji-i-javni-pozivi-743c5c.txt",
-    "snimljeno": "2026-12-11T04:17:06+00:00",
+    "snimljeno": "2026-12-11T18:01:23+00:00",
     "status": 200,
     "konacni_url": "https://www.sinj.hr/natjecaji-i-javni-pozivi/",
     "tip": "text/html",
-    "naslov": "Natječaji i javni pozivi - Grad Sinj",
-    "znakova": 4562
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-makarska": [
    {
     "url": "https://makarska.hr/natjecaji-i-javni-pozivi",
     "datoteka": "davatelji/makarska-hr-natjecaji-i-javni-pozivi-874fd1.txt",
-    "snimljeno": "2026-12-11T04:17:12+00:00",
+    "snimljeno": "2026-12-11T18:01:26+00:00",
     "status": 200,
     "konacni_url": "https://makarska.hr/natjecaji-i-javni-pozivi",
     "tip": "text/html",
-    "naslov": "Natječaji i javni pozivi | Grad Makarska",
-    "znakova": 6740
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-omis": [
    {
     "url": "https://omis.hr/gradska-uprava/natjecaji-lista/",
     "datoteka": "davatelji/omis-hr-gradska-uprava-natjecaji-lista-810e92.txt",
-    "snimljeno": "2026-12-11T04:17:16+00:00",
+    "snimljeno": "2026-12-11T18:01:29+00:00",
     "status": 200,
     "konacni_url": "https://omis.hr/gradska-uprava/natjecaji-lista/",
     "tip": "text/html",
@@ -535,55 +535,55 @@
    {
     "url": "https://imotski.hr/natjecaji/",
     "datoteka": "davatelji/imotski-hr-natjecaji-6ecc78.txt",
-    "snimljeno": "2026-12-11T04:17:20+00:00",
+    "snimljeno": "2026-12-11T18:01:32+00:00",
     "status": 200,
     "konacni_url": "https://imotski.hr/natjecaji/",
     "tip": "text/html",
-    "naslov": "Natječaji | Grad Imotski",
-    "znakova": 3399
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-trilj": [
    {
     "url": "https://trilj.hr/javni-natjecaji/",
     "datoteka": "davatelji/trilj-hr-javni-natjecaji-c2be0a.txt",
-    "snimljeno": "2026-12-11T04:17:26+00:00",
+    "snimljeno": "2026-12-11T18:01:35+00:00",
     "status": 200,
     "konacni_url": "https://trilj.hr/javni-natjecaji/",
     "tip": "text/html",
-    "naslov": "Javni natječaji – Grad Trilj",
-    "znakova": 3399
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-vrgorac": [
    {
     "url": "https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji",
     "datoteka": "davatelji/www-vrgorac-hr-novosti-i-obavijesti-54daa9.txt",
-    "snimljeno": "2026-12-11T04:17:30+00:00",
+    "snimljeno": "2026-12-11T18:01:38+00:00",
     "status": 200,
     "konacni_url": "https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji",
     "tip": "text/html",
-    "naslov": "Novosti i obavijesti | Grad Vrgorac",
-    "znakova": 3344
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-supetar": [
    {
     "url": "https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/",
     "datoteka": "davatelji/www-gradsupetar-hr-objave-javni-pozivi-i-natjecaji-pozivi-83c950.txt",
-    "snimljeno": "2026-12-11T04:17:35+00:00",
+    "snimljeno": "2026-12-11T18:01:41+00:00",
     "status": 200,
     "konacni_url": "https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/",
     "tip": "text/html",
-    "naslov": "Javni pozivi | Grad Supetar",
-    "znakova": 7178
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-hvar": [
    {
     "url": "http://www.hvar.hr/",
     "datoteka": "davatelji/www-hvar-hr-8c2ef0.txt",
-    "snimljeno": "2026-12-11T04:17:41+00:00",
+    "snimljeno": "2026-12-11T18:01:44+00:00",
     "greska": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
    }
   ],
@@ -591,7 +591,7 @@
    {
     "url": "https://www.podstrana.hr/category/oglasi-i-javni-pozivi/",
     "datoteka": "davatelji/www-podstrana-hr-category-oglasi-i-javni-pozivi-a6cb1e.txt",
-    "snimljeno": "2026-12-11T04:18:13+00:00",
+    "snimljeno": "2026-12-11T18:02:07+00:00",
     "status": 200,
     "konacni_url": "https://www.podstrana.hr/category/oglasi-i-javni-pozivi/",
     "tip": "text/html",
@@ -601,7 +601,7 @@
    {
     "url": "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/",
     "datoteka": "davatelji/www-podstrana-hr-category-natjecaji-raspisani-od-strane-opcine-podstrana-a67e9e.txt",
-    "snimljeno": "2026-12-11T04:18:19+00:00",
+    "snimljeno": "2026-12-11T18:02:12+00:00",
     "status": 200,
     "konacni_url": "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/",
     "tip": "text/html",
@@ -613,7 +613,7 @@
    {
     "url": "https://www.klis.hr/natjecaji/",
     "datoteka": "davatelji/www-klis-hr-natjecaji-b518c9.txt",
-    "snimljeno": "2026-12-11T04:18:23+00:00",
+    "snimljeno": "2026-12-11T18:02:15+00:00",
     "status": 200,
     "konacni_url": "https://www.klis.hr/natjecaji/",
     "tip": "text/html",
@@ -625,85 +625,241 @@
    {
     "url": "https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/",
     "datoteka": "davatelji/dugirat-hr-kategorija-natjecaji-i-javni-pozivi-682c83.txt",
-    "snimljeno": "2026-12-11T04:18:26+00:00",
+    "snimljeno": "2026-12-11T18:02:18+00:00",
     "status": 200,
     "konacni_url": "https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/",
     "tip": "text/html",
-    "naslov": "Arhiva Natječaji i javni pozivi - Općina Dugi Rat",
-    "znakova": 9107
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-dugopolje": [
    {
     "url": "https://dugopolje.hr/novosti_categories/natjecaj/",
     "datoteka": "davatelji/dugopolje-hr-novosti-categories-natjecaj-8ea4f8.txt",
-    "snimljeno": "2026-12-11T04:18:30+00:00",
+    "snimljeno": "2026-12-11T18:02:21+00:00",
     "status": 200,
     "konacni_url": "https://dugopolje.hr/novosti_categories/natjecaj/",
     "tip": "text/html",
-    "naslov": "Natječaj Archives - Općina Dugopolje | Općina Dugopolje",
-    "znakova": 5546
+    "naslov": "One moment, please...",
+    "znakova": 73
    },
    {
     "url": "https://dugopolje.hr/obavijesti/",
     "datoteka": "davatelji/dugopolje-hr-obavijesti-8448ff.txt",
-    "snimljeno": "2026-12-11T04:18:36+00:00",
+    "snimljeno": "2026-12-11T18:02:24+00:00",
     "status": 200,
     "konacni_url": "https://dugopolje.hr/obavijesti/",
     "tip": "text/html",
-    "naslov": "Obavijesti Archive - Općina Dugopolje | Općina Dugopolje",
-    "znakova": 5703
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-seget": [
    {
     "url": "https://www.opcinaseget.hr/",
     "datoteka": "davatelji/www-opcinaseget-hr-5a2a41.txt",
-    "snimljeno": "2026-12-11T04:18:40+00:00",
+    "snimljeno": "2026-12-11T18:02:26+00:00",
     "status": 200,
     "konacni_url": "https://www.opcinaseget.hr/",
     "tip": "text/html",
-    "naslov": "Naslovnica - Općina Seget",
-    "znakova": 2184
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ],
   "sdz-marina": [
    {
     "url": "https://www.marina.hr/",
     "datoteka": "davatelji/www-marina-hr-3d4c8b.txt",
-    "snimljeno": "2026-12-11T04:18:45+00:00",
+    "snimljeno": "2026-12-11T18:02:29+00:00",
     "status": 200,
     "konacni_url": "https://www.marina.hr/",
     "tip": "text/html",
-    "naslov": "Početna stranica - Općina Marina",
-    "znakova": 10240
+    "naslov": "One moment, please...",
+    "znakova": 73
    }
   ]
  },
  "nove_podstranice": [
   {
-   "url": "https://www.asoo.hr/pravila-privatnosti/",
-   "datoteka": "davatelji/novo/www-asoo-hr-pravila-privatnosti-5c173d.txt",
-   "snimljeno": "2026-12-11T04:18:49+00:00",
+   "url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/rezultati-natjecaja-za-dodjelu-drzavnih-stipendija-za-akademsku-godinu-2026-2027/8241",
+   "datoteka": "davatelji/novo/mzom-gov-hr-istaknute-teme-natjecaji-196-rezultati-natjecaja-za-dodjelu-drzavnih-stipendij-b48753.txt",
+   "snimljeno": "2026-12-11T18:02:32+00:00",
    "status": 200,
-   "konacni_url": "https://www.asoo.hr/pravila-privatnosti/",
+   "konacni_url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/rezultati-natjecaja-za-dodjelu-drzavnih-stipendija-za-akademsku-godinu-2026-2027/8241",
    "tip": "text/html",
-   "naslov": "Pravila privatnosti - ASOO - Agencija za strukovno obrazovanje i obrazovanje odraslih",
-   "znakova": 44522,
-   "izvor": "asoo",
-   "tekst_poveznice": "Pravila privatnosti"
+   "naslov": "Ministarstvo znanosti, obrazovanja i mladih - Rezultati Natječaja za dodjelu državnih stipendija za akademsku godinu 2026./2027.",
+   "znakova": 9622,
+   "izvor": "mzom",
+   "tekst_poveznice": "Rezultati Natječaja za dodjelu državnih stipendija za akademsku godinu 2026./2027."
   },
   {
-   "url": "https://www.sinj.hr/u-sinju-obiljezena-27-obljetnica-smrti-prvog-hrvatskog-predsjednika-dr-franje-tudmana/",
-   "datoteka": "davatelji/novo/www-sinj-hr-u-sinju-obiljezena-27-obljetnica-smrti-prvog-hrvatskog-predsjednika-dr-franje--6952a7.txt",
-   "snimljeno": "2026-12-11T04:18:54+00:00",
+   "url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/rezultati-javnog-poziva-sufinanciranje-projekata-poticanja-obrazovanja-nacionalnih-manjina-u-republici-hrvatskoj-u-2026-2027-sk-god/8242",
+   "datoteka": "davatelji/novo/mzom-gov-hr-istaknute-teme-natjecaji-196-rezultati-javnog-poziva-sufinanciranje-projekata--3d77cb.txt",
+   "snimljeno": "2026-12-11T18:02:34+00:00",
    "status": 200,
-   "konacni_url": "https://www.sinj.hr/u-sinju-obiljezena-27-obljetnica-smrti-prvog-hrvatskog-predsjednika-dr-franje-tudmana/",
+   "konacni_url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/rezultati-javnog-poziva-sufinanciranje-projekata-poticanja-obrazovanja-nacionalnih-manjina-u-republici-hrvatskoj-u-2026-2027-sk-god/8242",
    "tip": "text/html",
-   "naslov": "U Sinju obilježena 27. obljetnica smrti prvog hrvatskog predsjednika dr. Franje Tuđmana - Grad Sinj",
-   "znakova": 5221,
-   "izvor": "sdz-sinj",
-   "tekst_poveznice": "0U Sinju obilježena 27. obljetnica smrti prvog hrvatskog predsjednika dr. Franje Tuđmana10. prosinca 2026."
+   "naslov": "Ministarstvo znanosti, obrazovanja i mladih - Rezultati javnog poziva sufinanciranje projekata poticanja obrazovanja nacionalnih manjina u Republici Hrvatskoj u 2026./2027. šk.god.",
+   "znakova": 4877,
+   "izvor": "mzom",
+   "tekst_poveznice": "Rezultati javnog poziva sufinanciranje projekata poticanja obrazovanja nacionalnih manjina u Republici Hrvatskoj u 2026./2027. šk.god."
+  },
+  {
+   "url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-iz-programa-fulbright-teaching-excellence-and-achievement-za-2027-2028-godinu/8238",
+   "datoteka": "davatelji/novo/mzom-gov-hr-istaknute-teme-natjecaji-196-natjecaj-za-stipendije-iz-programa-fulbright-teac-9499c8.txt",
+   "snimljeno": "2026-12-11T18:02:37+00:00",
+   "status": 200,
+   "konacni_url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-iz-programa-fulbright-teaching-excellence-and-achievement-za-2027-2028-godinu/8238",
+   "tip": "text/html",
+   "naslov": "Ministarstvo znanosti, obrazovanja i mladih - Natječaj za stipendije iz programa Fulbright Teaching Excellence and Achievement za 2027./2028. godinu",
+   "znakova": 2909,
+   "izvor": "mzom",
+   "tekst_poveznice": "Natječaj za stipendije iz programa Fulbright Teaching Excellence and Achievement za 2027./2028. godinu"
+  },
+  {
+   "url": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "datoteka": "davatelji/novo/mdu-gov-hr-vijesti-4693-odrzan-dan-stipendista-u-croaticumu-7738-8c54eb.txt",
+   "snimljeno": "2026-12-11T18:02:39+00:00",
+   "status": 200,
+   "konacni_url": "https://mdu.gov.hr/vijesti-4693/odrzan-dan-stipendista-u-croaticumu/7738",
+   "tip": "text/html",
+   "naslov": "Ministarstvo demografije i useljeništva - Održan Dan stipendista u Croaticumu",
+   "znakova": 2616,
+   "izvor": "mdu",
+   "tekst_poveznice": "Održan Dan stipendista u Croaticumu"
+  },
+  {
+   "url": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "datoteka": "davatelji/novo/mdu-gov-hr-vijesti-4693-ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupn-005d46.txt",
+   "snimljeno": "2026-12-11T18:02:42+00:00",
+   "status": 200,
+   "konacni_url": "https://mdu.gov.hr/vijesti-4693/ministarstvo-demografije-i-useljenistva-dodijelilo-ugovore-za-kupnju-vozila-za-viseclane-obitelji/7737",
+   "tip": "text/html",
+   "naslov": "Ministarstvo demografije i useljeništva - Ministarstvo demografije i useljeništva dodijelilo ugovore za kupnju vozila za višečlane obitelji",
+   "znakova": 5409,
+   "izvor": "mdu",
+   "tekst_poveznice": "Ministarstvo demografije i useljeništva dodijelilo ugovore za kupnju vozila za višečlane obitelji"
+  },
+  {
+   "url": "https://rrvz.hr/odrzano-zavrsno-godisnje-druzenje-s-jura-om-3/",
+   "datoteka": "davatelji/novo/rrvz-hr-odrzano-zavrsno-godisnje-druzenje-s-jura-om-3-7608bd.txt",
+   "snimljeno": "2026-12-11T18:02:44+00:00",
+   "status": 200,
+   "konacni_url": "https://rrvz.hr/odrzano-zavrsno-godisnje-druzenje-s-jura-om-3/",
+   "tip": "text/html",
+   "naslov": "Održano Završno godišnje druženje s JURA-om – JURA",
+   "znakova": 9661,
+   "izvor": "rrvz",
+   "tekst_poveznice": "Održano Završno godišnje druženje s JURA-om"
+  },
+  {
+   "url": "https://rrvz.hr/natjecaj-za-stipendije-zaklade-british-scholarship-trust-za-istrazivacki-boravak-u-velikoj-britaniji-u-akademskoj-godini-2027-2028/",
+   "datoteka": "davatelji/novo/rrvz-hr-natjecaj-za-stipendije-zaklade-british-scholarship-trust-za-istrazivacki-boravak-u-6bc987.txt",
+   "snimljeno": "2026-12-11T18:02:47+00:00",
+   "status": 200,
+   "konacni_url": "https://rrvz.hr/natjecaj-za-stipendije-zaklade-british-scholarship-trust-za-istrazivacki-boravak-u-velikoj-britaniji-u-akademskoj-godini-2027-2028/",
+   "tip": "text/html",
+   "naslov": "Natječaj za stipendije zaklade „British Scholarship Trust“ za istraživački boravak u Velikoj Britaniji u akademskoj godini 2027./2028. – JURA",
+   "znakova": 4321,
+   "izvor": "rrvz",
+   "tekst_poveznice": "PROČITAJTE VIŠE"
+  },
+  {
+   "url": "https://rrvz.hr/javni-poziv-za-nacionalno-sufinanciranje-sap-projekata-za-life-natjecaj-2026-godine/",
+   "datoteka": "davatelji/novo/rrvz-hr-javni-poziv-za-nacionalno-sufinanciranje-sap-projekata-za-life-natjecaj-2026-godin-d8138d.txt",
+   "snimljeno": "2026-12-11T18:02:50+00:00",
+   "status": 200,
+   "konacni_url": "https://rrvz.hr/javni-poziv-za-nacionalno-sufinanciranje-sap-projekata-za-life-natjecaj-2026-godine/",
+   "tip": "text/html",
+   "naslov": "Javni poziv za nacionalno sufinanciranje SAP projekata za LIFE natječaj 2026. godine – JURA",
+   "znakova": 4111,
+   "izvor": "rrvz",
+   "tekst_poveznice": "PROČITAJTE VIŠE"
+  },
+  {
+   "url": "https://rrvz.hr/nagrade-europska-zelena-prijestolnica-2029-i-europski-zeleni-list-2029/",
+   "datoteka": "davatelji/novo/rrvz-hr-nagrade-europska-zelena-prijestolnica-2029-i-europski-zeleni-list-2029-6eb87d.txt",
+   "snimljeno": "2026-12-11T18:02:52+00:00",
+   "status": 200,
+   "konacni_url": "https://rrvz.hr/nagrade-europska-zelena-prijestolnica-2029-i-europski-zeleni-list-2029/",
+   "tip": "text/html",
+   "naslov": "Nagrade Europska zelena prijestolnica 2029. i Europski zeleni list 2029. – JURA",
+   "znakova": 4234,
+   "izvor": "rrvz",
+   "tekst_poveznice": "PROČITAJTE VIŠE"
+  },
+  {
+   "url": "https://mrosp.gov.hr/vijesti/otvoren-je-novi-javni-poziv-programa-zazeli-240-milijuna-eura-za-potporu-starijim-osobama-i-osobama-s-invaliditetom/14223",
+   "datoteka": "davatelji/novo/mrosp-gov-hr-vijesti-otvoren-je-novi-javni-poziv-programa-zazeli-240-milijuna-eura-za-potp-896d7f.txt",
+   "snimljeno": "2026-12-11T18:02:55+00:00",
+   "status": 200,
+   "konacni_url": "https://mrosp.gov.hr/vijesti/otvoren-je-novi-javni-poziv-programa-zazeli-240-milijuna-eura-za-potporu-starijim-osobama-i-osobama-s-invaliditetom/14223",
+   "tip": "text/html",
+   "naslov": "Ministarstvo rada, mirovinskog sustava, obitelji i socijalne politike - Otvoren je novi javni poziv Programa Zaželi: 240 milijuna eura za potporu starijim osobama i osobama s invaliditetom",
+   "znakova": 5063,
+   "izvor": "mrosp",
+   "tekst_poveznice": "Otvoren je novi javni poziv Programa Zaželi: 240 milijuna eura za potporu starijim osobama i osobama s invaliditetom 11.12.2026."
+  },
+  {
+   "url": "https://mrosp.gov.hr/default.aspx?id=14225",
+   "datoteka": "davatelji/novo/mrosp-gov-hr-default-aspx-04f183.txt",
+   "snimljeno": "2026-12-11T18:02:58+00:00",
+   "status": 200,
+   "konacni_url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/ostali-natjecaji-i-pozivi/vazno-obavijest-o-objavi-novog-poziva-program-zazeli-pruzanje-usluge-potpore-i-podrske/14225",
+   "tip": "text/html",
+   "naslov": "Ministarstvo rada, mirovinskog sustava, obitelji i socijalne politike - VAŽNO! Obavijest o objavi novog Poziva „Program Zaželi - pružanje usluge potpore i podrške",
+   "znakova": 4124,
+   "izvor": "mrosp",
+   "tekst_poveznice": "Obavijest o objavi novog Poziva „Program Zaželi - pružanje usluge potpore i podrške"
+  },
+  {
+   "url": "https://razvoj.gov.hr/vijesti/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/6253",
+   "datoteka": "davatelji/novo/razvoj-gov-hr-vijesti-odrzana-pocetna-konferenciji-programa-zelena-tranzicija-6253-a0f57b.txt",
+   "snimljeno": "2026-12-11T18:03:00+00:00",
+   "status": 200,
+   "konacni_url": "https://razvoj.gov.hr/vijesti/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/6253",
+   "tip": "text/html",
+   "naslov": "Ministarstvo regionalnoga razvoja i fondova Europske unije - Održana početna konferenciji programa „Zelena tranzicija“",
+   "znakova": 5810,
+   "izvor": "razvoj",
+   "tekst_poveznice": "Održana početna konferenciji programa „Zelena tranzicija“Za ulaganja u obnovljive izvore energije, otpornije lokalne energetske sustave, održivu mobilnost i bolje upravljanje zelenom tranzicijom osigurano je 35,65 milijuna eura. 11.12.2026."
+  },
+  {
+   "url": "https://razvoj.gov.hr/vijesti/donesena-odluka-o-dodjeli-potpora-male-vrijednosti-otocnim-poslodavcima-u-2026-godini/6250",
+   "datoteka": "davatelji/novo/razvoj-gov-hr-vijesti-donesena-odluka-o-dodjeli-potpora-male-vrijednosti-otocnim-poslodavc-184bf2.txt",
+   "snimljeno": "2026-12-11T18:03:03+00:00",
+   "status": 200,
+   "konacni_url": "https://razvoj.gov.hr/vijesti/donesena-odluka-o-dodjeli-potpora-male-vrijednosti-otocnim-poslodavcima-u-2026-godini/6250",
+   "tip": "text/html",
+   "naslov": "Ministarstvo regionalnoga razvoja i fondova Europske unije - Donesena Odluka o dodjeli potpora male vrijednosti otočnim poslodavcima u 2026. godini",
+   "znakova": 1852,
+   "izvor": "razvoj",
+   "tekst_poveznice": "Donesena Odluka o dodjeli potpora male vrijednosti otočnim poslodavcima u 2026. godini"
+  },
+  {
+   "url": "https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-iz-programa-fulbright-teaching-excellence-and-achievement-u-skolskoj-godini-2027-2028",
+   "datoteka": "davatelji/novo/www-ampeu-hr-natjecaji-natjecaj-za-stipendije-iz-programa-fulbright-teaching-excellence-an-72fa4e.txt",
+   "snimljeno": "2026-12-11T18:03:05+00:00",
+   "status": 200,
+   "konacni_url": "https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-iz-programa-fulbright-teaching-excellence-and-achievement-u-skolskoj-godini-2027-2028",
+   "tip": "text/html",
+   "naslov": "Natječaj za stipendije iz programa Fulbright Teaching Excellence and Achievement u školskoj godini 2027./2028. | Agencija za mobilnost i programe Europske Unije - Natječaj",
+   "znakova": 7273,
+   "izvor": "ampeu",
+   "tekst_poveznice": "Bilateralni program akademske mobilnosti 11.12.2026. Natječaj za stipendije iz programa Fulbright Teaching Excellence and Achievement u školskoj godini 2027./2028. Rok: 31.01.2027."
+  },
+  {
+   "url": "https://www.ampeu.hr/novosti/odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-strukovnog-obrazovanja-i-osposobljavanja-rok-29-rujna-2026",
+   "datoteka": "davatelji/novo/www-ampeu-hr-novosti-odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-strukovnog-obrazovan-3a9792.txt",
+   "snimljeno": "2026-12-11T18:03:08+00:00",
+   "status": 200,
+   "konacni_url": "https://www.ampeu.hr/novosti/odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-strukovnog-obrazovanja-i-osposobljavanja-rok-29-rujna-2026",
+   "tip": "text/html",
+   "naslov": "Odluka o dodjeli Erasmus akreditacija u području strukovnog obrazovanja i osposobljavanja, rok 29. rujna 2026. | AMPEU - Novost",
+   "znakova": 6327,
+   "izvor": "ampeu",
+   "tekst_poveznice": "Strukovno obrazovanje i osposobljavanje 11.12.2026. Odluka o dodjeli Erasmus akreditacija u području strukovnog obrazovanja i osposobljavanja, rok 29. rujna 2026."
   }
  ],
  "nove_preskoceno_zbog_limita": 0,
