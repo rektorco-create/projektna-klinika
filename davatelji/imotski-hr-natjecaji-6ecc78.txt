@@ -1,5 +1,5 @@
 URL: https://imotski.hr/natjecaji/
-Snimljeno: 2026-12-12T04:17:37+00:00
+Snimljeno: 2026-12-12T16:52:40+00:00
 Naslov: Natječaji | Grad Imotski
 
 Natječaji | Grad Imotski
@@ -94,6 +94,7 @@ Naslovnica
 ›
 Natječaji
 Natječaji
+Poziv na intervju
 Rješenje o prijmu u službu na neodređeno vrijeme
 Poziv na prethodnu provjeru znanja i sposobnosti – vježbenik
 Rješenje o prijmu u službu na neodređeno vrijeme
@@ -209,6 +210,7 @@ iTransparentnost | https://transparentno.imotski.otvorenigrad.hr/isplate/sc-ispl
 GIS Grada Imotskog | https://imotski.giscloud.com/
 Otvori: Otvoreni grad → | https://imotski.hr/otvoreni-grad/
 Pristup informacijama | https://imotski.hr/pravo-na-pristup-informacijama/
+Poziv na intervju | https://imotski.hr/wp-content/uploads/2026/12/poziv-na-intervju-vjezbenik.pdf
 Rješenje o prijmu u službu na neodređeno vrijeme | https://imotski.hr/wp-content/uploads/2026/11/SKM_C360i26113014270.pdf
 Poziv na prethodnu provjeru znanja i sposobnosti – vježbenik | https://imotski.hr/wp-content/uploads/2026/11/Poziv-na-prethodnu-provjeru-znanja-i-sposobnosti-vjezbenik.doc
 Rješenje o prijmu u službu na neodređeno vrijeme | https://imotski.hr/wp-content/uploads/2026/11/SKM_C360i26111114540.pdf
