@@ -19,4 +19,4 @@
 - Službena objava: https://fondovieu.gov.hr/pozivi/113
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/npoo-osnovne-skole-jednosmjenski-rad-grupa-1.html
 
-Podaci provjereni 11. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 12. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).

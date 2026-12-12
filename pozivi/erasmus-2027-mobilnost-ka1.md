@@ -20,4 +20,4 @@
 - Službena objava: https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-program-erasmus-za-2027-godinu
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/erasmus-2027-mobilnost-ka1.html
 
-Podaci provjereni 11. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 12. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
