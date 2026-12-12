@@ -1,403 +1,88 @@
 {
- "dan": "2026-12-10",
- "snimljeno": "2026-12-11T17:59:07+00:00",
+ "dan": "2026-12-11",
+ "snimljeno": "2026-12-12T04:13:54+00:00",
  "razdoblje": {
-  "start": "2026-12-09T23:00:00Z",
-  "end": "2026-12-10T23:00:00Z"
+  "start": "2026-12-10T23:00:00Z",
+  "end": "2026-12-11T23:00:00Z"
  },
  "ukupno": {
-  "total": 5,
-  "izvor": "stats/hits (stats/total: HTTP 404)"
+  "total": 0,
+  "total_events": 0,
+  "total_utc": 0,
+  "stats": [
+   {
+    "day": "2026-12-11",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   },
+   {
+    "day": "2026-12-12",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   }
+  ]
  },
  "stranice": {
-  "hits": [
-   {
-    "count": 1,
-    "path_id": 120316378,
-    "path": "naslovnica-vodic-mdu-aktivnosti-za-djecu-2026",
-    "event": true,
-    "title": "<div class=\"vg-art\"><svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Ilustracija: knjiga, lopta i note – aktivnosti za djecu\">\n<circle cx=\"160\" cy=\"124\" r=\"104\" fill=\"#fff\" opacity=\".1\"></circle>\n<g ",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-10",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-11",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120291443,
-    "path": "/vodici/mdu-aktivnosti-za-djecu-2026",
-    "event": false,
-    "title": "Kako se prijaviti na MDU poziv za edukativne, kulturne i sportske aktivnosti za djecu 2026. | Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-10",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-11",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120277838,
-    "path": "naslovnica-kalendar",
-    "event": true,
-    "title": "Rokovi u vašem kalendaru →",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-10",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-11",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 120266545,
-    "path": "/kalendar",
-    "event": false,
-    "title": "Kalendar rokova natječaja – pretplata za Google, Apple i Outlook | Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-10",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-11",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 117256599,
-    "path": "/",
-    "event": false,
-    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-10",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2026-12-11",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   }
-  ],
-  "total": 5,
+  "hits": [],
+  "total": 0,
   "more": false
  },
  "izvori": {
-  "stats": [
-   {
-    "name": "",
-    "count": 3,
-    "ref_scheme": "o"
-   }
-  ],
+  "stats": [],
   "more": false
  },
  "drzave": {
-  "stats": [
-   {
-    "id": "HR",
-    "name": "Croatia",
-    "count": 4
-   },
-   {
-    "id": "BA",
-    "name": "Bosnia and Herzegovina",
-    "count": 1
-   }
-  ],
+  "stats": [],
   "more": false
  }
 }
