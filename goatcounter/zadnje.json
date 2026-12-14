@@ -1,76 +1,13 @@
 {
  "dan": "2026-12-13",
- "snimljeno": "2026-12-14T04:13:57+00:00",
+ "snimljeno": "2026-12-14T17:13:49+00:00",
  "razdoblje": {
   "start": "2026-12-12T23:00:00Z",
   "end": "2026-12-13T23:00:00Z"
  },
  "ukupno": {
   "total": 0,
-  "total_events": 0,
-  "total_utc": 0,
-  "stats": [
-   {
-    "day": "2026-12-13",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 0
-   },
-   {
-    "day": "2026-12-14",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 0
-   }
-  ]
+  "izvor": "stats/hits (stats/total: HTTP 404)"
  },
  "stranice": {
   "hits": [],
@@ -82,7 +19,18 @@
   "more": false
  },
  "drzave": {
-  "stats": [],
+  "stats": [
+   {
+    "id": "HR",
+    "name": "Croatia",
+    "count": 8
+   },
+   {
+    "id": "US",
+    "name": "United States",
+    "count": 1
+   }
+  ],
   "more": false
  }
 }

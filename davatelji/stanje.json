@@ -1,21 +1,21 @@
 {
- "pokrenuto": "2026-12-14T04:14:03+00:00",
+ "pokrenuto": "2026-12-14T17:13:55+00:00",
  "izvori": {
   "eufondovi": [
    {
     "url": "https://eufondovi.gov.hr/",
     "datoteka": "davatelji/eufondovi-gov-hr-fef4b7.txt",
-    "snimljeno": "2026-12-14T04:14:03+00:00",
+    "snimljeno": "2026-12-14T17:13:55+00:00",
     "status": 200,
     "konacni_url": "https://eufondovi.gov.hr/",
     "tip": "text/html",
     "naslov": "EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj",
-    "znakova": 4338
+    "znakova": 4253
    },
    {
     "url": "https://eufondovi.gov.hr/pozivi/",
     "datoteka": "davatelji/eufondovi-gov-hr-pozivi-89c7e5.txt",
-    "snimljeno": "2026-12-14T04:14:08+00:00",
+    "snimljeno": "2026-12-14T17:14:00+00:00",
     "status": 200,
     "konacni_url": "https://eufondovi.gov.hr/pozivi/",
     "tip": "text/html",
@@ -27,17 +27,17 @@
    {
     "url": "https://esf.hr/esfplus/naslovnica/",
     "datoteka": "davatelji/esf-hr-esfplus-naslovnica-5a259f.txt",
-    "snimljeno": "2026-12-14T04:14:12+00:00",
+    "snimljeno": "2026-12-14T17:14:03+00:00",
     "status": 200,
     "konacni_url": "https://esf.hr/esfplus/naslovnica/",
     "tip": "text/html",
     "naslov": "NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond",
-    "znakova": 10261
+    "znakova": 10154
    },
    {
     "url": "https://esf.hr/esfplus/natjecaji/",
     "datoteka": "davatelji/esf-hr-esfplus-natjecaji-49d623.txt",
-    "snimljeno": "2026-12-14T04:14:18+00:00",
+    "snimljeno": "2026-12-14T17:14:11+00:00",
     "status": 200,
     "konacni_url": "https://esf.hr/esfplus/natjecaji/zdravstvo/",
     "tip": "text/html",
@@ -49,7 +49,7 @@
    {
     "url": "https://fondovieu.gov.hr/",
     "datoteka": "davatelji/fondovieu-gov-hr-ad36ac.txt",
-    "snimljeno": "2026-12-14T04:14:24+00:00",
+    "snimljeno": "2026-12-14T17:14:17+00:00",
     "status": 200,
     "konacni_url": "https://fondovieu.gov.hr/",
     "tip": "text/html",
@@ -59,7 +59,7 @@
    {
     "url": "https://fondovieu.gov.hr/pozivi",
     "datoteka": "davatelji/fondovieu-gov-hr-pozivi-c0369e.txt",
-    "snimljeno": "2026-12-14T04:14:27+00:00",
+    "snimljeno": "2026-12-14T17:14:21+00:00",
     "status": 200,
     "konacni_url": "https://fondovieu.gov.hr/pozivi",
     "tip": "text/html",
@@ -71,19 +71,19 @@
    {
     "url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/196",
     "datoteka": "davatelji/mzom-gov-hr-istaknute-teme-natjecaji-196-196-6c7e2e.txt",
-    "snimljeno": "2026-12-14T04:14:31+00:00",
+    "snimljeno": "2026-12-14T17:14:23+00:00",
     "status": 200,
     "konacni_url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/196",
     "tip": "text/html",
     "naslov": "Ministarstvo znanosti, obrazovanja i mladih - Natječaji",
-    "znakova": 3046
+    "znakova": 3117
    }
   ],
   "mints": [
    {
     "url": "https://mints.gov.hr/javni-pozivi-i-natjecaji-11414/11414",
     "datoteka": "davatelji/mints-gov-hr-javni-pozivi-i-natjecaji-11414-11414-06293f.txt",
-    "snimljeno": "2026-12-14T04:14:34+00:00",
+    "snimljeno": "2026-12-14T17:14:27+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/javni-pozivi-i-natjecaji-11414/11414",
     "tip": "text/html",
@@ -93,7 +93,7 @@
    {
     "url": "https://mint.gov.hr/javni-pozivi-i-natjecaji-11414/s-p-o-r-t/22182",
     "datoteka": "davatelji/mint-gov-hr-javni-pozivi-i-natjecaji-11414-s-p-o-r-t-22182-77a88d.txt",
-    "snimljeno": "2026-12-14T04:14:38+00:00",
+    "snimljeno": "2026-12-14T17:14:31+00:00",
     "status": 200,
     "konacni_url": "https://mint.gov.hr/javni-pozivi-i-natjecaji-11414/s-p-o-r-t/22182",
     "tip": "text/html",
@@ -103,7 +103,7 @@
    {
     "url": "https://mints.gov.hr/sport-21838/21838",
     "datoteka": "davatelji/mints-gov-hr-sport-21838-21838-cb88e8.txt",
-    "snimljeno": "2026-12-14T04:14:41+00:00",
+    "snimljeno": "2026-12-14T17:14:34+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/sport-21680/21680",
     "tip": "text/html",
@@ -113,7 +113,7 @@
    {
     "url": "https://mints.gov.hr/turizam-21837/21837",
     "datoteka": "davatelji/mints-gov-hr-turizam-21837-21837-68b42d.txt",
-    "snimljeno": "2026-12-14T04:14:44+00:00",
+    "snimljeno": "2026-12-14T17:14:38+00:00",
     "status": 200,
     "konacni_url": "https://mints.gov.hr/istaknute-teme-turizam/11",
     "tip": "text/html",
@@ -125,7 +125,7 @@
    {
     "url": "https://hrvatiizvanrh.gov.hr/natjecaji-574/574",
     "datoteka": "davatelji/hrvatiizvanrh-gov-hr-natjecaji-574-574-9d79a5.txt",
-    "snimljeno": "2026-12-14T04:14:47+00:00",
+    "snimljeno": "2026-12-14T17:14:41+00:00",
     "status": 200,
     "konacni_url": "https://hrvatiizvanrh.gov.hr/natjecaji-574/574",
     "tip": "text/html",
@@ -135,19 +135,19 @@
    {
     "url": "https://hrvatiizvanrh.gov.hr/vijesti/8",
     "datoteka": "davatelji/hrvatiizvanrh-gov-hr-vijesti-8-7c82f9.txt",
-    "snimljeno": "2026-12-14T04:14:50+00:00",
+    "snimljeno": "2026-12-14T17:14:44+00:00",
     "status": 200,
     "konacni_url": "https://hrvatiizvanrh.gov.hr/vijesti/8",
     "tip": "text/html",
     "naslov": "Središnji državni ured za Hrvate izvan Republike Hrvatske - Vijesti",
-    "znakova": 5595
+    "znakova": 5539
    }
   ],
   "mdu": [
    {
     "url": "https://mdu.gov.hr/javni-pozivi/5923",
     "datoteka": "davatelji/mdu-gov-hr-javni-pozivi-5923-c778b5.txt",
-    "snimljeno": "2026-12-14T04:14:53+00:00",
+    "snimljeno": "2026-12-14T17:14:46+00:00",
     "status": 200,
     "konacni_url": "https://mdu.gov.hr/javni-pozivi/5923",
     "tip": "text/html",
@@ -157,7 +157,7 @@
    {
     "url": "https://mdu.gov.hr/vijesti-4693/4693",
     "datoteka": "davatelji/mdu-gov-hr-vijesti-4693-4693-906b23.txt",
-    "snimljeno": "2026-12-14T04:14:56+00:00",
+    "snimljeno": "2026-12-14T17:14:50+00:00",
     "status": 200,
     "konacni_url": "https://mdu.gov.hr/vijesti-4693/4693",
     "tip": "text/html",
@@ -169,7 +169,7 @@
    {
     "url": "https://mvep.gov.hr/ministarstvo/natjecaji/9625",
     "datoteka": "davatelji/mvep-gov-hr-ministarstvo-natjecaji-9625-e20483.txt",
-    "snimljeno": "2026-12-14T04:14:58+00:00",
+    "snimljeno": "2026-12-14T17:14:52+00:00",
     "status": 200,
     "konacni_url": "https://mvep.gov.hr/ministarstvo/natjecaji/9625",
     "tip": "text/html",
@@ -181,7 +181,7 @@
    {
     "url": "https://rrvz.hr/",
     "datoteka": "davatelji/rrvz-hr-8fb561.txt",
-    "snimljeno": "2026-12-14T04:15:01+00:00",
+    "snimljeno": "2026-12-14T17:14:56+00:00",
     "status": 200,
     "konacni_url": "https://rrvz.hr/",
     "tip": "text/html",
@@ -193,7 +193,7 @@
    {
     "url": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "datoteka": "davatelji/mingo-gov-hr-javni-pozivi-i-natjecaji-7371-javni-pozivi-i-natjecaji-ministarstva-otvoreni--68aa51.txt",
-    "snimljeno": "2026-12-14T04:15:05+00:00",
+    "snimljeno": "2026-12-14T17:14:59+00:00",
     "status": 200,
     "konacni_url": "https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "tip": "text/html",
@@ -205,7 +205,7 @@
    {
     "url": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "datoteka": "davatelji/mzozt-gov-hr-javni-pozivi-i-natjecaji-7371-javni-pozivi-i-natjecaji-ministarstva-otvoreni--6e101f.txt",
-    "snimljeno": "2026-12-14T04:15:10+00:00",
+    "snimljeno": "2026-12-14T17:15:04+00:00",
     "status": 200,
     "konacni_url": "https://mzozt.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390",
     "tip": "text/html",
@@ -215,29 +215,29 @@
    {
     "url": "https://mzozt.gov.hr/novosti-8/8",
     "datoteka": "davatelji/mzozt-gov-hr-novosti-8-8-a3273b.txt",
-    "snimljeno": "2026-12-14T04:15:14+00:00",
+    "snimljeno": "2026-12-14T17:15:09+00:00",
     "status": 200,
     "konacni_url": "https://mzozt.gov.hr/novosti-8/8",
     "tip": "text/html",
     "naslov": "Ministarstvo zaštite okoliša i zelene tranzicije Republike Hrvatske - Novosti",
-    "znakova": 5915
+    "znakova": 6126
    }
   ],
   "mrosp": [
    {
     "url": "https://mrosp.gov.hr/",
     "datoteka": "davatelji/mrosp-gov-hr-d5d0ff.txt",
-    "snimljeno": "2026-12-14T04:15:17+00:00",
+    "snimljeno": "2026-12-14T17:15:11+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/",
     "tip": "text/html",
     "naslov": "Ministarstvo rada, mirovinskog sustava, obitelji i socijalne politike - Naslovna",
-    "znakova": 2983
+    "znakova": 2998
    },
    {
     "url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/udruge-u-sustavu-socijalne-skrbi-natjecaji-pozivi-i-obrasci/11791",
     "datoteka": "davatelji/mrosp-gov-hr-pristup-informacijama-16-natjecaji-pozivi-i-zaposljavanje-udruge-u-sustavu-so-c46f8b.txt",
-    "snimljeno": "2026-12-14T04:15:20+00:00",
+    "snimljeno": "2026-12-14T17:15:15+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/udruge-u-sustavu-socijalne-skrbi-natjecaji-pozivi-i-obrasci/11791",
     "tip": "text/html",
@@ -247,7 +247,7 @@
    {
     "url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/ostali-natjecaji-i-pozivi/13690",
     "datoteka": "davatelji/mrosp-gov-hr-pristup-informacijama-16-natjecaji-pozivi-i-zaposljavanje-ostali-natjecaji-i--83fa49.txt",
-    "snimljeno": "2026-12-14T04:15:23+00:00",
+    "snimljeno": "2026-12-14T17:15:17+00:00",
     "status": 200,
     "konacni_url": "https://mrosp.gov.hr/pristup-informacijama-16/natjecaji-pozivi-i-zaposljavanje/ostali-natjecaji-i-pozivi/13690",
     "tip": "text/html",
@@ -259,7 +259,7 @@
    {
     "url": "https://razvoj.gov.hr/",
     "datoteka": "davatelji/razvoj-gov-hr-ed0a1f.txt",
-    "snimljeno": "2026-12-14T04:15:25+00:00",
+    "snimljeno": "2026-12-14T17:15:20+00:00",
     "status": 200,
     "konacni_url": "https://razvoj.gov.hr/",
     "tip": "text/html",
@@ -269,7 +269,7 @@
    {
     "url": "https://razvoj.gov.hr/vijesti/8",
     "datoteka": "davatelji/razvoj-gov-hr-vijesti-8-59d1e0.txt",
-    "snimljeno": "2026-12-14T04:15:28+00:00",
+    "snimljeno": "2026-12-14T17:15:23+00:00",
     "status": 200,
     "konacni_url": "https://razvoj.gov.hr/vijesti/8",
     "tip": "text/html",
@@ -281,7 +281,7 @@
    {
     "url": "https://www.ampeu.hr/natjecaji",
     "datoteka": "davatelji/www-ampeu-hr-natjecaji-cca685.txt",
-    "snimljeno": "2026-12-14T04:15:31+00:00",
+    "snimljeno": "2026-12-14T17:15:26+00:00",
     "status": 200,
     "konacni_url": "https://www.ampeu.hr/natjecaji",
     "tip": "text/html",
@@ -291,19 +291,19 @@
    {
     "url": "https://www.ampeu.hr/novosti",
     "datoteka": "davatelji/www-ampeu-hr-novosti-65041f.txt",
-    "snimljeno": "2026-12-14T04:15:35+00:00",
+    "snimljeno": "2026-12-14T17:15:30+00:00",
     "status": 200,
     "konacni_url": "https://www.ampeu.hr/novosti",
     "tip": "text/html",
     "naslov": "Novosti - Agencija za mobilnost i programe Europske Unije",
-    "znakova": 8103
+    "znakova": 8097
    }
   ],
   "udruge": [
    {
     "url": "https://udruge.gov.hr/natjecaji-5503/5503",
     "datoteka": "davatelji/udruge-gov-hr-natjecaji-5503-5503-5a883a.txt",
-    "snimljeno": "2026-12-14T04:15:38+00:00",
+    "snimljeno": "2026-12-14T17:15:34+00:00",
     "status": 200,
     "konacni_url": "https://udruge.gov.hr/natjecaji-5503/5503",
     "tip": "text/html",
@@ -315,7 +315,7 @@
    {
     "url": "https://min-kulture.gov.hr/natjecaji-16274/javni-pozivi-404/404",
     "datoteka": "davatelji/min-kulture-gov-hr-natjecaji-16274-javni-pozivi-404-404-6f5599.txt",
-    "snimljeno": "2026-12-14T04:15:41+00:00",
+    "snimljeno": "2026-12-14T17:15:37+00:00",
     "status": 200,
     "konacni_url": "https://min-kulture.gov.hr/natjecaji-16274/javni-pozivi-404/404",
     "tip": "text/html",
@@ -327,7 +327,7 @@
    {
     "url": "https://www.asoo.hr/",
     "datoteka": "davatelji/www-asoo-hr-c8fe30.txt",
-    "snimljeno": "2026-12-14T04:15:44+00:00",
+    "snimljeno": "2026-12-14T17:15:40+00:00",
     "status": 200,
     "konacni_url": "https://www.asoo.hr/",
     "tip": "text/html",
@@ -339,7 +339,7 @@
    {
     "url": "https://aem.hr/",
     "datoteka": "davatelji/aem-hr-75ab87.txt",
-    "snimljeno": "2026-12-14T04:15:50+00:00",
+    "snimljeno": "2026-12-14T17:15:46+00:00",
     "status": 200,
     "konacni_url": "https://aem.hr/",
     "tip": "text/html",
@@ -351,7 +351,7 @@
    {
     "url": "https://hamagbicro.hr/otvoreni-natjecaji/",
     "datoteka": "davatelji/hamagbicro-hr-otvoreni-natjecaji-5d72ac.txt",
-    "snimljeno": "2026-12-14T04:15:53+00:00",
+    "snimljeno": "2026-12-14T17:15:49+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/otvoreni-natjecaji/",
     "tip": "text/html",
@@ -361,7 +361,7 @@
    {
     "url": "https://hamagbicro.hr/vijesti-i-najave/",
     "datoteka": "davatelji/hamagbicro-hr-vijesti-i-najave-4735de.txt",
-    "snimljeno": "2026-12-14T04:15:56+00:00",
+    "snimljeno": "2026-12-14T17:15:53+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/vijesti-i-najave/",
     "tip": "text/html",
@@ -371,7 +371,7 @@
    {
     "url": "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/",
     "datoteka": "davatelji/hamagbicro-hr-bespovratne-potpore-eureka-poticaj-cadd40.txt",
-    "snimljeno": "2026-12-14T04:15:59+00:00",
+    "snimljeno": "2026-12-14T17:15:55+00:00",
     "status": 200,
     "konacni_url": "https://hamagbicro.hr/bespovratne-potpore/eureka-poticaj/",
     "tip": "text/html",
@@ -383,7 +383,7 @@
    {
     "url": "https://www.dalmacija.hr/natjecaji/aktualni-natjecaji",
     "datoteka": "davatelji/www-dalmacija-hr-natjecaji-aktualni-natjecaji-f6f7ab.txt",
-    "snimljeno": "2026-12-14T04:16:01+00:00",
+    "snimljeno": "2026-12-14T17:15:58+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji",
     "tip": "text/html",
@@ -393,7 +393,7 @@
    {
     "url": "https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati",
     "datoteka": "davatelji/www-dalmacija-hr-natjecaji-obavijesti-i-rezultati-747353.txt",
-    "snimljeno": "2026-12-14T04:16:06+00:00",
+    "snimljeno": "2026-12-14T17:16:03+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmacija.hr/natjecaji/obavijesti-i-rezultati",
     "tip": "text/html",
@@ -405,7 +405,7 @@
    {
     "url": "https://sport-sdz.hr/",
     "datoteka": "davatelji/sport-sdz-hr-b4ba0f.txt",
-    "snimljeno": "2026-12-14T04:16:10+00:00",
+    "snimljeno": "2026-12-14T17:16:07+00:00",
     "status": 200,
     "konacni_url": "https://sport-sdz.hr/",
     "tip": "text/html",
@@ -415,7 +415,7 @@
    {
     "url": "https://sport-sdz.hr/natjecaji/",
     "datoteka": "davatelji/sport-sdz-hr-natjecaji-be4176.txt",
-    "snimljeno": "2026-12-14T04:16:15+00:00",
+    "snimljeno": "2026-12-14T17:16:13+00:00",
     "status": 200,
     "konacni_url": "https://sport-sdz.hr/natjecaji/",
     "tip": "text/html",
@@ -427,7 +427,7 @@
    {
     "url": "https://www.dalmatia.hr/",
     "datoteka": "davatelji/www-dalmatia-hr-49556c.txt",
-    "snimljeno": "2026-12-14T04:16:18+00:00",
+    "snimljeno": "2026-12-14T17:16:18+00:00",
     "status": 200,
     "konacni_url": "https://www.dalmatia.hr/",
     "tip": "text/html",
@@ -439,7 +439,7 @@
    {
     "url": "https://split.hr/natjecaji-i-oglasi",
     "datoteka": "davatelji/split-hr-natjecaji-i-oglasi-af6a5c.txt",
-    "snimljeno": "2026-12-14T04:16:22+00:00",
+    "snimljeno": "2026-12-14T17:16:21+00:00",
     "status": 200,
     "konacni_url": "https://split.hr/natjecaji-i-oglasi",
     "tip": "text/html",
@@ -451,19 +451,19 @@
    {
     "url": "https://visitsplit.com/hr/3522/natjecaji-i-odluke",
     "datoteka": "davatelji/visitsplit-com-hr-3522-natjecaji-i-odluke-3207d9.txt",
-    "snimljeno": "2026-12-14T04:16:26+00:00",
+    "snimljeno": "2026-12-14T17:16:25+00:00",
     "status": 200,
     "konacni_url": "https://visitsplit.com/hr/3522/natjecaji-i-odluke",
     "tip": "text/html",
     "naslov": "Turistička zajednica grada Splita - Natječaji i odluke",
-    "znakova": 3488
+    "znakova": 3512
    }
   ],
   "sdz-kastela": [
    {
     "url": "https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/",
     "datoteka": "davatelji/kastela-hr-javni-pozivi-natjecaji-i-oglasi-b8aaac.txt",
-    "snimljeno": "2026-12-14T04:16:29+00:00",
+    "snimljeno": "2026-12-14T17:16:29+00:00",
     "status": 200,
     "konacni_url": "https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/",
     "tip": "text/html",
@@ -475,7 +475,7 @@
    {
     "url": "https://www.solin.hr/natjecaji/",
     "datoteka": "davatelji/www-solin-hr-natjecaji-1cbcd6.txt",
-    "snimljeno": "2026-12-14T04:16:53+00:00",
+    "snimljeno": "2026-12-14T17:16:33+00:00",
     "status": 200,
     "konacni_url": "https://www.solin.hr/natjecaji/",
     "tip": "text/html",
@@ -487,7 +487,7 @@
    {
     "url": "https://trogir.hr/natjecaji/",
     "datoteka": "davatelji/trogir-hr-natjecaji-c45ffa.txt",
-    "snimljeno": "2026-12-14T04:16:58+00:00",
+    "snimljeno": "2026-12-14T17:16:40+00:00",
     "status": 200,
     "konacni_url": "https://trogir.hr/natjecaji/",
     "tip": "text/html",
@@ -499,31 +499,31 @@
    {
     "url": "https://www.sinj.hr/natjecaji-i-javni-pozivi/",
     "datoteka": "davatelji/www-sinj-hr-natjecaji-i-javni-pozivi-743c5c.txt",
-    "snimljeno": "2026-12-14T04:17:16+00:00",
+    "snimljeno": "2026-12-14T17:16:59+00:00",
     "status": 200,
     "konacni_url": "https://www.sinj.hr/natjecaji-i-javni-pozivi/",
     "tip": "text/html",
     "naslov": "Natječaji i javni pozivi - Grad Sinj",
-    "znakova": 4571
+    "znakova": 4603
    }
   ],
   "sdz-makarska": [
    {
     "url": "https://makarska.hr/natjecaji-i-javni-pozivi",
     "datoteka": "davatelji/makarska-hr-natjecaji-i-javni-pozivi-874fd1.txt",
-    "snimljeno": "2026-12-14T04:17:22+00:00",
+    "snimljeno": "2026-12-14T17:17:04+00:00",
     "status": 200,
     "konacni_url": "https://makarska.hr/natjecaji-i-javni-pozivi",
     "tip": "text/html",
     "naslov": "Natječaji i javni pozivi | Grad Makarska",
-    "znakova": 6767
+    "znakova": 6765
    }
   ],
   "sdz-omis": [
    {
     "url": "https://omis.hr/gradska-uprava/natjecaji-lista/",
     "datoteka": "davatelji/omis-hr-gradska-uprava-natjecaji-lista-810e92.txt",
-    "snimljeno": "2026-12-14T04:17:25+00:00",
+    "snimljeno": "2026-12-14T17:17:08+00:00",
     "status": 200,
     "konacni_url": "https://omis.hr/gradska-uprava/natjecaji-lista/",
     "tip": "text/html",
@@ -535,7 +535,7 @@
    {
     "url": "https://imotski.hr/natjecaji/",
     "datoteka": "davatelji/imotski-hr-natjecaji-6ecc78.txt",
-    "snimljeno": "2026-12-14T04:17:28+00:00",
+    "snimljeno": "2026-12-14T17:17:11+00:00",
     "status": 200,
     "konacni_url": "https://imotski.hr/natjecaji/",
     "tip": "text/html",
@@ -547,7 +547,7 @@
    {
     "url": "https://trilj.hr/javni-natjecaji/",
     "datoteka": "davatelji/trilj-hr-javni-natjecaji-c2be0a.txt",
-    "snimljeno": "2026-12-14T04:17:32+00:00",
+    "snimljeno": "2026-12-14T17:17:15+00:00",
     "status": 200,
     "konacni_url": "https://trilj.hr/javni-natjecaji/",
     "tip": "text/html",
@@ -559,7 +559,7 @@
    {
     "url": "https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji",
     "datoteka": "davatelji/www-vrgorac-hr-novosti-i-obavijesti-54daa9.txt",
-    "snimljeno": "2026-12-14T04:17:36+00:00",
+    "snimljeno": "2026-12-14T17:17:19+00:00",
     "status": 200,
     "konacni_url": "https://www.vrgorac.hr/novosti-i-obavijesti?filter=javni-natjecaji",
     "tip": "text/html",
@@ -571,7 +571,7 @@
    {
     "url": "https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/",
     "datoteka": "davatelji/www-gradsupetar-hr-objave-javni-pozivi-i-natjecaji-pozivi-83c950.txt",
-    "snimljeno": "2026-12-14T04:17:39+00:00",
+    "snimljeno": "2026-12-14T17:17:23+00:00",
     "status": 200,
     "konacni_url": "https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/",
     "tip": "text/html",
@@ -583,7 +583,7 @@
    {
     "url": "http://www.hvar.hr/",
     "datoteka": "davatelji/www-hvar-hr-8c2ef0.txt",
-    "snimljeno": "2026-12-14T04:17:44+00:00",
+    "snimljeno": "2026-12-14T17:17:28+00:00",
     "greska": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
    }
   ],
@@ -591,7 +591,7 @@
    {
     "url": "https://www.podstrana.hr/category/oglasi-i-javni-pozivi/",
     "datoteka": "davatelji/www-podstrana-hr-category-oglasi-i-javni-pozivi-a6cb1e.txt",
-    "snimljeno": "2026-12-14T04:18:09+00:00",
+    "snimljeno": "2026-12-14T17:17:53+00:00",
     "status": 200,
     "konacni_url": "https://www.podstrana.hr/category/oglasi-i-javni-pozivi/",
     "tip": "text/html",
@@ -601,7 +601,7 @@
    {
     "url": "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/",
     "datoteka": "davatelji/www-podstrana-hr-category-natjecaji-raspisani-od-strane-opcine-podstrana-a67e9e.txt",
-    "snimljeno": "2026-12-14T04:18:14+00:00",
+    "snimljeno": "2026-12-14T17:17:58+00:00",
     "status": 200,
     "konacni_url": "https://www.podstrana.hr/category/natjecaji-raspisani-od-strane-opcine-podstrana/",
     "tip": "text/html",
@@ -613,19 +613,19 @@
    {
     "url": "https://www.klis.hr/natjecaji/",
     "datoteka": "davatelji/www-klis-hr-natjecaji-b518c9.txt",
-    "snimljeno": "2026-12-14T04:18:18+00:00",
+    "snimljeno": "2026-12-14T17:18:02+00:00",
     "status": 200,
     "konacni_url": "https://www.klis.hr/natjecaji/",
     "tip": "text/html",
     "naslov": "Natječaji | Općina KLIS",
-    "znakova": 20258
+    "znakova": 20327
    }
   ],
   "sdz-dugi-rat": [
    {
     "url": "https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/",
     "datoteka": "davatelji/dugirat-hr-kategorija-natjecaji-i-javni-pozivi-682c83.txt",
-    "snimljeno": "2026-12-14T04:18:21+00:00",
+    "snimljeno": "2026-12-14T17:18:05+00:00",
     "status": 200,
     "konacni_url": "https://dugirat.hr/kategorija/natjecaji-i-javni-pozivi/",
     "tip": "text/html",
@@ -637,7 +637,7 @@
    {
     "url": "https://dugopolje.hr/novosti_categories/natjecaj/",
     "datoteka": "davatelji/dugopolje-hr-novosti-categories-natjecaj-8ea4f8.txt",
-    "snimljeno": "2026-12-14T04:18:24+00:00",
+    "snimljeno": "2026-12-14T17:18:09+00:00",
     "status": 200,
     "konacni_url": "https://dugopolje.hr/novosti_categories/natjecaj/",
     "tip": "text/html",
@@ -647,7 +647,7 @@
    {
     "url": "https://dugopolje.hr/obavijesti/",
     "datoteka": "davatelji/dugopolje-hr-obavijesti-8448ff.txt",
-    "snimljeno": "2026-12-14T04:18:29+00:00",
+    "snimljeno": "2026-12-14T17:18:14+00:00",
     "status": 200,
     "konacni_url": "https://dugopolje.hr/obavijesti/",
     "tip": "text/html",
@@ -659,7 +659,7 @@
    {
     "url": "https://www.opcinaseget.hr/",
     "datoteka": "davatelji/www-opcinaseget-hr-5a2a41.txt",
-    "snimljeno": "2026-12-14T04:18:32+00:00",
+    "snimljeno": "2026-12-14T17:18:18+00:00",
     "status": 200,
     "konacni_url": "https://www.opcinaseget.hr/",
     "tip": "text/html",
@@ -671,16 +671,256 @@
    {
     "url": "https://www.marina.hr/",
     "datoteka": "davatelji/www-marina-hr-3d4c8b.txt",
-    "snimljeno": "2026-12-14T04:18:36+00:00",
+    "snimljeno": "2026-12-14T17:18:22+00:00",
     "status": 200,
     "konacni_url": "https://www.marina.hr/",
     "tip": "text/html",
     "naslov": "Početna stranica - Općina Marina",
-    "znakova": 10240
+    "znakova": 10136
    }
   ]
  },
- "nove_podstranice": [],
+ "nove_podstranice": [
+  {
+   "url": "https://eufondovi.gov.hr/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/",
+   "datoteka": "davatelji/novo/eufondovi-gov-hr-odrzana-pocetna-konferenciji-programa-zelena-tranzicija-eb1866.txt",
+   "snimljeno": "2026-12-14T17:18:27+00:00",
+   "status": 200,
+   "konacni_url": "https://eufondovi.gov.hr/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/",
+   "tip": "text/html",
+   "naslov": "Održana početna konferenciji programa „Zelena tranzicija“ – EU fondovi Hrvatska",
+   "znakova": 8375,
+   "izvor": "eufondovi",
+   "tekst_poveznice": "Održana početna konferenciji programa „Zelena tranzicija“"
+  },
+  {
+   "url": "https://esf.hr/esfplus/objavljena-najcesca-pitanja-i-odgovori-o-programu-zazeli/",
+   "datoteka": "davatelji/novo/esf-hr-esfplus-objavljena-najcesca-pitanja-i-odgovori-o-programu-zazeli-b3310a.txt",
+   "snimljeno": "2026-12-14T17:18:31+00:00",
+   "status": 200,
+   "konacni_url": "https://esf.hr/esfplus/objavljena-najcesca-pitanja-i-odgovori-o-programu-zazeli/",
+   "tip": "text/html",
+   "naslov": "Objavljena najčešća pitanja i odgovori o Programu Zaželi - Europski socijalni fond",
+   "znakova": 9718,
+   "izvor": "esf",
+   "tekst_poveznice": "Objavljena najčešća pitanja i odgovori o Programu Zaželi"
+  },
+  {
+   "url": "https://esf.hr/esfplus/najava-online-informativne-radionice-u-okviru-poziva-program-zazeli-pruzanje-usluge-potpore-i-podrske/",
+   "datoteka": "davatelji/novo/esf-hr-esfplus-najava-online-informativne-radionice-u-okviru-poziva-program-zazeli-pruzanj-732fd8.txt",
+   "snimljeno": "2026-12-14T17:18:35+00:00",
+   "status": 200,
+   "konacni_url": "https://esf.hr/esfplus/najava-online-informativne-radionice-u-okviru-poziva-program-zazeli-pruzanje-usluge-potpore-i-podrske/",
+   "tip": "text/html",
+   "naslov": "Najava online informativne radionice u okviru Poziva „Program Zaželi – pružanje usluge potpore i podrške“ - Europski socijalni fond",
+   "znakova": 11098,
+   "izvor": "esf",
+   "tekst_poveznice": "Najava online informativne radionice u okviru Poziva „Program Zaželi – pružanje usluge potpore i podrške“"
+  },
+  {
+   "url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-iskaz-interesa-za-individualne-konzultantske-usluge-u-funkciji-administrativnog-suradnika-za-ugovaranje/8240",
+   "datoteka": "davatelji/novo/mzom-gov-hr-istaknute-teme-natjecaji-196-poziv-na-iskaz-interesa-za-individualne-konzultan-03840e.txt",
+   "snimljeno": "2026-12-14T17:18:39+00:00",
+   "status": 200,
+   "konacni_url": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-iskaz-interesa-za-individualne-konzultantske-usluge-u-funkciji-administrativnog-suradnika-za-ugovaranje/8240",
+   "tip": "text/html",
+   "naslov": "Ministarstvo znanosti, obrazovanja i mladih - Poziv na iskaz interesa za individualne konzultantske usluge u funkciji Administrativnog suradnika za ugovaranje",
+   "znakova": 3642,
+   "izvor": "mzom",
+   "tekst_poveznice": "Poziv na iskaz interesa za individualne konzultantske usluge u funkciji Administrativnog suradnika za ugovaranje"
+  },
+  {
+   "url": "https://hrvatiizvanrh.gov.hr/vijesti/potpisan-sporazum-izmedju-sredisnjeg-drzavnog-ureda-za-hrvate-izvan-republike-hrvatske-i-hina-e/6589",
+   "datoteka": "davatelji/novo/hrvatiizvanrh-gov-hr-vijesti-potpisan-sporazum-izmedju-sredisnjeg-drzavnog-ureda-za-hrvate-b59736.txt",
+   "snimljeno": "2026-12-14T17:18:42+00:00",
+   "status": 200,
+   "konacni_url": "https://hrvatiizvanrh.gov.hr/vijesti/potpisan-sporazum-izmedju-sredisnjeg-drzavnog-ureda-za-hrvate-izvan-republike-hrvatske-i-hina-e/6589",
+   "tip": "text/html",
+   "naslov": "Središnji državni ured za Hrvate izvan Republike Hrvatske - Potpisan Sporazum između Središnjeg državnog ureda za Hrvate izvan Republike Hrvatske i Hina-e",
+   "znakova": 6019,
+   "izvor": "hrvatiizvanrh",
+   "tekst_poveznice": "Potpisan Sporazum između Središnjeg državnog ureda za Hrvate izvan Republike Hrvatske i Hina-e"
+  },
+  {
+   "url": "https://mzozt.gov.hr/novosti-8/ministarstvo-zastite-okolisa-i-zelene-tranzicije-predstavilo-nova-pravila-za-oporabu-otpada-povratnu-ambalazu-i-kvalitetu-goriva/10963",
+   "datoteka": "davatelji/novo/mzozt-gov-hr-novosti-8-ministarstvo-zastite-okolisa-i-zelene-tranzicije-predstavilo-nova-p-98c1e8.txt",
+   "snimljeno": "2026-12-14T17:18:45+00:00",
+   "status": 200,
+   "konacni_url": "https://mzozt.gov.hr/novosti-8/ministarstvo-zastite-okolisa-i-zelene-tranzicije-predstavilo-nova-pravila-za-oporabu-otpada-povratnu-ambalazu-i-kvalitetu-goriva/10963",
+   "tip": "text/html",
+   "naslov": "Ministarstvo zaštite okoliša i zelene tranzicije Republike Hrvatske - Ministarstvo zaštite okoliša i zelene tranzicije predstavilo nova pravila za oporabu otpada, povratnu ambalažu i kvalitetu goriva",
+   "znakova": 5335,
+   "izvor": "mzozt",
+   "tekst_poveznice": "Ministarstvo zaštite okoliša i zelene tranzicije predstavilo nova pravila za oporabu otpada, povratnu ambalažu i kvalitetu goriva"
+  },
+  {
+   "url": "https://mrosp.gov.hr/vijesti/urucena-33-ugovora-za-razvoj-inkluzivnih-usluga-u-ustanovama-u-kulturi-vrijedna-3-8-milijuna-eura/14228",
+   "datoteka": "davatelji/novo/mrosp-gov-hr-vijesti-urucena-33-ugovora-za-razvoj-inkluzivnih-usluga-u-ustanovama-u-kultur-373baa.txt",
+   "snimljeno": "2026-12-14T17:18:47+00:00",
+   "status": 200,
+   "konacni_url": "https://mrosp.gov.hr/vijesti/urucena-33-ugovora-za-razvoj-inkluzivnih-usluga-u-ustanovama-u-kulturi-vrijedna-3-8-milijuna-eura/14228",
+   "tip": "text/html",
+   "naslov": "Ministarstvo rada, mirovinskog sustava, obitelji i socijalne politike - Uručena 33 ugovora za razvoj inkluzivnih usluga u ustanovama u kulturi, vrijedna 3,8 milijuna eura",
+   "znakova": 3551,
+   "izvor": "mrosp",
+   "tekst_poveznice": "Uručena 33 ugovora za razvoj inkluzivnih usluga u ustanovama u kulturi, vrijedna 3,8 milijuna eura 14.12.2026."
+  },
+  {
+   "url": "https://mrosp.gov.hr/vijesti/ministar-ruzic-prevencija-nema-alternative-cilj-nam-je-nasilje-prepoznati-i-sprijeciti-prije-nego-sto-preraste-u-tragediju/14227",
+   "datoteka": "davatelji/novo/mrosp-gov-hr-vijesti-ministar-ruzic-prevencija-nema-alternative-cilj-nam-je-nasilje-prepoz-ed59db.txt",
+   "snimljeno": "2026-12-14T17:18:50+00:00",
+   "status": 200,
+   "konacni_url": "https://mrosp.gov.hr/vijesti/ministar-ruzic-prevencija-nema-alternative-cilj-nam-je-nasilje-prepoznati-i-sprijeciti-prije-nego-sto-preraste-u-tragediju/14227",
+   "tip": "text/html",
+   "naslov": "Ministarstvo rada, mirovinskog sustava, obitelji i socijalne politike - Ministar Ružić: „Prevencija nema alternative – cilj nam je nasilje prepoznati i spriječiti prije nego što preraste u tragediju“",
+   "znakova": 3816,
+   "izvor": "mrosp",
+   "tekst_poveznice": "Ministar Ružić: „Prevencija nema alternative – cilj nam je nasilje prepoznati i spriječiti prije nego što preraste u tragediju“ 14.12.2026."
+  },
+  {
+   "url": "https://www.ampeu.hr/novosti/istrazivanje-o-zelenom-prioritetu-u-programu-erasmus-podijelite-svoje-iskustvo",
+   "datoteka": "davatelji/novo/www-ampeu-hr-novosti-istrazivanje-o-zelenom-prioritetu-u-programu-erasmus-podijelite-svoje-2d9811.txt",
+   "snimljeno": "2026-12-14T17:18:53+00:00",
+   "status": 200,
+   "konacni_url": "https://www.ampeu.hr/novosti/istrazivanje-o-zelenom-prioritetu-u-programu-erasmus-podijelite-svoje-iskustvo",
+   "tip": "text/html",
+   "naslov": "Istraživanje o zelenom prioritetu u programu Erasmus+: Podijelite svoje iskustvo | AMPEU - Novost",
+   "znakova": 6608,
+   "izvor": "ampeu",
+   "tekst_poveznice": "Erasmus+ 14.12.2026. Istraživanje o zelenom prioritetu u programu Erasmus+: Podijelite svoje iskustvo"
+  },
+  {
+   "url": "https://visitsplit.com/hr/8386/ciklus-bozicnih-koncerata-sveucilisnog-pjevackog-zbora-silvije-bombardelli-mir-se-svitu-navista",
+   "datoteka": "davatelji/novo/visitsplit-com-hr-8386-ciklus-bozicnih-koncerata-sveucilisnog-pjevackog-zbora-silvije-bomb-307e5f.txt",
+   "snimljeno": "2026-12-14T17:18:56+00:00",
+   "status": 200,
+   "konacni_url": "https://visitsplit.com/hr/8386/ciklus-bozicnih-koncerata-sveucilisnog-pjevackog-zbora-silvije-bombardelli-mir-se-svitu-navista",
+   "tip": "text/html",
+   "naslov": "Turistička zajednica grada Splita - Ciklus božičnih koncerata sveučilišnog pjevačkog zbora \"Silvije Bombardelli\": \"Mir se svitu navišta\"",
+   "znakova": 5018,
+   "izvor": "sdz-tz-split",
+   "tekst_poveznice": "Ciklus božičnih koncerata sveučilišnog pjevačkog zbora \"Silvije Bombardelli\": \"Mir se svitu navišta\""
+  },
+  {
+   "url": "https://visitsplit.com/hr/8205/hrvatski-dom-split-koncertni-program-za-sijecanj-2027",
+   "datoteka": "davatelji/novo/visitsplit-com-hr-8205-hrvatski-dom-split-koncertni-program-za-sijecanj-2027-bfa037.txt",
+   "snimljeno": "2026-12-14T17:18:59+00:00",
+   "status": 200,
+   "konacni_url": "https://visitsplit.com/hr/8205/hrvatski-dom-split-koncertni-program-za-sijecanj-2027",
+   "tip": "text/html",
+   "naslov": "Turistička zajednica grada Splita - HRVATSKI DOM SPLIT: koncertni program za siječanj 2027",
+   "znakova": 4912,
+   "izvor": "sdz-tz-split",
+   "tekst_poveznice": "HRVATSKI DOM SPLIT: koncertni program za siječanj 2027"
+  },
+  {
+   "url": "https://visitsplit.com/hr/8343/porat-club-split-koncerti-u-sijecnju-2027",
+   "datoteka": "davatelji/novo/visitsplit-com-hr-8343-porat-club-split-koncerti-u-sijecnju-2027-13087d.txt",
+   "snimljeno": "2026-12-14T17:19:02+00:00",
+   "status": 200,
+   "konacni_url": "https://visitsplit.com/hr/8343/porat-club-split-koncerti-u-sijecnju-2027",
+   "tip": "text/html",
+   "naslov": "Turistička zajednica grada Splita - PORAT CLUB SPLIT - koncerti u siječnju 2027",
+   "znakova": 5344,
+   "izvor": "sdz-tz-split",
+   "tekst_poveznice": "PORAT CLUB SPLIT - koncerti u siječnju 2027"
+  },
+  {
+   "url": "https://visitsplit.com/hr/8294/candelight-koncerti-u-splitu-january-2027",
+   "datoteka": "davatelji/novo/visitsplit-com-hr-8294-candelight-koncerti-u-splitu-january-2027-a1ec52.txt",
+   "snimljeno": "2026-12-14T17:19:05+00:00",
+   "status": 200,
+   "konacni_url": "https://visitsplit.com/hr/8294/candelight-koncerti-u-splitu-january-2027",
+   "tip": "text/html",
+   "naslov": "Turistička zajednica grada Splita - CANDELIGHT KONCERTI U SPLITU - January 2027",
+   "znakova": 4820,
+   "izvor": "sdz-tz-split",
+   "tekst_poveznice": "CANDELIGHT KONCERTI U SPLITU - January 2027"
+  },
+  {
+   "url": "https://visitsplit.com/hr/8389/zimski-festival-klasike-2027",
+   "datoteka": "davatelji/novo/visitsplit-com-hr-8389-zimski-festival-klasike-2027-521d5a.txt",
+   "snimljeno": "2026-12-14T17:19:07+00:00",
+   "status": 200,
+   "konacni_url": "https://visitsplit.com/hr/8389/zimski-festival-klasike-2027",
+   "tip": "text/html",
+   "naslov": "Turistička zajednica grada Splita - ZIMSKI FESTIVAL KLASIKE 2027.",
+   "znakova": 4915,
+   "izvor": "sdz-tz-split",
+   "tekst_poveznice": "ZIMSKI FESTIVAL KLASIKE 2027."
+  },
+  {
+   "url": "https://visitsplit.com/hr/8167/split-international-music-competition-natjecanja-2026-i-2027",
+   "datoteka": "davatelji/novo/visitsplit-com-hr-8167-split-international-music-competition-natjecanja-2026-i-2027-1ddc8a.txt",
+   "snimljeno": "2026-12-14T17:19:11+00:00",
+   "status": 200,
+   "konacni_url": "https://visitsplit.com/hr/8167/split-international-music-competition-natjecanja-2026-i-2027",
+   "tip": "text/html",
+   "naslov": "Turistička zajednica grada Splita - SPLIT INTERNATIONAL MUSIC COMPETITION – NATJECANJA 2026. I 2027.",
+   "znakova": 5563,
+   "izvor": "sdz-tz-split",
+   "tekst_poveznice": "SPLIT INTERNATIONAL MUSIC COMPETITION – NATJECANJA 2026. I 2027."
+  },
+  {
+   "url": "https://www.sinj.hr/sutra-pocinje-podjela-bozicnica-donosimo-sve-informacije-o-iznosima-mjestima-isplate-i-potrebnoj-dokumentaciji/",
+   "datoteka": "davatelji/novo/www-sinj-hr-sutra-pocinje-podjela-bozicnica-donosimo-sve-informacije-o-iznosima-mjestima-i-664716.txt",
+   "snimljeno": "2026-12-14T17:19:13+00:00",
+   "status": 200,
+   "konacni_url": "https://www.sinj.hr/sutra-pocinje-podjela-bozicnica-donosimo-sve-informacije-o-iznosima-mjestima-isplate-i-potrebnoj-dokumentaciji/",
+   "tip": "text/html",
+   "naslov": "Sutra počinje podjela božićnica – donosimo sve informacije o iznosima, mjestima isplate i potrebnoj dokumentaciji - Grad Sinj",
+   "znakova": 6368,
+   "izvor": "sdz-sinj",
+   "tekst_poveznice": "0Sutra počinje podjela božićnica – donosimo sve informacije o iznosima, mjestima isplate i potrebnoj dokumentaciji14. prosinca 2026."
+  },
+  {
+   "url": "https://www.sinj.hr/javni-poziv-suvlasnicima-zgrada-na-podrucju-grada-sinja-koje-nemaju-osigurano-upravljanje-zgradom/",
+   "datoteka": "davatelji/novo/www-sinj-hr-javni-poziv-suvlasnicima-zgrada-na-podrucju-grada-sinja-koje-nemaju-osigurano--c3af43.txt",
+   "snimljeno": "2026-12-14T17:19:18+00:00",
+   "status": 200,
+   "konacni_url": "https://www.sinj.hr/javni-poziv-suvlasnicima-zgrada-na-podrucju-grada-sinja-koje-nemaju-osigurano-upravljanje-zgradom/",
+   "tip": "text/html",
+   "naslov": "Javni poziv suvlasnicima zgrada na području Grada Sinja koje nemaju osigurano upravljanje zgradom - Grad Sinj",
+   "znakova": 6436,
+   "izvor": "sdz-sinj",
+   "tekst_poveznice": "0Javni poziv suvlasnicima zgrada na području Grada Sinja koje nemaju osigurano upravljanje zgradom14. prosinca 2026."
+  },
+  {
+   "url": "https://www.sinj.hr/sutra-pocinje-podjela-bozicnih-poklon-paketa-grada-sinja-korisnicima-zajamcene-minimalne-naknade/",
+   "datoteka": "davatelji/novo/www-sinj-hr-sutra-pocinje-podjela-bozicnih-poklon-paketa-grada-sinja-korisnicima-zajamcene-7c572a.txt",
+   "snimljeno": "2026-12-14T17:19:23+00:00",
+   "status": 200,
+   "konacni_url": "https://www.sinj.hr/sutra-pocinje-podjela-bozicnih-poklon-paketa-grada-sinja-korisnicima-zajamcene-minimalne-naknade/",
+   "tip": "text/html",
+   "naslov": "Sutra počinje podjela božićnih poklon-paketa Grada Sinja korisnicima zajamčene minimalne naknade - Grad Sinj",
+   "znakova": 4936,
+   "izvor": "sdz-sinj",
+   "tekst_poveznice": "0Sutra počinje podjela božićnih poklon-paketa Grada Sinja korisnicima zajamčene minimalne naknade14. prosinca 2026."
+  },
+  {
+   "url": "https://www.klis.hr/wp-content/uploads/2026/12/poziv-prethodna-provjera-znanja-procelnik-financije.pdf",
+   "datoteka": "davatelji/novo/www-klis-hr-wp-content-uploads-2026-12-poziv-prethodna-provjera-znanja-procelnik-financije-2f6b24.txt",
+   "snimljeno": "2026-12-14T17:19:28+00:00",
+   "status": 200,
+   "konacni_url": "https://www.klis.hr/wp-content/uploads/2026/12/poziv-prethodna-provjera-znanja-procelnik-financije.pdf",
+   "tip": "application/pdf",
+   "greska": "nije HTML (application/pdf)",
+   "izvor": "sdz-klis",
+   "tekst_poveznice": "Poziv na prethodnu provjeru znanja i sposobnosti (pisano testiranje)"
+  },
+  {
+   "url": "https://www.marina.hr/natjecaj-za-dodjelu-stipendija-studentima-druge-trece-cetvrte-pete-i-seste-godine-za-akademsku-godinu-2026-2027/",
+   "datoteka": "davatelji/novo/www-marina-hr-natjecaj-za-dodjelu-stipendija-studentima-druge-trece-cetvrte-pete-i-seste-g-12337a.txt",
+   "snimljeno": "2026-12-14T17:19:30+00:00",
+   "status": 200,
+   "konacni_url": "https://www.marina.hr/natjecaj-za-dodjelu-stipendija-studentima-druge-trece-cetvrte-pete-i-seste-godine-za-akademsku-godinu-2026-2027/",
+   "tip": "text/html",
+   "naslov": "Natječaj za dodjelu stipendija studentima druge, treće, četvrte, pete i šeste godine za akademsku godinu 2026./2027. - Općina Marina",
+   "znakova": 3374,
+   "izvor": "sdz-marina",
+   "tekst_poveznice": "Natječaj za dodjelu stipendija studentima druge, treće, četvrte, pete i šeste godine za akademsku godinu 2026./2027. Pon, 14.12.2026 10:15 Natječaji, Novosti"
+  }
+ ],
  "nove_preskoceno_zbog_limita": 0,
  "prvo_pokretanje": false
 }

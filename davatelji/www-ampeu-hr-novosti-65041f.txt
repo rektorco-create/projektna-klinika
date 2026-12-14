@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/novosti
-Snimljeno: 2026-12-14T04:15:35+00:00
+Snimljeno: 2026-12-14T17:15:30+00:00
 Naslov: Novosti - Agencija za mobilnost i programe Europske Unije
 
 Novosti - Agencija za mobilnost i programe Europske Unije
@@ -121,10 +121,16 @@ A- manja slova
 font za disleksiju
 zadani font
 en
-Erasmus+26.11.2026.
-Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura
+Erasmus+14.12.2026.
+Privremena nedostupnost IT sustava za Erasmus+ i Europske snage solidarnosti
 DOZNAJ VIŠE
 Novosti
+Erasmus+
+26.11.2026.
+Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura
+Erasmus+
+14.12.2026.
+Istraživanje o zelenom prioritetu u programu Erasmus+: Podijelite svoje iskustvo
 Strukovno obrazovanje i osposobljavanje
 11.12.2026.
 Odluka o dodjeli Erasmus akreditacija u području strukovnog obrazovanja i osposobljavanja, rok 29. rujna 2026.
@@ -179,12 +185,6 @@ AMPEU na konferenciji o financiranju iz programa EU-a: Erasmus+, Europske snage 
 Europske snage solidarnosti
 26.11.2026.
 Otkrij iskustva volontiranja u inozemstvu uz TikTok profil @ja.volonter
-Obrazovanje odraslih
-25.11.2026.
-Projekti mobilnosti u obrazovanju odraslih: održana radionica u Zagrebu
-Erasmus+ sport
-25.11.2026.
-Europska komisija usvojila Komunikaciju o jačanju europskog modela sporta
 12345678
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
@@ -343,7 +343,9 @@ Pravo na prigovor i prijava nepravilnosti | https://www.ampeu.hr/o-nama/pristup-
 Izjava o pristupačnosti | https://www.ampeu.hr/o-nama/izjava-o-pristupacnosti
 Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
-DOZNAJ VIŠE | https://www.ampeu.hr/novosti/kroz-erasmus-i-europske-snage-solidarnosti-hrvatskoj-u-2027-na-raspolaganju-vise-od-56-milijuna-eura
+DOZNAJ VIŠE | https://www.ampeu.hr/novosti/privremena-nedostupnost-it-sustava-za-erasmus-i-europske-snage-solidarnosti
+Erasmus+ 26.11.2026. Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura | https://www.ampeu.hr/novosti/kroz-erasmus-i-europske-snage-solidarnosti-hrvatskoj-u-2027-na-raspolaganju-vise-od-56-milijuna-eura
+Erasmus+ 14.12.2026. Istraživanje o zelenom prioritetu u programu Erasmus+: Podijelite svoje iskustvo | https://www.ampeu.hr/novosti/istrazivanje-o-zelenom-prioritetu-u-programu-erasmus-podijelite-svoje-iskustvo
 Strukovno obrazovanje i osposobljavanje 11.12.2026. Odluka o dodjeli Erasmus akreditacija u području strukovnog obrazovanja i osposobljavanja, rok 29. rujna 2026. | https://www.ampeu.hr/novosti/odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-strukovnog-obrazovanja-i-osposobljavanja-rok-29-rujna-2026
 Erasmus+ 10.12.2026. Ograničenja sudjelovanja za Rusiju i Bjelorusiju u programima Erasmus+ i Europske snage solidarnosti (2027.) | https://www.ampeu.hr/novosti/ogranicenja-sudjelovanja-za-rusiju-i-bjelorusiju-u-programima-erasmus-i-europske-snage-solidarnosti-2027
 Mladi 10.12.2026. Odluka o dodjeli Erasmus akreditacija u području mladih u okviru Erasmus+ natječaja – rok 29. rujna 2026. | https://www.ampeu.hr/novosti/odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-mladih-u-okviru-erasmus-natjecaja-rok-29-rujna-2026
@@ -362,8 +364,6 @@ Eurodesk 01.12.2026. Eurodesk mreža – europske prilike bliže mladima | https
 Erasmus+ 30.11.2026. Međunarodna iskustva bez prepreka u programu Erasmus+ | https://www.ampeu.hr/novosti/medunarodna-iskustva-bez-prepreka-u-programu-erasmus
 Erasmus+ 27.11.2026. AMPEU na konferenciji o financiranju iz programa EU-a: Erasmus+, Europske snage solidarnosti i Obzor Europa | https://www.ampeu.hr/novosti/ampeu-na-konferenciji-o-financiranju-iz-programa-eu-a-erasmus-europske-snage-solidarnosti-i-obzor-europa
 Europske snage solidarnosti 26.11.2026. Otkrij iskustva volontiranja u inozemstvu uz TikTok profil @ja.volonter | https://www.ampeu.hr/novosti/trazis-inspiraciju-za-volontiranje-u-inozemstvu-zaprati-tiktok-profil-ja-volonter
-Obrazovanje odraslih 25.11.2026. Projekti mobilnosti u obrazovanju odraslih: održana radionica u Zagrebu | https://www.ampeu.hr/novosti/projekti-mobilnosti-u-obrazovanju-odraslih-odrzana-radionica-u-zagrebu
-Erasmus+ sport 25.11.2026. Europska komisija usvojila Komunikaciju o jačanju europskog modela sporta | https://www.ampeu.hr/novosti/europska-komisija-usvojila-komunikaciju-o-jacanju-europskog-modela-sporta
 1 | https://www.ampeu.hr/novosti
 2 | https://www.ampeu.hr/novosti?page=1
 3 | https://www.ampeu.hr/novosti?page=2
