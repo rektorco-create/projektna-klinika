@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/novosti
-Snimljeno: 2026-12-15T04:15:59+00:00
+Snimljeno: 2026-12-15T21:34:29+00:00
 Naslov: Novosti - Agencija za mobilnost i programe Europske Unije
 
 Novosti - Agencija za mobilnost i programe Europske Unije
@@ -128,6 +128,12 @@ Novosti
 Erasmus+
 26.11.2026.
 Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura
+Eurydice
+15.12.2026.
+Građanski odgoj i obrazovanje u školama u Europi 2026.
+Obrazovanje odraslih
+15.12.2026.
+Odluka o dodjeli Erasmus akreditacija u području obrazovanja odraslih, rok 29. rujna 2026.
 Erasmus+
 14.12.2026.
 Istraživanje o zelenom prioritetu u programu Erasmus+: Podijelite svoje iskustvo
@@ -179,12 +185,6 @@ Eurodesk mreža – europske prilike bliže mladima
 Erasmus+
 30.11.2026.
 Međunarodna iskustva bez prepreka u programu Erasmus+
-Erasmus+
-27.11.2026.
-AMPEU na konferenciji o financiranju iz programa EU-a: Erasmus+, Europske snage solidarnosti i Obzor Europa
-Europske snage solidarnosti
-26.11.2026.
-Otkrij iskustva volontiranja u inozemstvu uz TikTok profil @ja.volonter
 12345678
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
@@ -345,6 +345,8 @@ Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
 DOZNAJ VIŠE | https://www.ampeu.hr/novosti/privremena-nedostupnost-it-sustava-za-erasmus-i-europske-snage-solidarnosti
 Erasmus+ 26.11.2026. Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura | https://www.ampeu.hr/novosti/kroz-erasmus-i-europske-snage-solidarnosti-hrvatskoj-u-2027-na-raspolaganju-vise-od-56-milijuna-eura
+Eurydice 15.12.2026. Građanski odgoj i obrazovanje u školama u Europi 2026. | https://www.ampeu.hr/novosti/gradanski-odgoj-i-obrazovanje-u-skolama-u-europi-2026
+Obrazovanje odraslih 15.12.2026. Odluka o dodjeli Erasmus akreditacija u području obrazovanja odraslih, rok 29. rujna 2026. | https://www.ampeu.hr/novosti/odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-obrazovanja-odraslih-rok-29-rujna-2026
 Erasmus+ 14.12.2026. Istraživanje o zelenom prioritetu u programu Erasmus+: Podijelite svoje iskustvo | https://www.ampeu.hr/novosti/istrazivanje-o-zelenom-prioritetu-u-programu-erasmus-podijelite-svoje-iskustvo
 Strukovno obrazovanje i osposobljavanje 11.12.2026. Odluka o dodjeli Erasmus akreditacija u području strukovnog obrazovanja i osposobljavanja, rok 29. rujna 2026. | https://www.ampeu.hr/novosti/odluka-o-dodjeli-erasmus-akreditacija-u-podrucju-strukovnog-obrazovanja-i-osposobljavanja-rok-29-rujna-2026
 Erasmus+ 10.12.2026. Ograničenja sudjelovanja za Rusiju i Bjelorusiju u programima Erasmus+ i Europske snage solidarnosti (2027.) | https://www.ampeu.hr/novosti/ogranicenja-sudjelovanja-za-rusiju-i-bjelorusiju-u-programima-erasmus-i-europske-snage-solidarnosti-2027
@@ -362,8 +364,6 @@ Obrazovanje odraslih 01.12.2026. Zajedno prema novim Erasmus+ projektima u obraz
 Erasmus+ 01.12.2026. Studiji MMH o mladima za mlade: nova generacija mladih spremna za djelovanje | https://www.ampeu.hr/novosti/studiji-mmh-o-mladima-za-mlade-nova-generacija-mladih-spremna-za-djelovanje
 Eurodesk 01.12.2026. Eurodesk mreža – europske prilike bliže mladima | https://www.ampeu.hr/novosti/eurodesk-mreza-europske-prilike-blize-mladima
 Erasmus+ 30.11.2026. Međunarodna iskustva bez prepreka u programu Erasmus+ | https://www.ampeu.hr/novosti/medunarodna-iskustva-bez-prepreka-u-programu-erasmus
-Erasmus+ 27.11.2026. AMPEU na konferenciji o financiranju iz programa EU-a: Erasmus+, Europske snage solidarnosti i Obzor Europa | https://www.ampeu.hr/novosti/ampeu-na-konferenciji-o-financiranju-iz-programa-eu-a-erasmus-europske-snage-solidarnosti-i-obzor-europa
-Europske snage solidarnosti 26.11.2026. Otkrij iskustva volontiranja u inozemstvu uz TikTok profil @ja.volonter | https://www.ampeu.hr/novosti/trazis-inspiraciju-za-volontiranje-u-inozemstvu-zaprati-tiktok-profil-ja-volonter
 1 | https://www.ampeu.hr/novosti
 2 | https://www.ampeu.hr/novosti?page=1
 3 | https://www.ampeu.hr/novosti?page=2

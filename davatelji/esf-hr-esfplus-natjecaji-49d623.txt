@@ -1,5 +1,5 @@
 URL: https://esf.hr/esfplus/natjecaji/zdravstvo/
-Snimljeno: 2026-12-15T04:14:18+00:00
+Snimljeno: 2026-12-15T21:33:13+00:00
 Naslov: Zdravstvo - Europski socijalni fond
 
 Zdravstvo - Europski socijalni fond
@@ -72,7 +72,7 @@ deprivacija
 Program Zaželi
 Strateške operacije
 Natječaji
-6
+33
 Natječaji
 Inkluzivno tržište rada i poticanje zapošljavanja
 Zapošljavanje mladih
@@ -292,7 +292,7 @@ Financijski instrumenti | https://esf.hr/esfplus/financijski-instrumenti-2/
 Prijavi projekt | https://pun.eupozivi.esf.hr/
 Naslovna | https://esf.hr/esfplus
 Natječaji | https://esf.hr/esfplus/natjecaji/
-6 Natječaji | https://esf.hr/esfplus/natjecaji/natjecaji/
+33 Natječaji | https://esf.hr/esfplus/natjecaji/natjecaji/
 30 Socijalno uključivanje | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
 2 Zdravstvo | https://esf.hr/esfplus/natjecaji/zdravstvo/
 1 Program Zaželi | https://esf.hr/esfplus/natjecaji/program-zazeli/

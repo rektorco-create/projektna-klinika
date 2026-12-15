@@ -1,5 +1,5 @@
 URL: https://razvoj.gov.hr/vijesti/8
-Snimljeno: 2026-12-15T04:15:52+00:00
+Snimljeno: 2026-12-15T21:34:23+00:00
 Naslov: Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
 
 Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
@@ -28,7 +28,8 @@ Sve teme
 Društvo i zajednica EkonomijaEU fondoviFinancijeJednakost, prava i državljanstvoKaznena djela i zakonLokalna upravaMeđunarodna pomoć i razvoj Obrana i vojskaOdgoj i obrazovanjeOkolišPlaniranje i izgradnjaPoduzetništvo i obrtPotrošačka pravaProjekti i investicijePromet i vozilaRad i mirovineRegionalni razvojStambeno zbrinjavanjeTrgovina i investicijeVanjski i europski posloviZnanost i inovacije
 Od:
 Do:
-Pronađeno 3022 vijesti.
+Pronađeno 3023 vijesti.
+U Karlovcu održana 2. sjednica Vijeća za regionalni razvoj Teme su bile budući Višegodišnji financijski okvir Europske unije, novi Zakon o najmu stanova, Središnji registar stanovništva te razvoj socijalne infrastrukture. 15.12.2026. | Pisane vijesti
 Održana početna konferenciji programa „Zelena tranzicija“Za ulaganja u obnovljive izvore energije, otpornije lokalne energetske sustave, održivu mobilnost i bolje upravljanje zelenom tranzicijom osigurano je 35,65 milijuna eura. 11.12.2026. | Pisane vijesti
 Donesena Odluka o dodjeli potpora male vrijednosti otočnim poslodavcima u 2026. godini 11.12.2026. | Pisane vijesti
 Potpisan ugovor za ulaganje u kapacitete za pružanje primarne i specijalističko-konzilijarne zdravstvene zaštite na potpomognutim i brdsko-planinskim područjima Splitsko-dalmatinske županijeUkupna vrijednost projekta je više od 2,7 milijuna eura. 09.12.2026. | Pisane vijesti
@@ -38,7 +39,6 @@ U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica
 Ministrica Mikuš Žigman na konferenciji „Što nakon 2027.? Hrvatska između kohezije i konkurentnosti“Naglasak će biti na produktivnosti i konkurentnosti. 01.12.2026. | Pisane vijesti
 Ministrica Mikuš Žigman: "Europskog novca će biti, neće presušiti, na najbolji način ćemo ga iskoristiti"Za Hrvatsku je predložena nacionalna omotnica u iznosu od 16,8 milijardi eura. 01.12.2026. | Pisane vijesti
 Ministrica Mikuš Žigman sastala se s povjerenicom Dubravkom ŠuicomRazgovaralo se o povezanosti demografske politike i strategije prava na ostanak (Right to Stay). 27.11.2026. | Pisane vijesti
-Ministrica Mikuš Žigman primila predsjednika Sobranja Nj. E. Afrima GashijaNa sastanku je izražena potpora europskom putu Sjeverne Makedonije. 24.11.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -87,6 +87,7 @@ Dokumenti | https://razvoj.gov.hr/dokumenti/10
 Pristup informacijama | https://razvoj.gov.hr/pristup-informacijama/16
 Istaknute teme | https://razvoj.gov.hr/istaknute-teme/11
 Kontakti | https://razvoj.gov.hr/kontakti-1880/1880
+U Karlovcu održana 2. sjednica Vijeća za regionalni razvoj | https://razvoj.gov.hr/vijesti/u-karlovcu-odrzana-2-sjednica-vijeca-za-regionalni-razvoj/6256
 Održana početna konferenciji programa „Zelena tranzicija“ | https://razvoj.gov.hr/vijesti/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/6253
 Donesena Odluka o dodjeli potpora male vrijednosti otočnim poslodavcima u 2026. godini | https://razvoj.gov.hr/vijesti/donesena-odluka-o-dodjeli-potpora-male-vrijednosti-otocnim-poslodavcima-u-2026-godini/6250
 Potpisan ugovor za ulaganje u kapacitete za pružanje primarne i specijalističko-konzilijarne zdravstvene zaštite na potpomognutim i brdsko-planinskim područjima Splitsko-dalmatinske županije | https://razvoj.gov.hr/vijesti/potpisan-ugovor-za-ulaganje-u-kapacitete-za-pruzanje-primarne-i-specijalisticko-konzilijarne-zdravstvene-zastite-na-potpomognutim-i-brdsko-planinskim-podrucjima-splitsko-dalmatinske-zupanije/6249
@@ -96,7 +97,6 @@ U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica
 Ministrica Mikuš Žigman na konferenciji „Što nakon 2027.? Hrvatska između kohezije i konkurentnosti“ | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-konferenciji-sto-nakon-2027-hrvatska-izmedju-kohezije-i-konkurentnosti/6243
 Ministrica Mikuš Žigman: "Europskog novca će biti, neće presušiti, na najbolji način ćemo ga iskoristiti" | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-europskog-novca-ce-biti-nece-presusiti-na-najbolji-nacin-cemo-ga-iskoristiti/6242
 Ministrica Mikuš Žigman sastala se s povjerenicom Dubravkom Šuicom | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-sastala-se-s-povjerenicom-dubravkom-suicom/6237
-Ministrica Mikuš Žigman primila predsjednika Sobranja Nj. E. Afrima Gashija | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-primila-predsjednika-sobranja-nj-e-afrima-gashija/6236
 1 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

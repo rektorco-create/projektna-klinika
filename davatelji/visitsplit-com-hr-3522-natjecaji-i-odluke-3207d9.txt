@@ -1,9 +1,9 @@
 URL: https://visitsplit.com/hr/3522/natjecaji-i-odluke
-Snimljeno: 2026-12-15T04:16:53+00:00
+Snimljeno: 2026-12-15T21:35:23+00:00
 Naslov: Turistička zajednica grada Splita - Natječaji i odluke
 
 Turistička zajednica grada Splita - Natječaji i odluke
-7°C
+8°C
 Facebook
 Twitter
 YouTube
@@ -175,6 +175,8 @@ EUROPSKO PRVENSTVO U TAEKWONDO U21
 Ciklus božičnih koncerata sveučilišnog pjevačkog zbora "Silvije Bombardelli": "Mir se svitu navišta"
 18.12.26. - 18.12.26.
 HOLIDAY PARTY U PROSTORU – RADIONICA, IZLOŽBA I GLAZBA
+18.12.26. - 18.12.26.
+Izvan kadra – filmska večer o reprezentaciji i iskustvima ženskih tijela
 28.12.26. - 5.1.27.
 Božićne kreative radionice u Prirodoslovnom muzeju Split
 1.1.27. - 31.1.27.
@@ -185,8 +187,6 @@ PORAT CLUB SPLIT - koncerti u siječnju 2027
 CANDELIGHT KONCERTI U SPLITU - January 2027
 19.1.27. - 30.1.27.
 ZIMSKI FESTIVAL KLASIKE 2027.
-23.1.27. - 31.1.27.
-SPLIT INTERNATIONAL MUSIC COMPETITION – NATJECANJA 2026. I 2027.
 Ostanite u kontaktu
 Facebook
 Twitter
@@ -313,12 +313,12 @@ BLAGDANSKA ČAROLIJA U ZOO VRTU SPLIT | https://visitsplit.com/hr/8357/blagdansk
 EUROPSKO PRVENSTVO U TAEKWONDO U21 | https://visitsplit.com/hr/8349/europsko-prvenstvo-u-taekwondo-u21
 Ciklus božičnih koncerata sveučilišnog pjevačkog zbora "Silvije Bombardelli": "Mir se svitu navišta" | https://visitsplit.com/hr/8386/ciklus-bozicnih-koncerata-sveucilisnog-pjevackog-zbora-silvije-bombardelli-mir-se-svitu-navista
 HOLIDAY PARTY U PROSTORU – RADIONICA, IZLOŽBA I GLAZBA | https://visitsplit.com/hr/8377/holiday-party-u-prostoru-radionica-izlozba-i-glazba
+Izvan kadra – filmska večer o reprezentaciji i iskustvima ženskih tijela | https://visitsplit.com/hr/8396/izvan-kadra-filmska-vecer-o-reprezentaciji-i-iskustvima-zenskih-tijela
 Božićne kreative radionice u Prirodoslovnom muzeju Split | https://visitsplit.com/hr/8366/bozicne-kreative-radionice-u-prirodoslovnom-muzeju-split
 HRVATSKI DOM SPLIT: koncertni program za siječanj 2027 | https://visitsplit.com/hr/8205/hrvatski-dom-split-koncertni-program-za-sijecanj-2027
 PORAT CLUB SPLIT - koncerti u siječnju 2027 | https://visitsplit.com/hr/8343/porat-club-split-koncerti-u-sijecnju-2027
 CANDELIGHT KONCERTI U SPLITU - January 2027 | https://visitsplit.com/hr/8294/candelight-koncerti-u-splitu-january-2027
 ZIMSKI FESTIVAL KLASIKE 2027. | https://visitsplit.com/hr/8389/zimski-festival-klasike-2027
-SPLIT INTERNATIONAL MUSIC COMPETITION – NATJECANJA 2026. I 2027. | https://visitsplit.com/hr/8167/split-international-music-competition-natjecanja-2026-i-2027
 Linkovi | https://visitsplit.com/hr/1318/linkovi
 Cookie policy | https://visitsplit.com/hr/1069/cookie-policy
 Zaštita osobnih podataka - GDPR | https://visitsplit.com/hr/4419/zastita-osobnih-podataka-gdpr
