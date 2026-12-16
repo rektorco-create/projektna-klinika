@@ -1,5 +1,5 @@
 URL: https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390
-Snimljeno: 2026-12-16T04:14:54+00:00
+Snimljeno: 2026-12-16T13:26:21+00:00
 Naslov: Ministarstvo gospodarstva - Otvoreni javni pozivi i natječaji
 
 Ministarstvo gospodarstva - Otvoreni javni pozivi i natječaji
@@ -52,6 +52,7 @@ Prijavitelj može podnijeti više projektnih prijedloga te ostvariti pravo na do
 Prijave se zaprimaju od 19. listopada do 7. studenoga 2026. godine.
 Prijava se podnosi Ministarstvu putem elektroničke pošte na adresu: pisarnica@mingo.hr.
 Upiti u svezi prijave na Javni poziv dostavljaju se putem elektroničke pošte na adresu: poduzetnistvoiobrt@mingo.hr.
+Odluka o dodjeli bespovratnih sredstava
 Izmjena i dopuna Javnog poziva za Program potpore Hrvatima u Bosni i Hercegovini u svrhu poticanja gospodarskog razvoja lokalne zajednice u 2026. godine.
 Javni poziv
 Obrazac 1 - Prijavni obrazac
@@ -1789,6 +1790,7 @@ Otvoreni javni pozivi i natječaji | https://mingo.gov.hr/javni-pozivi-i-natjeca
 ovdje. | https://mingo.gov.hr/UserDocsImages/Trgovina/Odluka o dodjeli financijskih podrške projektima udruga u sklopu Javnog natječaja-Osnaživanje potrošača za treću godinu provedbe.pdf
 „Narodne novine“, broj 140/25 | https://narodne-novine.nn.hr/clanci/sluzbeni/2025_11_140_2087.html
 „Narodne novine“, broj 118/26 | https://narodne-novine.nn.hr/clanci/sluzbeni/2026_10_118_1407.html
+Odluka o dodjeli bespovratnih sredstava | https://mingo.gov.hr/UserDocsImages/Uprava za poduzetništvo i obrt/Odluka o dodjeli bespovratnih sredstava.pdf
 Izmjena i dopuna Javnog poziva za Program potpore Hrvatima u Bosni i Hercegovini u svrhu poticanja gospodarskog razvoja lokalne zajednice u 2026. godine. | https://mingo.gov.hr/UserDocsImages/Uprava za poduzetništvo i obrt/Izmjena i dopuna Javnog poziva za Program potpore Hrvatima u Bosni i Hercegovini 19112026.pdf
 Javni poziv | https://mingo.gov.hr/UserDocsImages/UPRAVA ZA INDUSTRIJU, PODUZETNIŠTVO I OBRT/Javni poziv.pdf
 Obrazac 1 - Prijavni obrazac | https://mingo.gov.hr/UserDocsImages/JavniPozivi/Obrazac 1 Prijavni obrazac BIH.docx

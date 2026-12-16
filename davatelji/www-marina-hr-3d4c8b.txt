@@ -1,5 +1,5 @@
 URL: https://www.marina.hr/
-Snimljeno: 2026-12-16T04:18:09+00:00
+Snimljeno: 2026-12-16T13:30:03+00:00
 Naslov: Početna stranica - Općina Marina
 
 Početna stranica - Općina Marina
@@ -77,15 +77,15 @@ Izvješća
 Natječaji
 Službeni glasnici
 Savjetovanja sa zainteresiranom javnošću
+2. IZMJENE I DOPUNE PRORAČUNA OPĆINE MARINA ZA 2026.
+Sri, 16.12.2026
+08:42
 UPUTE ZA IZRADU PRIJEDLOGA PRORAČUNA I FINANCIJSKOG PLANA PRORAČUNSKIH KORISNIKA OPĆINE MARINA ZA RAZDOBLJE 2027.-2029.
 Pon, 05.10.2026
 14:27
 Polugodišnji izvještaj o izvršenju proračuna za 2026. godinu
 Sri, 02.09.2026
 12:35
-GODIŠNJI IZVJEŠTAJ O IZVRŠENJU PRORAČUNA ZA 2025. GODINU
-Uto, 02.06.2026
-08:15
 Page1
 Page2
 Page3
@@ -143,15 +143,15 @@ Page2
 Page3
 Pogledaj sve
 Proračun
+2. IZMJENE I DOPUNE PRORAČUNA OPĆINE MARINA ZA 2026.
+Sri, 16.12.2026
+08:42
 UPUTE ZA IZRADU PRIJEDLOGA PRORAČUNA I FINANCIJSKOG PLANA PRORAČUNSKIH KORISNIKA OPĆINE MARINA ZA RAZDOBLJE 2027.-2029.
 Pon, 05.10.2026
 14:27
 Polugodišnji izvještaj o izvršenju proračuna za 2026. godinu
 Sri, 02.09.2026
 12:35
-GODIŠNJI IZVJEŠTAJ O IZVRŠENJU PRORAČUNA ZA 2025. GODINU
-Uto, 02.06.2026
-08:15
 Page1
 Page2
 Page3
@@ -466,9 +466,9 @@ Odluka o zatvaranju za sav promet LC 67220 Blizna Donja (Ž6129) – Blizna Gonj
 Page2 | https://www.marina.hr/?e-page-b29be0c=2
 Page3 | https://www.marina.hr/?e-page-b29be0c=3
 Pogledaj sve | https://www.marina.hr/novosti/
+2. IZMJENE I DOPUNE PRORAČUNA OPĆINE MARINA ZA 2026. Sri, 16.12.2026 08:42 | https://www.marina.hr/2-izmjene-i-dopune-proracuna-opcine-marina-za-2026/
 UPUTE ZA IZRADU PRIJEDLOGA PRORAČUNA I FINANCIJSKOG PLANA PRORAČUNSKIH KORISNIKA OPĆINE MARINA ZA RAZDOBLJE 2027.-2029. Pon, 05.10.2026 14:27 | https://www.marina.hr/upute-za-izradu-prijedloga-proracuna-i-financijskog-plana-proracunskih-korisnika-opcine-marina-za-razdoblje-2027-2029/
 Polugodišnji izvještaj o izvršenju proračuna za 2026. godinu Sri, 02.09.2026 12:35 | https://www.marina.hr/polugodisnji-izvjestaj-o-izvrsenju-proracuna-za-2026-godinu/
-GODIŠNJI IZVJEŠTAJ O IZVRŠENJU PRORAČUNA ZA 2025. GODINU Uto, 02.06.2026 08:15 | https://www.marina.hr/godisnji-izvjestaj-o-izvrsenju-proracuna-za-2025-godinu/
 Page2 | https://www.marina.hr/?e-page-b597dde=2
 Page3 | https://www.marina.hr/?e-page-b597dde=3
 Pogledaj sve | https://www.marina.hr/opcinski-proracun/
