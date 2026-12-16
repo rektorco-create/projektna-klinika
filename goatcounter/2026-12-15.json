@@ -1,0 +1,180 @@
+{
+ "dan": "2026-12-15",
+ "snimljeno": "2026-12-16T04:13:47+00:00",
+ "razdoblje": {
+  "start": "2026-12-14T23:00:00Z",
+  "end": "2026-12-15T23:00:00Z"
+ },
+ "ukupno": {
+  "total": 2,
+  "total_events": 0,
+  "total_utc": 2,
+  "stats": [
+   {
+    "day": "2026-12-15",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 2,
+    "weekly": 2,
+    "monthly": 2
+   },
+   {
+    "day": "2026-12-16",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   }
+  ]
+ },
+ "stranice": {
+  "hits": [
+   {
+    "count": 2,
+    "path_id": 117256599,
+    "path": "/",
+    "event": false,
+    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-15",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 2,
+      "weekly": 2,
+      "monthly": 2
+     },
+     {
+      "day": "2026-12-16",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   }
+  ],
+  "total": 2,
+  "more": false
+ },
+ "izvori": {
+  "stats": [
+   {
+    "name": "",
+    "count": 2,
+    "ref_scheme": "o"
+   }
+  ],
+  "more": false
+ },
+ "drzave": {
+  "stats": [
+   {
+    "id": "BA",
+    "name": "Bosnia and Herzegovina",
+    "count": 1
+   },
+   {
+    "id": "HR",
+    "name": "Croatia",
+    "count": 1
+   }
+  ],
+  "more": false
+ }
+}
