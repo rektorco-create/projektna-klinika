@@ -1,5 +1,5 @@
 URL: https://www.solin.hr/natjecaji/
-Snimljeno: 2026-12-18T04:18:36+00:00
+Snimljeno: 2026-12-18T08:04:45+00:00
 Naslov: Natječaji – Grad Solin
 
 Natječaji – Grad Solin
@@ -30,7 +30,6 @@ Ugovori
 Gradski koncesionari
 e-uslugeMenu Toggle
 Transparentnost
-Sustav Gradsko oko
 Za građaneMenu Toggle
 Izmjera KO Kučine
 Službeni obrasci
@@ -233,7 +232,6 @@ Ugovori | https://www.solin.hr/dokumenti/ugovori/
 Gradski koncesionari | https://www.solin.hr/dokumenti/gradski-koncesionari/
 e-usluge | https://www.solin.hr/natjecaji/
 Transparentnost | https://solin.transparentnost.hr/
-Sustav Gradsko oko | https://www.solin.hr/razno/sustav-gradsko-oko/
 Za građane | https://www.solin.hr/natjecaji/
 Izmjera KO Kučine | https://www.solin.hr/novosti/poziv-na-javni-skup-za-pocetak-predocavanja-nove-katastarske-izmjere-k-o-kucine/
 Službeni obrasci | https://www.solin.hr/razno/sluzbeni-obrasci-dokumenti-za-izdavanje-molbi-i-rjesenja/

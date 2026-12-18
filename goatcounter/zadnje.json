@@ -1,6 +1,6 @@
 {
  "dan": "2026-12-17",
- "snimljeno": "2026-12-18T04:13:59+00:00",
+ "snimljeno": "2026-12-18T08:01:51+00:00",
  "razdoblje": {
   "start": "2026-12-16T23:00:00Z",
   "end": "2026-12-17T23:00:00Z"
@@ -451,7 +451,18 @@
   "more": false
  },
  "drzave": {
-  "greska": "HTTP 404",
-  "tijelo": "{\"error\":\"not found\"}"
+  "stats": [
+   {
+    "id": "BA",
+    "name": "Bosnia and Herzegovina",
+    "count": 6
+   },
+   {
+    "id": "HR",
+    "name": "Croatia",
+    "count": 1
+   }
+  ],
+  "more": false
  }
 }
