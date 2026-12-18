@@ -1,5 +1,5 @@
 URL: https://mzom.gov.hr/istaknute-teme/natjecaji-196/196
-Snimljeno: 2026-12-17T08:20:09+00:00
+Snimljeno: 2026-12-18T04:14:33+00:00
 Naslov: Ministarstvo znanosti, obrazovanja i mladih - Natječaji
 
 Ministarstvo znanosti, obrazovanja i mladih - Natječaji
@@ -48,7 +48,8 @@ Pozivi na intervju
 Javna objava rješenja
 Od:
 Do:
-Pronađeno 1572 natječaja.
+Pronađeno 1573 natječaja.
+Rezultati Javnog poziva za dodjelu državnih stipendija u STEM područjima znanosti za akademsku godinu 2026./2027.Rok: 24. prosinca 2026. do 10 sati 17.12.2026. | Javni pozivi | Stipendije
 Javni poziv za iskaz interesa sektorskih stručnjaka za sudjelovanje u radu povjerenstava za vrednovanje zahtjeva za upis standarda kvalifikacija i skupova ishoda učenja u Registar Hrvatskoga kvalifikacijskog okviraRok: 31. siječnja 2027. 15.12.2026. | Javni pozivi | Odgoj i obrazovanje
 Javni natječaj za dodjelu Državne nagrade tehničke kulture Faust Vrančić za 2026. godinuRok: 15. siječnja 2027. 15.12.2026. | Natječaji | Odgoj i obrazovanje
 Poziv na iskaz interesa za individualne konzultantske usluge u funkciji Administrativnog suradnika za ugovaranjeRok: 28. prosinca 2026. 14.12.2026. | Javni pozivi | Znanost i tehnologija
@@ -58,7 +59,6 @@ Natječaj za stipendije iz programa Fulbright Teaching Excellence and Achievemen
 Natječaj za stipendije zaklade „British Scholarship Trust“ za istraživački boravak u Velikoj Britaniji u akademskoj godini 2027./2028.Rok: 26. veljače 2027. 10.12.2026. | Natječaji | Međunarodna suradnja
 Javni poziv za predlaganje kandidata za imenovanje članova matičnih povjerenstavaRok: 7. siječnja 2027.  08.12.2026. | Javni pozivi | Stručna i radna tijela i povjerenstva
 Odluka o dodjeli bespovratnih sredstava projektima udruga u području izvaninstitucionalnoga odgoja i obrazovanja djece i mladih u školskoj godini 2026./2027.Datum završetka natječaja: 21. kolovoza 2026. 04.12.2026. | Stranica
-Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima)Rok: 17. prosinca 2026. 03.12.2026. | Javni pozivi | Znanost i tehnologija
 « Prethodna
 1
 2
@@ -109,6 +109,7 @@ Istaknute teme | https://mzom.gov.hr/istaknute-teme/11
 Kontakti | https://mzom.gov.hr/kontakti/177
 Ustanove | https://mzom.gov.hr/ustanove/103
 HITNI KONTAKTI | https://mzom.gov.hr/hitni-kontakti/3611
+Rezultati Javnog poziva za dodjelu državnih stipendija u STEM područjima znanosti za akademsku godinu 2026./2027. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/rezultati-javnog-poziva-za-dodjelu-drzavnih-stipendija-u-stem-podrucjima-znanosti-za-akademsku-godinu-2026-2027/8257
 Javni poziv za iskaz interesa sektorskih stručnjaka za sudjelovanje u radu povjerenstava za vrednovanje zahtjeva za upis standarda kvalifikacija i skupova ishoda učenja u Registar Hrvatskoga kvalifikacijskog okvira | https://mzom.gov.hr/istaknute-teme/natjecaji-196/8249
 Javni natječaj za dodjelu Državne nagrade tehničke kulture Faust Vrančić za 2026. godinu | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-natjecaj-za-dodjelu-drzavne-nagrade-tehnicke-kulture-faust-vrancic-za-2026-godinu/8248
 Poziv na iskaz interesa za individualne konzultantske usluge u funkciji Administrativnog suradnika za ugovaranje | https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-iskaz-interesa-za-individualne-konzultantske-usluge-u-funkciji-administrativnog-suradnika-za-ugovaranje/8240
@@ -118,7 +119,6 @@ Natječaj za stipendije iz programa Fulbright Teaching Excellence and Achievemen
 Natječaj za stipendije zaklade „British Scholarship Trust“ za istraživački boravak u Velikoj Britaniji u akademskoj godini 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-zaklade-british-scholarship-trust-za-istrazivacki-boravak-u-velikoj-britaniji-u-akademskoj-godini-2027-2028/8231
 Javni poziv za predlaganje kandidata za imenovanje članova matičnih povjerenstava | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-predlaganje-kandidata-za-imenovanje-clanova-maticnih-povjerenstava/8227
 Odluka o dodjeli bespovratnih sredstava projektima udruga u području izvaninstitucionalnoga odgoja i obrazovanja djece i mladih u školskoj godini 2026./2027. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-dodjeli-bespovratnih-sredstava-projektima-udruga-u-podrucju-izvaninstitucionalnoga-odgoja-i-obrazovanja-djece-i-mladih-u-skolskoj-godini-2026-2027/8220
-Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima) | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/8212
 1 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

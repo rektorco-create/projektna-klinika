@@ -1,17 +1,17 @@
 {
- "dan": "2026-12-16",
- "snimljeno": "2026-12-17T08:19:32+00:00",
+ "dan": "2026-12-17",
+ "snimljeno": "2026-12-18T04:13:59+00:00",
  "razdoblje": {
-  "start": "2026-12-15T23:00:00Z",
-  "end": "2026-12-16T23:00:00Z"
+  "start": "2026-12-16T23:00:00Z",
+  "end": "2026-12-17T23:00:00Z"
  },
  "ukupno": {
-  "total": 0,
-  "total_events": 0,
-  "total_utc": 0,
+  "total": 7,
+  "total_events": 1,
+  "total_utc": 7,
   "stats": [
    {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "hourly": [
      0,
      0,
@@ -30,18 +30,20 @@
      0,
      0,
      0,
+     1,
+     0,
+     5,
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0
+     1
     ],
-    "daily": 0
+    "daily": 7,
+    "weekly": 7,
+    "monthly": 7
    },
    {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "hourly": [
      0,
      0,
@@ -73,16 +75,383 @@
   ]
  },
  "stranice": {
-  "hits": [],
-  "total": 0,
+  "hits": [
+   {
+    "count": 3,
+    "path_id": 117256599,
+    "path": "/",
+    "event": false,
+    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-17",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       1,
+       0,
+       0,
+       0,
+       1
+      ],
+      "daily": 3,
+      "weekly": 3,
+      "monthly": 3
+     },
+     {
+      "day": "2026-12-18",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   },
+   {
+    "count": 1,
+    "path_id": 137156550,
+    "path": "/pozivi/mzom-eui-poslijediplomske-stipendije-2027.html",
+    "event": false,
+    "title": "MZOM / EUI – četiri stipendije za doktorski studij na Europskom sveučilišnom institutu – rok 15. 1. 2027. | Projektna klinika",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-17",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-18",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   },
+   {
+    "count": 1,
+    "path_id": 137156418,
+    "path": "/pozivi/mzom-rch-2027-kulturna-bastina.html",
+    "event": false,
+    "title": "MZOM / RCH 2027 – istraživanja kulturne baštine otporne na klimatske promjene – rok 11. 1. 2027. | Projektna klinika",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-17",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-18",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   },
+   {
+    "count": 1,
+    "path_id": 120316378,
+    "path": "naslovnica-vodic-mdu-aktivnosti-za-djecu-2026",
+    "event": true,
+    "title": "<div class=\"vg-art\"><svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Ilustracija: knjiga, lopta i note – aktivnosti za djecu\">\n<circle cx=\"160\" cy=\"124\" r=\"104\" fill=\"#fff\" opacity=\".1\"></circle>\n<g ",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-17",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-18",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   },
+   {
+    "count": 1,
+    "path_id": 120291443,
+    "path": "/vodici/mdu-aktivnosti-za-djecu-2026",
+    "event": false,
+    "title": "Kako se prijaviti na MDU poziv za edukativne, kulturne i sportske aktivnosti za djecu 2026. | Projektna klinika",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-17",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-18",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   }
+  ],
+  "total": 7,
   "more": false
  },
  "izvori": {
-  "stats": [],
+  "stats": [
+   {
+    "name": "",
+    "count": 4,
+    "ref_scheme": "o"
+   }
+  ],
   "more": false
  },
  "drzave": {
-  "stats": [],
-  "more": false
+  "greska": "HTTP 404",
+  "tijelo": "{\"error\":\"not found\"}"
  }
 }

@@ -1,5 +1,5 @@
 URL: https://fondovieu.gov.hr/pozivi
-Snimljeno: 2026-12-17T08:20:06+00:00
+Snimljeno: 2026-12-18T04:14:30+00:00
 Naslov: Pozivi - NPOO (Nacionalni plan oporavka i otpornosti) - fondovieu.gov.hr
 
 Pozivi - NPOO (Nacionalni plan oporavka i otpornosti) - fondovieu.gov.hr
@@ -83,19 +83,19 @@ Rok za prijave:
 Započni prijavu
 Pogledaj detalje
 Kod poziva:
-NPOO.C1.4.R1-I3.01
-Nacionalni sustav elektroničke pohrane i razmjene podataka u cestovnom prijevozu (NSCP)
+NPOO.C1.3.R1-I3.02
+Nastavak financiranja projekata smanjenja rizika od katastrofa u sektoru upravljanja vodama
 Tip natječaja:
-Izravna dodjela – nadležna tijela
+Ograničeni poziv
 Rok za prijave:
 30.06.26, 23:59.
 Započni prijavu
 Pogledaj detalje
 Kod poziva:
-NPOO.C1.3.R1-I3.02
-Nastavak financiranja projekata smanjenja rizika od katastrofa u sektoru upravljanja vodama
+NPOO.C1.4.R1-I3.01
+Nacionalni sustav elektroničke pohrane i razmjene podataka u cestovnom prijevozu (NSCP)
 Tip natječaja:
-Ograničeni poziv
+Izravna dodjela – nadležna tijela
 Rok za prijave:
 30.06.26, 23:59.
 Započni prijavu
@@ -116,6 +116,15 @@ Tip natječaja:
 Izravna dodjela – strateški projekt
 Rok za prijave:
 31.07.26, 23:59.
+Započni prijavu
+Pogledaj detalje
+Kod poziva:
+NPOO.C2.4.R2.01
+Poboljšanje korporativnog upravljanja u državnim poduzećima od posebnog interesa za RH i poduzećima u većinskom vlasništvu središnje države
+Tip natječaja:
+Izravna dodjela – nadležna tijela
+Rok za prijave:
+06.10.26, 08:14.
 Započni prijavu
 Pogledaj detalje
 Otvoreni
@@ -156,18 +165,18 @@ Ograničeni poziv
 04.03.26, 15:00
 07.04.26, 12:00
 Započni prijavu
-Nacionalni sustav elektroničke pohrane i razmjene podataka u cestovnom prijevozu (NSCP)
-NPOO.C1.4.R1-I3.01
-Izravna dodjela – nadležna tijela
-08.05.26, 08:30
-09.05.26, 09:30
-30.06.26, 23:59
-Započni prijavu
 Nastavak financiranja projekata smanjenja rizika od katastrofa u sektoru upravljanja vodama
 NPOO.C1.3.R1-I3.02
 Ograničeni poziv
 03.10.25, 12:30
 03.10.25, 13:00
+30.06.26, 23:59
+Započni prijavu
+Nacionalni sustav elektroničke pohrane i razmjene podataka u cestovnom prijevozu (NSCP)
+NPOO.C1.4.R1-I3.01
+Izravna dodjela – nadležna tijela
+08.05.26, 08:30
+09.05.26, 09:30
 30.06.26, 23:59
 Započni prijavu
 C1.4. R1-I1 Elektronički sustav naplate cestarine
@@ -184,7 +193,14 @@ Izravna dodjela – strateški projekt
 17.06.26, 09:00
 31.07.26, 23:59
 Započni prijavu
-1-7 od 7 zapisa
+Poboljšanje korporativnog upravljanja u državnim poduzećima od posebnog interesa za RH i poduzećima u većinskom vlasništvu središnje države
+NPOO.C2.4.R2.01
+Izravna dodjela – nadležna tijela
+14.09.26, 08:13
+05.10.26, 08:14
+06.10.26, 08:14
+Započni prijavu
+1-8 od 8 zapisa
 Korisni linkovi
 Nacionalni planovi oporavka i otpornosti država članica EU
 Europski zeleni plan
@@ -222,10 +238,11 @@ Općih uvjeta korištenja | https://fondovieu.gov.hr/opci-uvjeti-koristenja
 Pogledaj detalje | https://fondovieu.gov.hr/pozivi/113
 Pogledaj detalje | https://fondovieu.gov.hr/pozivi/114
 Pogledaj detalje | https://fondovieu.gov.hr/pozivi/231
-Pogledaj detalje | https://fondovieu.gov.hr/pozivi/235
 Pogledaj detalje | https://fondovieu.gov.hr/pozivi/216
+Pogledaj detalje | https://fondovieu.gov.hr/pozivi/235
 Pogledaj detalje | https://fondovieu.gov.hr/pozivi/232
 Pogledaj detalje | https://fondovieu.gov.hr/pozivi/233
+Pogledaj detalje | https://fondovieu.gov.hr/pozivi/277
 Nacionalni planovi oporavka i otpornosti država članica EU | https://ec.europa.eu/info/business-economy-euro/recovery-coronavirus/recovery-and-resilience-facility_en
 Europski zeleni plan | https://ec.europa.eu/info/strategy/priorities-2019-2024/european-green-deal_hr
 Europa spremna za digitalno doba | https://ec.europa.eu/info/strategy/priorities-2019-2024/europe-fit-digital-age_hr

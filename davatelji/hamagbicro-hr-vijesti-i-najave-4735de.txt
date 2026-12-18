@@ -1,5 +1,5 @@
 URL: https://hamagbicro.hr/vijesti-i-najave/
-Snimljeno: 2026-12-17T08:21:48+00:00
+Snimljeno: 2026-12-18T04:16:03+00:00
 Naslov: Vijesti i najave | HAMAG BICRO
 
 Vijesti i najave | HAMAG BICRO
@@ -68,6 +68,12 @@ PODRŠKA RAZVOJU POSLOVANJA
 MEĐUNARODNA SURADNJA
 SVE
 Vijesti i najave
+Potpisani sporazumi s 11 banaka za provedbu Portfeljnog jamstva za poljoprivredu
+17. prosinca 2026.
+Vijesti i najave
+Obavijest o produljenju roka za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima)
+17. prosinca 2026.
+Vijesti i najave
 EUREKA Poticaj online webinar
 8. prosinca 2026.
 Financijski instrumenti
@@ -121,18 +127,12 @@ Zatvaranje programa Zajmovi za socijalne usluge u zajednici
 Financijski instrumenti
 Ponovno otvaranje programa Mali zajmovi za industrijsku tranziciju – prijave od 20. studenoga 2026.
 30. listopada 2026.
-Vijesti i najave
-Hrvatske inovacije u Oslu: HAMAG-BICRO otvara nove prilike za međunarodnu suradnju
-27. listopada 2026.
-Vijesti i najave
-HAMAG-BICRO dio nove priče o zelenoj budućnosti Hrvatske
-23. listopada 2026.
 1
 2
 3
 4
 ...
-49
+50
 →
 Hrvatska agencija za malo gospodarstvo, inovacije i investicije.
 Ksaver 208, Zagreb, Hrvatska
@@ -242,6 +242,8 @@ BESPOVRATNE POTPORE | https://hamagbicro.hr/vijesti-i-najave/bespovratne-potpore
 PODRŠKA RAZVOJU POSLOVANJA | https://hamagbicro.hr/vijesti-i-najave/podrska-razvoju-poslovanja
 MEĐUNARODNA SURADNJA | https://hamagbicro.hr/vijesti-i-najave/medunarodna-suradnja/
 SVE | https://hamagbicro.hr/vijesti-i-najave/
+Potpisani sporazumi s 11 banaka za provedbu Portfeljnog jamstva za poljoprivredu | https://hamagbicro.hr/potpisani-sporazumi-s-11-banaka-za-provedbu-portfeljnog-jamstva-za-poljoprivredu/
+Obavijest o produljenju roka za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima) | https://hamagbicro.hr/obavijest-o-produljenju-roka-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/
 EUREKA Poticaj online webinar | https://hamagbicro.hr/eureka-poticaj-online-webinar/
 Financijski instrumenti HAMAG-BICRO-a u funkciji razvoja i konkurentnosti hrvatske poljoprivrede | https://hamagbicro.hr/financijski-instrumenti-hamag-bicro-a-u-funkciji-razvoja-i-konkurentnosti-hrvatske-poljoprivrede/
 Studijsko putovanje članica Mreže BOND u Stuttgart i Karlsruhe – razmjena znanja i primjera dobre prakse | https://hamagbicro.hr/studijsko-putovanje-clanica-mreze-bond-u-stuttgart-i-karlsruhe-razmjena-znanja-i-primjera-dobre-prakse/
@@ -260,13 +262,11 @@ HAMAG-BICRO na Zagreb financijskom forumu: Jamstva kao poticaj rastu i razvoju p
 Više od 1,8 milijardi eura za europske inovacije: objavljen EIC Radni program za 2027. godinu | https://hamagbicro.hr/vise-od-18-milijardi-eura-za-europske-inovacije-objavljen-eic-radni-program-za-2027-godinu/
 Zatvaranje programa Zajmovi za socijalne usluge u zajednici | https://hamagbicro.hr/zatvaranje-programa-zajmovi-za-socijalne-usluge-u-zajednici/
 Ponovno otvaranje programa Mali zajmovi za industrijsku tranziciju – prijave od 20. studenoga 2026. | https://hamagbicro.hr/ponovno-otvaranje-programa-mali-zajmovi-za-industrijsku-tranziciju-prijave-od-20-studenoga-2026/
-Hrvatske inovacije u Oslu: HAMAG-BICRO otvara nove prilike za međunarodnu suradnju | https://hamagbicro.hr/hrvatske-inovacije-u-oslu-hamag-bicro-otvara-nove-prilike-za-medunarodnu-suradnju/
-HAMAG-BICRO dio nove priče o zelenoj budućnosti Hrvatske | https://hamagbicro.hr/hamag-bicro-dio-nove-price-o-zelenoj-buducnosti-hrvatske/
 1 | https://hamagbicro.hr/vijesti-i-najave/
 2 | https://hamagbicro.hr/vijesti-i-najave/page/2/
 3 | https://hamagbicro.hr/vijesti-i-najave/page/3/
 4 | https://hamagbicro.hr/vijesti-i-najave/page/4/
-49 | https://hamagbicro.hr/vijesti-i-najave/page/49/
+50 | https://hamagbicro.hr/vijesti-i-najave/page/50/
 → | https://hamagbicro.hr/vijesti-i-najave/page/2/
 Pitanja i odgovori | https://hamagbicro.hr/pitanja-i-odgovori/
 Povjerljiva osoba i osoba za nepravilnosti | https://hamagbicro.hr/povjerljiva-osoba-i-osoba-za-nepravilnosti/

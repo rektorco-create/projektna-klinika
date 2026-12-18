@@ -1,5 +1,5 @@
 URL: https://www.ampeu.hr/novosti
-Snimljeno: 2026-12-17T08:21:24+00:00
+Snimljeno: 2026-12-18T04:15:41+00:00
 Naslov: Novosti - Agencija za mobilnost i programe Europske Unije
 
 Novosti - Agencija za mobilnost i programe Europske Unije
@@ -128,6 +128,9 @@ Novosti
 Erasmus+
 26.11.2026.
 Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura
+Obrazovanje odraslih
+17.12.2026.
+Učinak programa Erasmus+ predstavljen na 11. međunarodnoj znanstvenoj konferenciji o obrazovanju odraslih
 Visoko obrazovanje
 16.12.2026.
 Odluka o izmjeni Odluke o dodjeli bespovratnih sredstava za Ključnu aktivnost 1 (KA171) u području visokog obrazovanja, rok 19. veljače 2025. godine
@@ -182,9 +185,6 @@ Agencija za mobilnost i programe Europske unije na 31. hrvatskom simpoziju osoba
 Obrazovanje odraslih
 01.12.2026.
 Zajedno prema novim Erasmus+ projektima u obrazovanju odraslih
-Erasmus+
-01.12.2026.
-Studiji MMH o mladima za mlade: nova generacija mladih spremna za djelovanje
 12345678
 Trebaš pomoć?
 Reci nam kako ti možemo pomoći
@@ -345,6 +345,7 @@ Promocije | https://www.ampeu.hr/o-nama/promocije
 en | https://www.ampeu.hr/en
 DOZNAJ VIŠE | https://www.ampeu.hr/novosti/privremena-nedostupnost-it-sustava-za-erasmus-i-europske-snage-solidarnosti
 Erasmus+ 26.11.2026. Kroz Erasmus+ i Europske snage solidarnosti Hrvatskoj u 2027. na raspolaganju više od 56 milijuna eura | https://www.ampeu.hr/novosti/kroz-erasmus-i-europske-snage-solidarnosti-hrvatskoj-u-2027-na-raspolaganju-vise-od-56-milijuna-eura
+Obrazovanje odraslih 17.12.2026. Učinak programa Erasmus+ predstavljen na 11. međunarodnoj znanstvenoj konferenciji o obrazovanju odraslih | https://www.ampeu.hr/novosti/ucinak-programa-erasmus-predstavljen-na-11-medunarodnoj-znanstvenoj-konferenciji-o-obrazovanju-odraslih
 Visoko obrazovanje 16.12.2026. Odluka o izmjeni Odluke o dodjeli bespovratnih sredstava za Ključnu aktivnost 1 (KA171) u području visokog obrazovanja, rok 19. veljače 2025. godine | https://www.ampeu.hr/novosti/odluka-o-izmjeni-odluke-o-dodjeli-bespovratnih-sredstava-za-kljucnu-aktivnost-1-ka171-u-podrucju-visokog-obrazovanja-rok-19-veljace-2025-godine
 Mladi 16.12.2026. Studijski posjet u Dublinu: YouSport Study Visit 2027. | https://www.ampeu.hr/novosti/studijski-posjet-u-dublinu-yousport-study-visit-2027
 Eurydice 15.12.2026. Građanski odgoj i obrazovanje u školama u Europi 2026. | https://www.ampeu.hr/novosti/gradanski-odgoj-i-obrazovanje-u-skolama-u-europi-2026
@@ -363,7 +364,6 @@ Erasmus+ 03.12.2026. Gruzijskim vlastima i dalje onemogućeno primanje financijs
 Erasmus+ 01.12.2026. U Zagrebu održan međunarodni sastanak djelatnika nacionalnih agencija za Erasmus+ u području mladih | https://www.ampeu.hr/novosti/u-zagrebu-odrzan-medunarodni-sastanak-djelatnika-nacionalnih-agencija-za-erasmus-u-podrucju-mladih
 Obrazovanje odraslih 01.12.2026. Agencija za mobilnost i programe Europske unije na 31. hrvatskom simpoziju osoba s invaliditetom | https://www.ampeu.hr/novosti/agencija-za-mobilnost-i-programe-europske-unije-na-31-hrvatskom-simpoziju-osoba-s-invaliditetom
 Obrazovanje odraslih 01.12.2026. Zajedno prema novim Erasmus+ projektima u obrazovanju odraslih | https://www.ampeu.hr/novosti/zajedno-prema-novim-erasmus-projektima-u-obrazovanju-odraslih
-Erasmus+ 01.12.2026. Studiji MMH o mladima za mlade: nova generacija mladih spremna za djelovanje | https://www.ampeu.hr/novosti/studiji-mmh-o-mladima-za-mlade-nova-generacija-mladih-spremna-za-djelovanje
 1 | https://www.ampeu.hr/novosti
 2 | https://www.ampeu.hr/novosti?page=1
 3 | https://www.ampeu.hr/novosti?page=2
