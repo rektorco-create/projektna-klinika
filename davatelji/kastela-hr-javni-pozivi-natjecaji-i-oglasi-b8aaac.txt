@@ -1,5 +1,5 @@
 URL: https://kastela.hr/javni-pozivi-natjecaji-i-oglasi/
-Snimljeno: 2026-12-19T04:16:35+00:00
+Snimljeno: 2026-12-19T07:47:49+00:00
 Naslov: Javni pozivi, natječaji i oglasi – Grad Kaštela
 
 Javni pozivi, natječaji i oglasi – Grad Kaštela
@@ -174,7 +174,7 @@ glasnik
 Kaštela
 15°C
 77 %
-15 Km/h
+19 Km/h
 Javni pozivi, natječaji i oglasi
 Grad Kaštela > Javni pozivi, natječaji i oglasi
 Prikaži javne pozive, natječaje i oglase po vrsti:
@@ -185,7 +185,7 @@ Podijeli Povratak
 Kaštela
 15°C
 77 %
-15 Km/h
+19 Km/h
 Obavijesti
 Isključenja struje
 Isključenja vode
@@ -267,7 +267,7 @@ glasnik
 Kaštela
 15°C
 77 %
-15 Km/h
+19 Km/h
 GDPR Cookie Banner
 Koristimo kolačiće kako bismo vam pružili najbolje iskustvo na našoj web stranici.
 Informacije o kolačićima koje koristimo ili opcije za isključivanje kolačića možete pronaći u postavkama.
