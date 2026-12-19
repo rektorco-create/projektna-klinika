@@ -1,5 +1,5 @@
 URL: https://makarska.hr/natjecaji-i-javni-pozivi
-Snimljeno: 2026-12-18T08:05:19+00:00
+Snimljeno: 2026-12-19T04:17:12+00:00
 Naslov: Natječaji i javni pozivi | Grad Makarska
 
 Natječaji i javni pozivi | Grad Makarska
@@ -54,6 +54,12 @@ Proračun
 E-glasnik
 Komunikacija s građanima
 GIS
+Javni natječaj za financiranje manifestacija/projekata/programa iz područja kulture od interesa za opće dobro iz Proračuna Grada Makarske u 2027. godini
+17. prosinca 2026.
+JAVNI NATJEČAJ 2027. KULTURA (44,183 kB) OBRAZAC FINANCIJSKO IZVJEŠĆE PROGRAMA, PROJEKTA, MANIFESTACIJE 2027. (24,139 kB) OBRAZAC IZJAVE O NEPOSTOJANJU DVOSTRUKOG FINANCIRANJA 2027. (21,738 kB) OBRAZAC IZJAVE O PARTNERSTVU 2027. (21,103 kB) OBRAZAC OPISNO IZVJEŠĆE PROGRAMA PROJEKTA MANIFESTACIJE 2027. (26,536 kB) OBRAZAC PRORAČUNA PROGRAMA PROJEKTA MANIFESTACIJE 2027. (32,227 kB) OBRAZAC ZA OCJENU MANIFESTACIJE PROJEKATA I PROGRAMA KULTURA 2027. (30,545 kB) OBRAZAC ZA PROVJERU ISPUNJAVANJA PROPISANIH UVJETA NATJEČAJA 2027. (23,691 kB) OGLEDNI PRIMJER UGOVORA 2027. (25,141 kB) PLAN NATJEČAJA 2027. (19,084 kB) POPIS OBAVEZNIH PRILOGA_2027. (23,499 kB) PRAVILNIK 1. IZMJENA (45,056 kB) PRAVILNIK 2. IZMJENA (28,405 kB) PRAVILNIK (41,224 kB) UPUTE ZA PRIJAVITELJE 2027. (48,517 kB)
+Javni natječaj za financiranje programa/projekata/manifestacija od interesa za opće dobro iz Proračuna Grada Makarske u 2027. godini
+17. prosinca 2026.
+JAVNI NATJEČAJ 2027. SPORT ZDRAVSTVO I SOCIJALNA SKRB TEHNIČKA KULTURA (41,831 kB) OBRAZAC FINANCIJSKO IZVJEŠĆE PROGRAMA, PROJEKTA, MANIFESTACIJE 2027. (24,139 kB) OBRAZAC IZJAVE O NEPOSTOJANJU DVOSTRUKOG FINANCIRANJA 2027. (21,738 kB) OBRAZAC IZJAVE O PARTNERSTVU 2027. (21,103 kB) OBRAZAC OPISNO IZVJEŠĆE PROGRAMA PROJEKTA MANIFESTACIJE 2027. (26,536 kB) OBRAZAC PRORAČUNA PROGRAMA PROJEKTA MANIFESTACIJE 2027. (32,227 kB) OBRAZAC ZA OCJENU MANIFESTACIJE 2027. (27,865 kB) OBRAZAC ZA OCJENU PROGRAMA I PROJEKATA 2027. (24,781 kB) OBRAZAC ZA PROVJERU ISPUNJAVANJA PROPISANIH UVJETA NATJEČAJA 2027 (24,001 kB) OGLEDNI PRIMJER UGOVORA_2027. (25,141 kB) PLAN NATJEČAJA 2027. (19,008 kB) POPIS OBAVEZNIH PRILOGA 2027. (23,484 kB) PRAVILNIK 1. IZMJENA (45,056 kB) PRAVILNIK 2. IZMJENA (28,405 kB) PRAVILNIK (41,224 kB) UPUTE ZA PRIJAVITELJE 2027. (48,517 kB)
 Rješenje o prijmu u službu - Referent pri Upravnom odjelu za opće poslove i imovinu Grada
 11. prosinca 2026.
 Rješenje o prijmu u službu - Referent pri Upravnom odjelu za opće poslove i imovinu Grada (208,175 kB)
@@ -102,12 +108,6 @@ Upute i obavijesti kandidatima prijavljenim na javni natječaj Referent pri Upra
 Obavijest o provođenju prethodne provjere znanja i sposobnosti kandidata Referent pri Upravnom odjelu za razvoj Grada – zadužen za komunalno gospodarstvo
 10. studenoga 2026.
 OBAVIJEST o provođenju prethodne provjere znanja i sposobnosti kandidata (291,214 kB)
-JAVNI NATJEČAJ za prijam u službu - Savjetnik pri UO za razvoj Grada - zadužen za evidenciju i naplatu
-6. studenoga 2026.
-JAVNI NATJEČAJ za prijam u službu - Savjetnik pri UO za razvoj Grada - zadužen za evidenciju i naplatu (373,032 kB)
-JAVNI NATJEČAJ za prijam u službu - Stručni suradnik pri UO za razvoj Grada
-6. studenoga 2026.
-JAVNI NATJEČAJ za prijam u službu - Stručni suradnik pri UO za razvoj Grada (376,525 kB)
 1
 2
 3
@@ -128,16 +128,16 @@ Kontakt
 Obala kralja Tomislava 1
 HR - 21300 Makarska
 Makarska
-14,7°C
-Vlažnost: 61 %
-Tlak: 1.020 hPa
-E 22,68 km/h
-pet
-13°C
+15,1°C
+Vlažnost: 73 %
+Tlak: 1.015 hPa
+SE 16,92 km/h
 sub
 12°C
 ned
-13°C
+14°C
+pon
+11°C
 Izvor: DHMZ
 Linkovi
 Mjesni odbori
@@ -190,6 +190,39 @@ E-glasnik | https://makarska.hr/e-glasnik
 Komunikacija s građanima | https://makarska.hr/komunikacija-s-gradanima
 GIS | https://gis.infokarta.hr/
 Home | https://makarska.hr/
+Javni natječaj za financiranje manifestacija/projekata/programa iz područja kulture od interesa za opće dobro iz Proračuna Grada Makarske u 2027. godini | https://makarska.hr/natjecaji-i-javni-pozivi/javni-natjecaj-za-financiranje-manifestacijaprojekataprograma-iz-podrucja-kulture-od-interesa-za-opce-dobro-iz-proracuna-grada-makarske-u-2027-godini
+JAVNI NATJEČAJ 2027. KULTURA (44,183 kB) | https://makarska.hr/media/document/11209/javni-natjecaj-2027-kultura.docx
+OBRAZAC FINANCIJSKO IZVJEŠĆE PROGRAMA, PROJEKTA, MANIFESTACIJE 2027. (24,139 kB) | https://makarska.hr/media/document/11209/obrazac-financijsko-izvjesce-programa-projekta-manifestacije-2027.xlsx
+OBRAZAC IZJAVE O NEPOSTOJANJU DVOSTRUKOG FINANCIRANJA 2027. (21,738 kB) | https://makarska.hr/media/document/11209/obrazac-izjave-o-nepostojanju-dvostrukog-financiranja-2027.docx
+OBRAZAC IZJAVE O PARTNERSTVU 2027. (21,103 kB) | https://makarska.hr/media/document/11209/obrazac-izjave-o-partnerstvu-2027.docx
+OBRAZAC OPISNO IZVJEŠĆE PROGRAMA PROJEKTA MANIFESTACIJE 2027. (26,536 kB) | https://makarska.hr/media/document/11209/obrazac-opisno-izvjesce-programa-projekta-manifestacije-2027.docx
+OBRAZAC PRORAČUNA PROGRAMA PROJEKTA MANIFESTACIJE 2027. (32,227 kB) | https://makarska.hr/media/document/11209/obrazac-proracuna-programa-projekta-manifestacije-2027.xlsx
+OBRAZAC ZA OCJENU MANIFESTACIJE PROJEKATA I PROGRAMA KULTURA 2027. (30,545 kB) | https://makarska.hr/media/document/11209/obrazac-za-ocjenu-manifestacije-projekata-i-programa-kultura-2027.docx
+OBRAZAC ZA PROVJERU ISPUNJAVANJA PROPISANIH UVJETA NATJEČAJA 2027. (23,691 kB) | https://makarska.hr/media/document/11209/obrazac-za-provjeru-ispunjavanja-propisanih-uvjeta-natjecaja-2027.docx
+OGLEDNI PRIMJER UGOVORA 2027. (25,141 kB) | https://makarska.hr/media/document/11209/ogledni-primjer-ugovora-2027.docx
+PLAN NATJEČAJA 2027. (19,084 kB) | https://makarska.hr/media/document/11209/plan-natjecaja-2027.docx
+POPIS OBAVEZNIH PRILOGA_2027. (23,499 kB) | https://makarska.hr/media/document/11209/popis-obaveznih-priloga-2027.docx
+PRAVILNIK 1. IZMJENA (45,056 kB) | https://makarska.hr/media/document/11209/pravilnik-1-izmjena.doc
+PRAVILNIK 2. IZMJENA (28,405 kB) | https://makarska.hr/media/document/11209/pravilnik-2-izmjena.docx
+PRAVILNIK (41,224 kB) | https://makarska.hr/media/document/11209/pravilnik-2018.docx
+UPUTE ZA PRIJAVITELJE 2027. (48,517 kB) | https://makarska.hr/media/document/11209/upute-za-prijavitelje-2027.docx
+Javni natječaj za financiranje programa/projekata/manifestacija od interesa za opće dobro iz Proračuna Grada Makarske u 2027. godini | https://makarska.hr/natjecaji-i-javni-pozivi/javni-natjecaj-za-financiranje-programaprojekatamanifestacija-od-interesa-za-opce-dobro-iz-proracuna-grada-makarske-u-2027-godini
+JAVNI NATJEČAJ 2027. SPORT ZDRAVSTVO I SOCIJALNA SKRB TEHNIČKA KULTURA (41,831 kB) | https://makarska.hr/media/document/11210/javni-natjecaj-2027-sport-zdravstvo-i-socijalna-skrb-tehnicka-kultura.docx
+OBRAZAC FINANCIJSKO IZVJEŠĆE PROGRAMA, PROJEKTA, MANIFESTACIJE 2027. (24,139 kB) | https://makarska.hr/media/document/11210/obrazac-financijsko-izvjesce-programa-projekta-manifestacije-2027.xlsx
+OBRAZAC IZJAVE O NEPOSTOJANJU DVOSTRUKOG FINANCIRANJA 2027. (21,738 kB) | https://makarska.hr/media/document/11210/obrazac-izjave-o-nepostojanju-dvostrukog-financiranja-2027.docx
+OBRAZAC IZJAVE O PARTNERSTVU 2027. (21,103 kB) | https://makarska.hr/media/document/11210/obrazac-izjave-o-partnerstvu-2027.docx
+OBRAZAC OPISNO IZVJEŠĆE PROGRAMA PROJEKTA MANIFESTACIJE 2027. (26,536 kB) | https://makarska.hr/media/document/11210/obrazac-opisno-izvjesce-programa-projekta-manifestacije-2027.docx
+OBRAZAC PRORAČUNA PROGRAMA PROJEKTA MANIFESTACIJE 2027. (32,227 kB) | https://makarska.hr/media/document/11210/obrazac-proracuna-programa-projekta-manifestacije-2027.xlsx
+OBRAZAC ZA OCJENU MANIFESTACIJE 2027. (27,865 kB) | https://makarska.hr/media/document/11210/obrazac-za-ocjenu-manifestacije-2027.docx
+OBRAZAC ZA OCJENU PROGRAMA I PROJEKATA 2027. (24,781 kB) | https://makarska.hr/media/document/11210/obrazac-za-ocjenu-programa-i-projekata-2027.docx
+OBRAZAC ZA PROVJERU ISPUNJAVANJA PROPISANIH UVJETA NATJEČAJA 2027 (24,001 kB) | https://makarska.hr/media/document/11210/obrazac-za-provjeru-ispunjavanja-propisanih-uvjeta-natjecaja-2027.docx
+OGLEDNI PRIMJER UGOVORA_2027. (25,141 kB) | https://makarska.hr/media/document/11210/ogledni-primjer-ugovora-2027.docx
+PLAN NATJEČAJA 2027. (19,008 kB) | https://makarska.hr/media/document/11210/plan-natjecaja-2027.docx
+POPIS OBAVEZNIH PRILOGA 2027. (23,484 kB) | https://makarska.hr/media/document/11210/popis-obaveznih-priloga-2027.docx
+PRAVILNIK 1. IZMJENA (45,056 kB) | https://makarska.hr/media/document/11210/pravilnik-1-izmjena.doc
+PRAVILNIK 2. IZMJENA (28,405 kB) | https://makarska.hr/media/document/11210/pravilnik-2-izmjena.docx
+PRAVILNIK (41,224 kB) | https://makarska.hr/media/document/11210/pravilnik-2018.docx
+UPUTE ZA PRIJAVITELJE 2027. (48,517 kB) | https://makarska.hr/media/document/11210/upute-za-prijavitelje-2027.docx
 Rješenje o prijmu u službu - Referent pri Upravnom odjelu za opće poslove i imovinu Grada | https://makarska.hr/natjecaji-i-javni-pozivi/rjesenje-o-prijmu-u-sluzbu-referent-pri-upravnom-odjelu-za-opce-poslove-i-imovinu-grada
 Rješenje o prijmu u službu - Referent pri Upravnom odjelu za opće poslove i imovinu Grada (208,175 kB) | https://makarska.hr/media/document/11205/rjesenje-o-prijmu-u-sluzbu-referent-pri-upravnom-odjelu-za-opce-poslove-i.pdf
 Rješenje o prijmu u službu - Savjetnik za evidenciju i naplatu pri Upravnom odjel za razvoj Grada | https://makarska.hr/natjecaji-i-javni-pozivi/rjesenje-o-prijmu-u-sluzbu-savjetnik-za-evidenciju-i-naplatu-pri-upravnom-odjel-za-razvoj-grada
@@ -227,10 +260,6 @@ Upute i obavijesti kandidatima prijavljenim na javni natječaj Referent pri Upra
 Upute i obavijesti kandidatima prijavljenim na javni natječaj Referent pri Upravnom odjelu za opće poslove i imovinu Grada (289,971 kB) | https://makarska.hr/media/document/11166/upute-i-obavijesti-kandidatima-prijavljenim-na-javni-natjecaj-referent-pri-uo.pdf
 Obavijest o provođenju prethodne provjere znanja i sposobnosti kandidata Referent pri Upravnom odjelu za razvoj Grada – zadužen za komunalno gospodarstvo | https://makarska.hr/natjecaji-i-javni-pozivi/obavijest-o-provodenju-prethodne-provjere-znanja-i-sposobnosti-kandidata-referent-pri-upravnom-odjelu-za-razvoj-grada-zaduzen-za-komunalno-gospodarstvo
 OBAVIJEST o provođenju prethodne provjere znanja i sposobnosti kandidata (291,214 kB) | https://makarska.hr/media/document/11164/obavijest-o-provodenju-prethodne-provjere-znanja-i-sposobnosti-kandidata.pdf
-JAVNI NATJEČAJ za prijam u službu - Savjetnik pri UO za razvoj Grada - zadužen za evidenciju i naplatu | https://makarska.hr/natjecaji-i-javni-pozivi/javni-natjecaj-za-prijam-u-sluzbu-savjetnik-pri-uo-za-razvoj-grada-zaduzen-za-evidenciju-i-naplatu
-JAVNI NATJEČAJ za prijam u službu - Savjetnik pri UO za razvoj Grada - zadužen za evidenciju i naplatu (373,032 kB) | https://makarska.hr/media/document/11158/javni-natjecaj-za-prijam-u-sluzbu-savjetnik-pri-uo-za-razvoj-grada-zaduzen-za.zip
-JAVNI NATJEČAJ za prijam u službu - Stručni suradnik pri UO za razvoj Grada | https://makarska.hr/natjecaji-i-javni-pozivi/javni-natjecaj-za-prijam-u-sluzbu-strucni-suradnik-pri-uo-za-razvoj-grada
-JAVNI NATJEČAJ za prijam u službu - Stručni suradnik pri UO za razvoj Grada (376,525 kB) | https://makarska.hr/media/document/11159/javni-natjecaj-za-prijam-u-sluzbu-strucni-suradnik-pri-uo-za-razvoj-grada.zip
 2 | https://makarska.hr/natjecaji-i-javni-pozivi?page=2&archived=0
 3 | https://makarska.hr/natjecaji-i-javni-pozivi?page=3&archived=0
 4 | https://makarska.hr/natjecaji-i-javni-pozivi?page=4&archived=0

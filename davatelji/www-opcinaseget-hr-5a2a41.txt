@@ -1,5 +1,5 @@
 URL: https://www.opcinaseget.hr/
-Snimljeno: 2026-12-18T08:06:37+00:00
+Snimljeno: 2026-12-19T04:18:26+00:00
 Naslov: Naslovnica - Općina Seget
 
 Naslovnica - Općina Seget
@@ -36,7 +36,9 @@ PROČITAJ VIŠE
 NOVOSTI
 Pročitajte najnovije objave na službenim stranicama općine Seget.
 PROČITAJ
-Poziv maturantima s područja Općine Seget za besplatan pristup aplikaciji E-pripreme za državnu maturu
+Obavijest o isplati jednokratne novčane pomoći povodom Božića
+18. prosinca 2026.
+Poziv maturantima s područja Općine Seget za besplatan pristup aplikaciji gradivo.hr za državnu maturu
 17. prosinca 2026.
 Rješenje o izvršenju uklanjanja plovila
 9. rujna 2026.
@@ -54,8 +56,6 @@ Rješenje o izvršenju uklanjanja plovila
 9. rujna 2026.
 Rješenje o izvršenju uklanjanja prikolice
 9. rujna 2026.
-Rješenje o uklanjanju plovila
-3. rujna 2026.
 Rješenje o uklanjanju plovila
 3. rujna 2026.
 Rješenje o uklanjanju plovila
@@ -136,7 +136,8 @@ Savjetovanje sa javnošću | https://www.opcinaseget.hr/savjetovanje-sa-javnoscu
 Pristup informacijama | https://www.opcinaseget.hr/pristup-informacijama/
 PROČITAJ VIŠE | http://opcinaseget.hr/demo/informacije/
 PROČITAJ | https://www.opcinaseget.hr/obavijesti/
-Poziv maturantima s područja Općine Seget za besplatan pristup aplikaciji E-pripreme za državnu maturu | https://www.opcinaseget.hr/poziv-maturantima-s-podrucja-opcine-seget-za-besplatan-pristup-aplikaciji-e-pripreme-za-drzavnu-maturu-2/
+Obavijest o isplati jednokratne novčane pomoći povodom Božića | https://www.opcinaseget.hr/obavijest-o-isplati-jednokratne-novcane-pomoci-povodom-bozica/
+Poziv maturantima s područja Općine Seget za besplatan pristup aplikaciji gradivo.hr za državnu maturu | https://www.opcinaseget.hr/poziv-maturantima-s-podrucja-opcine-seget-za-besplatan-pristup-aplikaciji-e-pripreme-za-drzavnu-maturu-2/
 Rješenje o izvršenju uklanjanja plovila | https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-7/
 Rješenje o izvršenju uklanjanja plovila | https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-6/
 Rješenje o izvršenju uklanjanja plovila | https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-plovila-5/
@@ -147,7 +148,6 @@ Rješenje o izvršenju uklanjanja plovila | https://www.opcinaseget.hr/rjesenje-
 Rješenje o izvršenju uklanjanja prikolice | https://www.opcinaseget.hr/rjesenje-o-izvrsenju-uklanjanja-prikolice/
 Rješenje o uklanjanju plovila | https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-7/
 Rješenje o uklanjanju plovila | https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-6/
-Rješenje o uklanjanju plovila | https://www.opcinaseget.hr/rjesenje-o-uklanjanju-plovila-5/
 VIŠE O IZBORIMA | http://opcinaseget.hr/demo/lokalni-izbori/
 EU FINANCIRANJE | http://opcinaseget.hr/demo/eu-financiranje/
 TZ Općine Seget | https://www.tz-seget.hr/

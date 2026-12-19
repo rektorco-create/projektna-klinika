@@ -1,5 +1,5 @@
 URL: https://www.gradsupetar.hr/objave-javni-pozivi-i-natjecaji/pozivi/
-Snimljeno: 2026-12-18T08:05:38+00:00
+Snimljeno: 2026-12-19T04:17:31+00:00
 Naslov: Javni pozivi | Grad Supetar
 
 Javni pozivi | Grad Supetar
@@ -51,7 +51,7 @@ Projekti
 Javni pozivi
 Javni poziv za poticanje razvoja poduzetništva
 Javni pozivi, Novosti / 15. prosinca 2026.
-Grad Supetar objavljuje Javni poziv vrijedan 20.000 EUR za poticanje razvoja poduzetništva. Prijaviti se mogu obrtnici te mikro, mala i srednja poduzeća sa sjedištem ili registriranom poslovnom jedinicom na području […]
+Grad Supetar objavljuje Javni poziv vrijedan 20.000 EUR za poticanje razvoja poduzetništva. Prijaviti se mogu obrtnici te mikro, mala i srednja poduzeća sa sjedištem ili registriranom poslovnom jedinicom na području
 Javni poziv za poticanje razvoja poduzetništva Više »
 Javni poziv za imenovanje prinudnog upravitelja zgrade na adresi Put Svetoga Roka 20
 Javni pozivi, Javni pozivi i natječaji / 11. studenoga 2026.
@@ -194,11 +194,11 @@ Português (Brasil)
 Українська
 Srpski
 English (UK)
-ایران
-ישראל
-Македонија
-ประเทศไทย
-Việt Nam
+فارسی
+עברית
+Македонски
+ไทย
+Tiếng Việt
 Accessibility Adjustments
 Powered by
 OneTap
