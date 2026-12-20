@@ -1,13 +1,78 @@
 {
- "dan": "2026-12-18",
- "snimljeno": "2026-12-19T07:45:13+00:00",
+ "dan": "2026-12-19",
+ "snimljeno": "2026-12-20T04:14:25+00:00",
  "razdoblje": {
-  "start": "2026-12-17T23:00:00Z",
-  "end": "2026-12-18T23:00:00Z"
+  "start": "2026-12-18T23:00:00Z",
+  "end": "2026-12-19T23:00:00Z"
  },
  "ukupno": {
   "total": 1,
-  "izvor": "stats/hits (stats/total: HTTP 404)"
+  "total_events": 0,
+  "total_utc": 1,
+  "stats": [
+   {
+    "day": "2026-12-19",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0,
+    "weekly": 1,
+    "monthly": 1
+   },
+   {
+    "day": "2026-12-20",
+    "hourly": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 1
+   }
+  ]
  },
  "stranice": {
   "hits": [
@@ -19,38 +84,6 @@
     "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
     "max": 1,
     "stats": [
-     {
-      "day": "2026-12-18",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
      {
       "day": "2026-12-19",
       "hourly": [
@@ -79,7 +112,39 @@
        0,
        0
       ],
-      "daily": 0
+      "daily": 0,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-20",
+      "hourly": [
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1
      }
     ]
    }
@@ -90,10 +155,9 @@
  "izvori": {
   "stats": [
    {
-    "id": "ig",
-    "name": "ig",
+    "name": "",
     "count": 1,
-    "ref_scheme": "c"
+    "ref_scheme": "o"
    }
   ],
   "more": false
@@ -101,8 +165,8 @@
  "drzave": {
   "stats": [
    {
-    "id": "HR",
-    "name": "Croatia",
+    "id": "BA",
+    "name": "Bosnia and Herzegovina",
     "count": 1
    }
   ],
