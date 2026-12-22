@@ -1,5 +1,5 @@
 URL: https://www.sinj.hr/natjecaji-i-javni-pozivi/
-Snimljeno: 2026-12-21T08:48:13+00:00
+Snimljeno: 2026-12-22T04:17:24+00:00
 Naslov: Natječaji i javni pozivi - Grad Sinj
 
 Natječaji i javni pozivi - Grad Sinj
@@ -67,14 +67,14 @@ E-pošta: info@sinj.hr
 Službeni glasnik Grada Sinja
 Zadnje novosti
 0
-Novi datum: Crvena jabuka u Sinju 5. siječnja 2027. godine
+Alen Islamović ove nedjelje u Sinju – večer velikih rock hitova
 21. prosinca 2026.
 0
-U Sinju upaljena četvrta adventska svijeća – svijeća ljubavi
-20. prosinca 2026.
+Grad Sinj otvara savjetovanje s javnošću oko prijedloga Godišnjeg plana upravljanja nekretninama i pokretninama u vlasništvu Grada Sinja za 2027. godinu
+21. prosinca 2026.
 0
-Zbog kiše odgođen večerašnji koncert Crvene jabuke, paljenje adventske svijeće prema najavi
-19. prosinca 2026.
+Novi datum: Crvena jabuka u Sinju 5. siječnja 2027. godine
+21. prosinca 2026.
 © 2020-2026 sinj.hr. Sva prava pridržana.
 Hrvatski
 Hrvatski
@@ -218,7 +218,7 @@ Prijavite se za najboljeg hrvatskog mladog poljoprivrednika ili poljoprivrednicu
 GDPR - Opća uredba o zaštiti osobnih podataka | http://www.sinj.hr/gdpr-zastita-osobnih-podataka/
 Pristupačnost mrežnih stranica | http://www.sinj.hr/pristupacnost-mreznih-stranica/
 Grada Sinja | http://www.sinj.hr/sluzbeni-glasnik-grada-sinja/
+0Alen Islamović ove nedjelje u Sinju – večer velikih rock hitova21. prosinca 2026. | https://www.sinj.hr/alen-islamovic-ove-nedjelje-u-sinju-vecer-velikih-rock-hitova/
+0Grad Sinj otvara savjetovanje s javnošću oko prijedloga Godišnjeg plana upravljanja nekretninama i pokretninama u vlasništvu Grada Sinja za 2027. godinu21. prosinca 2026. | https://www.sinj.hr/grad-sinj-otvara-savjetovanje-s-javnoscu-oko-prijedloga-godisnjeg-plana-upravljanja-nekretninama-i-pokretninama-u-vlasnistvu-grada-sinja-za-2027-godinu/
 0Novi datum: Crvena jabuka u Sinju 5. siječnja 2027. godine21. prosinca 2026. | https://www.sinj.hr/novi-datum-crvena-jabuka-u-sinju-5-sijecnja-2027-godine/
-0U Sinju upaljena četvrta adventska svijeća – svijeća ljubavi20. prosinca 2026. | https://www.sinj.hr/u-sinju-upaljena-cetvrta-adventska-svijeca-svijeca-ljubavi/
-0Zbog kiše odgođen večerašnji koncert Crvene jabuke, paljenje adventske svijeće prema najavi19. prosinca 2026. | https://www.sinj.hr/zbog-kise-odgoden-vecerasnji-koncert-crvene-jabuke-paljenje-adventske-svijece-prema-najavi/
 OneTap | https://wponetap.com/?utm_source=frontend-link&utm_medium=link&utm_campaign=ref-link-toolbar

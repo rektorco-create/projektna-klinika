@@ -1,5 +1,5 @@
 URL: https://razvoj.gov.hr/vijesti/8
-Snimljeno: 2026-12-21T08:46:19+00:00
+Snimljeno: 2026-12-22T04:15:33+00:00
 Naslov: Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
 
 Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
@@ -28,7 +28,8 @@ Sve teme
 Društvo i zajednica EkonomijaEU fondoviFinancijeJednakost, prava i državljanstvoKaznena djela i zakonLokalna upravaMeđunarodna pomoć i razvoj Obrana i vojskaOdgoj i obrazovanjeOkolišPlaniranje i izgradnjaPoduzetništvo i obrtPotrošačka pravaProjekti i investicijePromet i vozilaRad i mirovineRegionalni razvojStambeno zbrinjavanjeTrgovina i investicijeVanjski i europski posloviZnanost i inovacije
 Od:
 Do:
-Pronađeno 3024 vijesti.
+Pronađeno 3025 vijesti.
+Uručeni ugovori za projekte na području Istarske županije U Raši se uređuje Coworking STEAM centar, u Labinu Centar za pčelinje proizvode, apiterapiju i inovacije, a u Puli Dnevni centar za rehabilitaciju. 21.12.2026. | Pisane vijesti
 Svečano uručeno 50 novih vatrogasnih vozila za gašenje šumskih požara na brdsko-planinskim i potpomognutim područjimaProvedbom projekta značajno će se unaprijediti kapaciteti za protupožarnu zaštitu. 16.12.2026. | Pisane vijesti
 U Karlovcu održana 2. sjednica Vijeća za regionalni razvoj Teme su bile budući Višegodišnji financijski okvir Europske unije, novi Zakon o najmu stanova, Središnji registar stanovništva te razvoj socijalne infrastrukture. 15.12.2026. | Pisane vijesti
 Održana početna konferenciji programa „Zelena tranzicija“Za ulaganja u obnovljive izvore energije, otpornije lokalne energetske sustave, održivu mobilnost i bolje upravljanje zelenom tranzicijom osigurano je 35,65 milijuna eura. 11.12.2026. | Pisane vijesti
@@ -38,7 +39,6 @@ Predstavljen projekt uređenja i rekonstrukcije objekata Nastavnog nacionalnog s
 Ministrica Mikuš Žigman na konferenciji Economist Croatia SummitNa panelu se raspravljalo o razvoju i perspektivi infrastrukture ključne za povezanost i suradnju među državama i regijama. 07.12.2026. | Pisane vijesti
 U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“ Ukupna vrijednost projekta je 12,6 milijuna eura, od čega bespovratna sredstva iznose 10,7 milijuna eura. 02.12.2026. | Pisane vijesti
 Ministrica Mikuš Žigman na konferenciji „Što nakon 2027.? Hrvatska između kohezije i konkurentnosti“Naglasak će biti na produktivnosti i konkurentnosti. 01.12.2026. | Pisane vijesti
-Ministrica Mikuš Žigman: "Europskog novca će biti, neće presušiti, na najbolji način ćemo ga iskoristiti"Za Hrvatsku je predložena nacionalna omotnica u iznosu od 16,8 milijardi eura. 01.12.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -87,6 +87,7 @@ Dokumenti | https://razvoj.gov.hr/dokumenti/10
 Pristup informacijama | https://razvoj.gov.hr/pristup-informacijama/16
 Istaknute teme | https://razvoj.gov.hr/istaknute-teme/11
 Kontakti | https://razvoj.gov.hr/kontakti-1880/1880
+Uručeni ugovori za projekte na području Istarske županije | https://razvoj.gov.hr/vijesti/uruceni-ugovori-za-projekte-na-podrucju-istarske-zupanije/6259
 Svečano uručeno 50 novih vatrogasnih vozila za gašenje šumskih požara na brdsko-planinskim i potpomognutim područjima | https://razvoj.gov.hr/vijesti/svecano-uruceno-50-novih-vatrogasnih-vozila-za-gasenje-sumskih-pozara-na-brdsko-planinskim-i-potpomognutim-podrucjima/6257
 U Karlovcu održana 2. sjednica Vijeća za regionalni razvoj | https://razvoj.gov.hr/vijesti/u-karlovcu-odrzana-2-sjednica-vijeca-za-regionalni-razvoj/6256
 Održana početna konferenciji programa „Zelena tranzicija“ | https://razvoj.gov.hr/vijesti/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/6253
@@ -96,7 +97,6 @@ Predstavljen projekt uređenja i rekonstrukcije objekata Nastavnog nacionalnog s
 Ministrica Mikuš Žigman na konferenciji Economist Croatia Summit | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-konferenciji-economist-croatia-summit/6247
 U sklopu proslave Dana grada uručen ugovor za ITU projekt „Gradska knjižnica Osijek“ | https://razvoj.gov.hr/vijesti/u-sklopu-proslave-dana-grada-urucen-ugovor-za-itu-projekt-gradska-knjiznica-osijek/6244
 Ministrica Mikuš Žigman na konferenciji „Što nakon 2027.? Hrvatska između kohezije i konkurentnosti“ | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-konferenciji-sto-nakon-2027-hrvatska-izmedju-kohezije-i-konkurentnosti/6243
-Ministrica Mikuš Žigman: "Europskog novca će biti, neće presušiti, na najbolji način ćemo ga iskoristiti" | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-europskog-novca-ce-biti-nece-presusiti-na-najbolji-nacin-cemo-ga-iskoristiti/6242
 1 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3
