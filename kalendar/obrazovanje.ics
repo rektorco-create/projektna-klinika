@@ -13,7 +13,7 @@ X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:mzom-pk-1-1-20-potporna-infrastruktura-studenti-istrazivaci-rok@projekt
  naklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:Rok do 11:00: MZOM PK.1.1.20 – potporna infrastruktura za student
@@ -35,7 +35,7 @@ DESCRIPTION:Potporna infrastruktura za operaciju „Jačanje kompetencija s
  za-operaciju-jacanje-kompetencija-studenata-i-mladih-istrazivaca-za-pametn
  u-specijalizaciju-i-industrijsku-tranziciju-kod-poziva-pk-1-1-20/8080\n\nP
  omoć s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.fi
- t/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 16. 12. 
+ t/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 22. 12. 
  2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mzom-pk-1-1-20-potporna-infra
  struktura-studenti-istrazivaci.html
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:npoo-osnovne-skole-jednosmjenski-rad-grupa-1-rok@projektnaklinika.enter
  .fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Rok do 23:59: NPOO – izgradnja i dogradnja osnovnih škola za jed
@@ -78,7 +78,7 @@ DESCRIPTION:Izgradnja\, rekonstrukcija i opremanje osnovnih škola za potre
  rojektnaklinika.enter.fit/pozivi/npoo-osnovne-skole-jednosmjenski-rad-grup
  a-1.html\nSlužbena objava: https://fondovieu.gov.hr/pozivi/113\n\nPomoć 
  s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.fit/#kon
- takt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 16. 12. 2026.
+ takt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/npoo-osnovne-skole-jednosmjen
  ski-rad-grupa-1.html
 CATEGORIES:Odgoj i obrazovanje
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mdu-podrska-roditeljstvu-2027-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Rok do 15:30: MDU – projekti udruga za podršku roditeljstvu u 20
@@ -120,7 +120,7 @@ DESCRIPTION:Poziv za dodjelu bespovratnih sredstava „Projekti organizacij
  -sredstava-projekti-organizacija-civilnog-drustva-usmjerenih-podrsci-rodit
  eljstvu-u-2027-godini/7721\n\nPomoć s prijavom: rektor.co@gmail.com · ht
  tps://projektnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni tekst poz
- iva. Podaci provjereni 16. 12. 2026.
+ iva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mdu-podrska-roditeljstvu-2027
  .html
 CATEGORIES:Odgoj i obrazovanje
@@ -141,7 +141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mzom-rch-2027-kulturna-bastina-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:Rok do 14:00: MZOM / RCH 2027 – istraživanja kulturne baštine o
@@ -162,7 +162,7 @@ DESCRIPTION:Poziv na dostavu projektnih prijedloga u sklopu RCH poziva 2027
  nute-teme/natjecaji-196/poziv-na-dostavu-projektnih-prijedloga-u-sklopu-rc
  h-poziva-2027-godine/8153\n\nPomoć s prijavom: rektor.co@gmail.com · htt
  ps://projektnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni tekst pozi
- va. Podaci provjereni 16. 12. 2026.
+ va. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mzom-rch-2027-kulturna-bastin
  a.html
 CATEGORIES:Odgoj i obrazovanje
@@ -184,7 +184,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-prijevoz-studenti-s-invaliditetom-2026-2027-rok@projektnaklinika.e
  nter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Rok do 12:00: MZOM – potpora za prijevoz studenata s invaliditeto
@@ -203,7 +203,7 @@ DESCRIPTION:Javni poziv za dodjelu novčane potpore za pokriće dijela tro
  lu-novcane-potpore-za-pokrice-dijela-troskova-prijevoza-za-studente-s-inva
  liditetom-za-akademsku-godinu-2026-2027-8168/8168\n\nPomoć s prijavom: re
  ktor.co@gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodav
- an je izvorni tekst poziva. Podaci provjereni 16. 12. 2026.
+ an je izvorni tekst poziva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mzom-prijevoz-studenti-s-inva
  liditetom-2026-2027.html
 CATEGORIES:Odgoj i obrazovanje
@@ -225,7 +225,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-hrvatsko-madarski-projekti-2027-2029-rok@projektnaklinika.enter.fi
  t
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Rok: MZOM – hrvatsko-mađarski znanstveni projekti 2027.–2029.
@@ -245,7 +245,7 @@ DESCRIPTION:Natječaj za sufinanciranje znanstveno-istraživačkih projekat
  je-znanstveno-istrazivackih-projekata-u-sklopu-zajednicke-hrvatsko-madjars
  ke-suradnje-u-trajanju-od-1-rujna-2027-do-31-kolovoza-2029-godine/8175\n\n
  Pomoć s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.f
- it/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 16. 12.
+ it/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 22. 12.
   2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mzom-hrvatsko-madarski-projek
  ti-2027-2029.html
@@ -268,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mzom-eui-poslijediplomske-stipendije-2027-rok@projektnaklinika.enter.fi
  t
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:Rok: MZOM / EUI – četiri stipendije za doktorski studij na Europ
@@ -287,7 +287,7 @@ DESCRIPTION:Poziv Europskoga sveučilišnog instituta za prijave na poslije
  uropskoga-sveucilisnog-instituta-za-prijave-na-poslijediplomske-studije-za
  -2027-godinu/8149\n\nPomoć s prijavom: rektor.co@gmail.com · https://pro
  jektnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Poda
- ci provjereni 16. 12. 2026.
+ ci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mzom-eui-poslijediplomske-sti
  pendije-2027.html
 CATEGORIES:Odgoj i obrazovanje
@@ -308,7 +308,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ampeu-stipendije-kina-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
 SUMMARY:Rok: AMPEU / MZOM – stipendije NR Kine 2027./2028.
@@ -324,7 +324,7 @@ DESCRIPTION:Natječaj za stipendije Narodne Republike Kine u akademskoj god
  na objava: https://www.ampeu.hr/natjecaji/natjecaj-za-stipendije-narodne-r
  epublike-kine-u-akademskoj-godini-2027-2028\n\nPomoć s prijavom: rektor.c
  o@gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan je 
- izvorni tekst poziva. Podaci provjereni 16. 12. 2026.
+ izvorni tekst poziva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/ampeu-stipendije-kina-2027-20
  28.html
 CATEGORIES:Odgoj i obrazovanje
@@ -345,7 +345,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fulbright-specialist-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Rok: MZOM / Veleposlanstvo SAD-a – Fulbright Specialist 2027.–2
@@ -363,7 +363,7 @@ DESCRIPTION:Program „Fulbright Specialist“ u 2027. i 2028. godini\n\nDa
  žbena objava: https://mzom.gov.hr/istaknute-teme/natjecaji-196/program-fu
  lbright-specialist-u-2027-i-2028-godini/8136\n\nPomoć s prijavom: rektor.
  co@gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan je
-  izvorni tekst poziva. Podaci provjereni 16. 12. 2026.
+  izvorni tekst poziva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/fulbright-specialist-2027-202
  8.html
 CATEGORIES:Odgoj i obrazovanje
@@ -384,7 +384,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fulbright-tea-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Rok: MZOM / AMPEU – stipendije Fulbright Teaching Excellence and 
@@ -400,7 +400,7 @@ DESCRIPTION:Natječaj za stipendije iz programa Fulbright Teaching Excellen
  ov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-iz-programa-fulb
  right-teaching-excellence-and-achievement-za-2027-2028-godinu/8238\n\nPomo
  ć s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.fit/#
- kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 16. 12. 202
+ kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 22. 12. 202
  6.
 URL:https://projektnaklinika.enter.fit/pozivi/fulbright-tea-2027-2028.html
 CATEGORIES:Odgoj i obrazovanje
@@ -421,7 +421,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mzom-udzbenici-katalog-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Rok: MZOM – odobravanje udžbenika za šk. god. 2027./2028. (sred
@@ -440,7 +440,7 @@ DESCRIPTION:Javni poziv za podnošenje prijava za odobravanje korištenja u
  e-koristenja-udzbenika-u-skoli-i-uvrstavanje-udzbenika-u-katalog-odobrenih
  -udzbenika-za-sk-god-2027-2028/8116\n\nPomoć s prijavom: rektor.co@gmail.
  com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni 
- tekst poziva. Podaci provjereni 16. 12. 2026.
+ tekst poziva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mzom-udzbenici-katalog-2027-2
  028.html
 CATEGORIES:Odgoj i obrazovanje
@@ -461,7 +461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:esf-tematske-mreze-obrazovanje-2027-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Rok: Ured za udruge / ESF+ – tematske mreže udruga za obrazovanj
@@ -489,7 +489,7 @@ DESCRIPTION:Pozivi za tematske mreže za društveno-ekonomski razvoj: SF.3.
  -na-dostavu-projektnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski
  -razvoj/\n\nPomoć s prijavom: rektor.co@gmail.com · https://projektnakli
  nika.enter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provje
- reni 16. 12. 2026.
+ reni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/esf-tematske-mreze-obrazovanj
  e-2027.html
 CATEGORIES:Odgoj i obrazovanje
@@ -512,7 +512,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-europska-diploma-eued-2027-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Rok: EACEA – Erasmus+ europska diploma (EUED): zajednički studij
@@ -531,7 +531,7 @@ DESCRIPTION:European Degree Exploratory Action (ERASMUS-EDU-2026-EUED)\n\nD
  s/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2026
  -EUED\n\nPomoć s prijavom: rektor.co@gmail.com · https://projektnaklinik
  a.enter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjeren
- i 16. 12. 2026.
+ i 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/erasmus-europska-diploma-eued
  -2027.html
 CATEGORIES:Odgoj i obrazovanje
@@ -552,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:erasmus-2027-mobilnost-ka1-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
 SUMMARY:Rok do 12:00: Erasmus+ 2027 – mobilnost (KA1): škole\, strukovno
@@ -576,7 +576,7 @@ DESCRIPTION:Poziv na podnošenje prijedloga za program Erasmus+ za 2027. go
  ava: https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-prijedloga-za-prog
  ram-erasmus-za-2027-godinu\n\nPomoć s prijavom: rektor.co@gmail.com · ht
  tps://projektnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni tekst poz
- iva. Podaci provjereni 16. 12. 2026.
+ iva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/erasmus-2027-mobilnost-ka1.ht
  ml
 CATEGORIES:Odgoj i obrazovanje
@@ -597,7 +597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mzom-british-scholarship-trust-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Rok: MZOM / AMPEU – stipendije British Scholarship Trusta za istr
@@ -615,7 +615,7 @@ DESCRIPTION:Natječaj za stipendije zaklade „British Scholarship Trust“
  za-stipendije-zaklade-british-scholarship-trust-za-istrazivacki-boravak-u-
  velikoj-britaniji-u-akademskoj-godini-2027-2028/8231\n\nPomoć s prijavom:
   rektor.co@gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjero
- davan je izvorni tekst poziva. Podaci provjereni 16. 12. 2026.
+ davan je izvorni tekst poziva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mzom-british-scholarship-trus
  t-2027-2028.html
 CATEGORIES:Odgoj i obrazovanje
@@ -635,8 +635,52 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:mzom-hr-austrija-znanstveni-projekti-2027-2029-rok@projektnaklinika.ent
+ er.fit
+DTSTAMP:20261222T064001Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Rok: MZOM – hrvatsko-austrijski znanstveni projekti 2027.–2029.
+DESCRIPTION:Natječaj za prijavu zajedničkih projekata u sklopu znanstveno
+ -tehničke suradnje između Hrvatske i Austrije za 2027. – 2029.\n\nDava
+ telj: Ministarstvo znanosti\, obrazovanja i mladih (s austrijske strane Oe
+ AD)\nRok: 3. 3. 2027. (sat nije naveden)\nIznos: do 7.000 € s hrvatske s
+ trane za dvije godine (3.500 € godišnje)\, od toga do 500 € godišnje
+  za materijalne troškove u opravdanim slučajevima\nTko se može prijavit
+ i: znanstvenici zaposleni na neodređeno vrijeme na ustanovi iz sustava zn
+ anosti i visokog obrazovanja\, najmanje na radnom mjestu znanstvenog surad
+ nika\, docenta ili profesora stručnog studija\, s aktivnim projektom\; sa
+ mo nova partnerstva\n\nŠto se financira:\n– putovanja i boravke znanstv
+ enika u zajedničkom projektu\n– troškove smještaja i dnevnica hrvatsk
+ ih istraživača\n– materijalne troškove provedbe (do 500 € godišnje
+ )\n\nDetalji na Projektnoj klinici: https://projektnaklinika.enter.fit/poz
+ ivi/mzom-hr-austrija-znanstveni-projekti-2027-2029.html\nSlužbena objava:
+  https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-prijavu-zaje
+ dnickih-projekata-u-sklopu-znanstveno-tehnicke-suradnje-izmedju-hrvatske-i
+ -austrije-za-2027-2029/8271\n\nPomoć s prijavom: rektor.co@gmail.com · h
+ ttps://projektnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni tekst po
+ ziva. Podaci provjereni 22. 12. 2026.
+URL:https://projektnaklinika.enter.fit/pozivi/mzom-hr-austrija-znanstveni-p
+ rojekti-2027-2029.html
+CATEGORIES:Odgoj i obrazovanje
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Za 7 dana ističe rok: MZOM – hrvatsko-austrijski znanstveni 
+ projekti 2027.–2029.
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sutra ističe rok: MZOM – hrvatsko-austrijski znanstveni proj
+ ekti 2027.–2029.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:erasmus-2027-partnerstva-ka2-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
 SUMMARY:Rok do 12:00: Erasmus+ 2027 – suradnička i mala partnerstva (KA2
@@ -659,7 +703,7 @@ DESCRIPTION:Poziv na podnošenje prijedloga za program Erasmus+ za 2027. go
  \nSlužbena objava: https://www.ampeu.hr/natjecaji/poziv-na-podnosenje-pri
  jedloga-za-program-erasmus-za-2027-godinu\n\nPomoć s prijavom: rektor.co@
  gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan je iz
- vorni tekst poziva. Podaci provjereni 16. 12. 2026.
+ vorni tekst poziva. Podaci provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/erasmus-2027-partnerstva-ka2.
  html
 CATEGORIES:Odgoj i obrazovanje
@@ -680,7 +724,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ampeu-stipendije-rumunjska-2027-2028-rok@projektnaklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
 SUMMARY:Rok: AMPEU / MZOM – stipendije Rumunjske 2027./2028. (studij\, lj
@@ -698,8 +742,8 @@ DESCRIPTION:Natječaj za stipendije Rumunjske u akademskoj godini 2027./202
  u-stipendije-rumunjska-2027-2028.html\nSlužbena objava: https://www.ampeu
  .hr/natjecaji/natjecaj-za-stipendije-rumunjske-u-akademskoj-godini-2027-20
  28\n\nPomoć s prijavom: rektor.co@gmail.com · https://projektnaklinika.e
- nter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 1
- 6. 12. 2026.
+ nter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 2
+ 2. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/ampeu-stipendije-rumunjska-20
  27-2028.html
 CATEGORIES:Odgoj i obrazovanje
@@ -721,7 +765,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:mingo-kompetencije-nastavnika-mentora-strukovno-obrazovanje-rok@projekt
  naklinika.enter.fit
-DTSTAMP:20261219T064417Z
+DTSTAMP:20261222T064001Z
 DTSTART;VALUE=DATE:20280630
 DTEND;VALUE=DATE:20280701
 SUMMARY:Rok: MINGO – kompetencije nastavnika i mentora u strukovnim škol
@@ -739,7 +783,7 @@ DESCRIPTION:Javni poziv „Jačanje stručnih kompetencija nastavnika i men
  tjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i
  -natjecaji/7390\n\nPomoć s prijavom: rektor.co@gmail.com · https://proje
  ktnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci
-  provjereni 16. 12. 2026.
+  provjereni 22. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/mingo-kompetencije-nastavnika
  -mentora-strukovno-obrazovanje.html
 CATEGORIES:Odgoj i obrazovanje

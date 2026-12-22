@@ -1,5 +1,5 @@
 {
-  "provjereno": "2026-12-21",
+  "provjereno": "2026-12-22",
   "pozivi": [
     {
       "slug": "mzom-pk-1-1-20-potporna-infrastruktura-studenti-istrazivaci",
@@ -20,6 +20,24 @@
       "provjereno": "2026-12-20"
     },
     {
+      "slug": "sduhirh-stipendije-studentima-2026-2027",
+      "podrucje": "red",
+      "kratko": "SDUHIRH – stipendije studentima, pripadnicima hrvatskog naroda izvan RH 2026./2027.",
+      "naziv": "Javni natječaj za dodjelu stipendija studentima – pripadnicima hrvatskog naroda izvan Republike Hrvatske – za akademsku godinu 2026./2027.",
+      "davatelj": "Središnji državni ured za Hrvate izvan Republike Hrvatske",
+      "rok": "2027-01-20",
+      "rok_tekst": "prijave od 21. 12. 2026. do 20. 1. 2027. (elektronički i papirnato; sat nije naveden)",
+      "iznos": "175 € mjesečno kroz 10 mjeseci; ukupno 2000 stipendija (300 za studij u RH, 1500 u BiH, 30 u Crnoj Gori, 5 na Kosovu, 15 u Sjevernoj Makedoniji, 150 u Srbiji)",
+      "prijavitelji": "redoviti studenti – pripadnici hrvatskog naroda izvan RH upisani na visoka učilišta u RH ili javna visoka učilišta u BiH, Crnoj Gori, Kosovu, Sjevernoj Makedoniji i Srbiji",
+      "prijava": "e-prijava na eprijave-hrvatiizvanrh.gov.hr uz učitanu dokumentaciju te izvornik potpisane Izjave prijavitelja o točnosti podataka poštom ili osobno na adresu Ureda (Ulica Pavla Šubića 29, Zagreb)",
+      "financira": [
+        "stipendije za studij u Republici Hrvatskoj",
+        "stipendije za studij u BiH, Crnoj Gori, Kosovu, Sjevernoj Makedoniji i Srbiji"
+      ],
+      "izvor": "https://hrvatiizvanrh.gov.hr/natjecaji-574/javni-natjecaj-za-dodjelu-stipendija-studentima-pripadnicima-hrvatskog-naroda-izvan-republike-hrvatske-za-akademsku-godinu-2026-2027/6591",
+      "provjereno": "2026-12-22"
+    },
+    {
       "slug": "fulbright-specialist-2027-2028",
       "podrucje": "teal",
       "kratko": "MZOM / Veleposlanstvo SAD-a – Fulbright Specialist 2027.–2028.",
@@ -36,6 +54,25 @@
       ],
       "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/program-fulbright-specialist-u-2027-i-2028-godini/8136",
       "provjereno": "2026-12-20"
+    },
+    {
+      "slug": "mzom-hr-austrija-znanstveni-projekti-2027-2029",
+      "podrucje": "teal",
+      "kratko": "MZOM – hrvatsko-austrijski znanstveni projekti 2027.–2029.",
+      "naziv": "Natječaj za prijavu zajedničkih projekata u sklopu znanstveno-tehničke suradnje između Hrvatske i Austrije za 2027. – 2029.",
+      "davatelj": "Ministarstvo znanosti, obrazovanja i mladih (s austrijske strane OeAD)",
+      "rok": "2027-03-03",
+      "rok_tekst": "3. 3. 2027. (sat nije naveden)",
+      "iznos": "do 7.000 € s hrvatske strane za dvije godine (3.500 € godišnje), od toga do 500 € godišnje za materijalne troškove u opravdanim slučajevima",
+      "prijavitelji": "znanstvenici zaposleni na neodređeno vrijeme na ustanovi iz sustava znanosti i visokog obrazovanja, najmanje na radnom mjestu znanstvenog suradnika, docenta ili profesora stručnog studija, s aktivnim projektom; samo nova partnerstva",
+      "prijava": "potpisani obrasci u PDF-u s prilozima e-poštom MZOM-u (pisarnica@mzom.hr i marija.crnic@mzom.hr); austrijski partner istodobno se prijavljuje OeAD-u",
+      "financira": [
+        "putovanja i boravke znanstvenika u zajedničkom projektu",
+        "troškove smještaja i dnevnica hrvatskih istraživača",
+        "materijalne troškove provedbe (do 500 € godišnje)"
+      ],
+      "izvor": "https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-prijavu-zajednickih-projekata-u-sklopu-znanstveno-tehnicke-suradnje-izmedju-hrvatske-i-austrije-za-2027-2029/8271",
+      "provjereno": "2026-12-22"
     },
     {
       "slug": "mingo-kompetencije-nastavnika-mentora-strukovno-obrazovanje",
