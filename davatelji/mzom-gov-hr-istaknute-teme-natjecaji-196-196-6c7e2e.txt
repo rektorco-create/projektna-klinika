@@ -1,5 +1,5 @@
 URL: https://mzom.gov.hr/istaknute-teme/natjecaji-196/196
-Snimljeno: 2026-12-22T08:44:50+00:00
+Snimljeno: 2026-12-23T04:14:18+00:00
 Naslov: Ministarstvo znanosti, obrazovanja i mladih - Natječaji
 
 Ministarstvo znanosti, obrazovanja i mladih - Natječaji
@@ -48,7 +48,8 @@ Pozivi na intervju
 Javna objava rješenja
 Od:
 Do:
-Pronađeno 1579 natječaja.
+Pronađeno 1580 natječaja.
+Javni poziv za prijavu kandidata za predsjednika i članove Upravnog vijeća Agencije za odgoj i obrazovanjeRok: 5. siječnja 2027. 22.12.2026. | Javni pozivi | Stručna i radna tijela i povjerenstva
 Natječaj za prijavu zajedničkih projekata u sklopu znanstveno-tehničke suradnje između Hrvatske i Austrije za 2027. - 2029.Rok: 3. ožujka 2027. 21.12.2026. | Natječaji | Međunarodna suradnja
 Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima)Produljenje roka: 31. prosinca 2026. 21.12.2026. | Javni pozivi | Znanost i tehnologija
 Javni poziv za predlaganje članova stručnih povjerenstava za prosudbu udžbenika za osnovnu i srednju školu za šk. god. 2027./2028.Rok: 31. svibnja 2027. 18.12.2026. | Javni pozivi | Stručna i radna tijela i povjerenstva
@@ -58,7 +59,6 @@ Obavijest o odobrenoj financijskoj potpori izdavanju znanstvenih knjiga i visoko
 Rezultati Javnog poziva za dodjelu državnih stipendija u STEM područjima znanosti za akademsku godinu 2026./2027.Rok: 24. prosinca 2026. do 10 sati 17.12.2026. | Javni pozivi | Stipendije
 Javni poziv za iskaz interesa sektorskih stručnjaka za sudjelovanje u radu povjerenstava za vrednovanje zahtjeva za upis standarda kvalifikacija i skupova ishoda učenja u Registar Hrvatskoga kvalifikacijskog okviraRok: 31. siječnja 2027. 15.12.2026. | Javni pozivi | Odgoj i obrazovanje
 Javni natječaj za dodjelu Državne nagrade tehničke kulture Faust Vrančić za 2026. godinuRok: 15. siječnja 2027. 15.12.2026. | Natječaji | Odgoj i obrazovanje
-Poziv na iskaz interesa za individualne konzultantske usluge u funkciji Administrativnog suradnika za ugovaranjeRok: 28. prosinca 2026. 14.12.2026. | Javni pozivi | Znanost i tehnologija
 « Prethodna
 1
 2
@@ -109,6 +109,7 @@ Istaknute teme | https://mzom.gov.hr/istaknute-teme/11
 Kontakti | https://mzom.gov.hr/kontakti/177
 Ustanove | https://mzom.gov.hr/ustanove/103
 HITNI KONTAKTI | https://mzom.gov.hr/hitni-kontakti/3611
+Javni poziv za prijavu kandidata za predsjednika i članove Upravnog vijeća Agencije za odgoj i obrazovanje | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-prijavu-kandidata-za-predsjednika-i-clanove-upravnog-vijeca-agencije-za-odgoj-i-obrazovanje-8274/8274
 Natječaj za prijavu zajedničkih projekata u sklopu znanstveno-tehničke suradnje između Hrvatske i Austrije za 2027. - 2029. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-prijavu-zajednickih-projekata-u-sklopu-znanstveno-tehnicke-suradnje-izmedju-hrvatske-i-austrije-za-2027-2029/8271
 Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima) | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima-8261/8261
 Javni poziv za predlaganje članova stručnih povjerenstava za prosudbu udžbenika za osnovnu i srednju školu za šk. god. 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-predlaganje-clanova-strucnih-povjerenstava-za-prosudbu-udzbenika-za-osnovnu-i-srednju-skolu-za-sk-god-2027-2028/8265
@@ -118,7 +119,6 @@ Obavijest o odobrenoj financijskoj potpori izdavanju znanstvenih knjiga i visoko
 Rezultati Javnog poziva za dodjelu državnih stipendija u STEM područjima znanosti za akademsku godinu 2026./2027. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/rezultati-javnog-poziva-za-dodjelu-drzavnih-stipendija-u-stem-podrucjima-znanosti-za-akademsku-godinu-2026-2027/8257
 Javni poziv za iskaz interesa sektorskih stručnjaka za sudjelovanje u radu povjerenstava za vrednovanje zahtjeva za upis standarda kvalifikacija i skupova ishoda učenja u Registar Hrvatskoga kvalifikacijskog okvira | https://mzom.gov.hr/istaknute-teme/natjecaji-196/8249
 Javni natječaj za dodjelu Državne nagrade tehničke kulture Faust Vrančić za 2026. godinu | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-natjecaj-za-dodjelu-drzavne-nagrade-tehnicke-kulture-faust-vrancic-za-2026-godinu/8248
-Poziv na iskaz interesa za individualne konzultantske usluge u funkciji Administrativnog suradnika za ugovaranje | https://mzom.gov.hr/istaknute-teme/natjecaji-196/poziv-na-iskaz-interesa-za-individualne-konzultantske-usluge-u-funkciji-administrativnog-suradnika-za-ugovaranje/8240
 1 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

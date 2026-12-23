@@ -1,5 +1,5 @@
 URL: https://hamagbicro.hr/vijesti-i-najave/
-Snimljeno: 2026-12-22T08:48:35+00:00
+Snimljeno: 2026-12-23T04:15:42+00:00
 Naslov: Vijesti i najave | HAMAG BICRO
 
 Vijesti i najave | HAMAG BICRO
@@ -68,6 +68,9 @@ PODRŠKA RAZVOJU POSLOVANJA
 MEĐUNARODNA SURADNJA
 SVE
 Vijesti i najave
+ZAJMOVI ZA INDUSTRIJSKU TRANZICIJU - OBAVIJEST O ZATVARANJU ZAPRIMANJA ZAHTJEVA ZA REGIJU JADRANSKA HRVATSKA
+22. prosinca 2026.
+Vijesti i najave
 Naša agencija udružila je snage s europskim partnerima na razvoju rješenja temeljenih na promatranju iz svemira
 18. prosinca 2026.
 Vijesti i najave
@@ -124,9 +127,6 @@ HAMAG-BICRO na Zagreb financijskom forumu: Jamstva kao poticaj rastu i razvoju p
 Vijesti i najave
 Više od 1,8 milijardi eura za europske inovacije: objavljen EIC Radni program za 2027. godinu
 9. studenoga 2026.
-Financijski instrumenti
-Zatvaranje programa Zajmovi za socijalne usluge u zajednici
-4. studenoga 2026.
 1
 2
 3
@@ -242,6 +242,7 @@ BESPOVRATNE POTPORE | https://hamagbicro.hr/vijesti-i-najave/bespovratne-potpore
 PODRŠKA RAZVOJU POSLOVANJA | https://hamagbicro.hr/vijesti-i-najave/podrska-razvoju-poslovanja
 MEĐUNARODNA SURADNJA | https://hamagbicro.hr/vijesti-i-najave/medunarodna-suradnja/
 SVE | https://hamagbicro.hr/vijesti-i-najave/
+ZAJMOVI ZA INDUSTRIJSKU TRANZICIJU - OBAVIJEST O ZATVARANJU ZAPRIMANJA ZAHTJEVA ZA REGIJU JADRANSKA HRVATSKA | https://hamagbicro.hr/zajmovi-za-industrijsku-tranziciju-obavijest-o-zatvaranju-zaprimanja-zahtjeva-za-regiju-jadranska-hrvatska/
 Naša agencija udružila je snage s europskim partnerima na razvoju rješenja temeljenih na promatranju iz svemira | https://hamagbicro.hr/nasa-agencija-udruzila-je-snage-s-europskim-partnerima-na-razvoju-rjesenja-temeljenih-na-promatranju-iz-svemira/
 Potpisani sporazumi s 11 banaka za provedbu Portfeljnog jamstva za poljoprivredu | https://hamagbicro.hr/potpisani-sporazumi-s-11-banaka-za-provedbu-portfeljnog-jamstva-za-poljoprivredu/
 Obavijest o produljenju roka za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (TIV-ovima) | https://hamagbicro.hr/obavijest-o-produljenju-roka-za-iskaz-interesa-za-clanstvo-u-tematskim-inovacijskim-vijecima-tiv-ovima/
@@ -261,7 +262,6 @@ OBAVIJEST O PRIVREMENOJ NEDOSTUPNOSTI SUSTAVA ZA ON-LINE PRIJAVE ZA ZAJMOVE ZA I
 Konstituirana Tematska inovacijska vijeća – novi poticaj istraživanju i razvoju inovacija u Hrvatskoj | https://hamagbicro.hr/konstituirana-tematska-inovacijska-vijeca-novi-poticaj-istrazivanju-i-razvoju-hrvatskoj/
 HAMAG-BICRO na Zagreb financijskom forumu: Jamstva kao poticaj rastu i razvoju poduzetništva | https://hamagbicro.hr/hamag-bicro-na-zagreb-financijskom-forumu-jamstva-kao-poticaj-rastu-i-razvoju-poduzetnistva/
 Više od 1,8 milijardi eura za europske inovacije: objavljen EIC Radni program za 2027. godinu | https://hamagbicro.hr/vise-od-18-milijardi-eura-za-europske-inovacije-objavljen-eic-radni-program-za-2027-godinu/
-Zatvaranje programa Zajmovi za socijalne usluge u zajednici | https://hamagbicro.hr/zatvaranje-programa-zajmovi-za-socijalne-usluge-u-zajednici/
 1 | https://hamagbicro.hr/vijesti-i-najave/
 2 | https://hamagbicro.hr/vijesti-i-najave/page/2/
 3 | https://hamagbicro.hr/vijesti-i-najave/page/3/

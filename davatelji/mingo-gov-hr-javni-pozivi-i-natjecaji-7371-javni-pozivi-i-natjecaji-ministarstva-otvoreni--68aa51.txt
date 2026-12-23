@@ -1,5 +1,5 @@
 URL: https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/javni-pozivi-i-natjecaji-ministarstva/otvoreni-javni-pozivi-i-natjecaji/7390
-Snimljeno: 2026-12-22T08:47:39+00:00
+Snimljeno: 2026-12-23T04:14:52+00:00
 Naslov: Ministarstvo gospodarstva - Otvoreni javni pozivi i natječaji
 
 Ministarstvo gospodarstva - Otvoreni javni pozivi i natječaji
@@ -1778,7 +1778,7 @@ Vijesti | https://mingo.gov.hr/vijesti/8
 O Ministarstvu | https://mingo.gov.hr/o-ministarstvu-1065/1065
 Dokumenti | https://mingo.gov.hr/dokumenti/4937
 Pristup informacijama | https://mingo.gov.hr/pristup-informacijama-4924/4924
-Istaknute teme | https://mingo.gov.hr/istaknute-teme/4928
+Istaknute teme | https://mingo.gov.hr/istaknute-teme-4928/4928
 E-servisi | https://mingo.gov.hr/e-servisi/6939
 Javni pozivi i natječaji | https://mingo.gov.hr/javni-pozivi-i-natjecaji-7371/7371
 Kontakti | https://mingo.gov.hr/kontakti-4929/4929
