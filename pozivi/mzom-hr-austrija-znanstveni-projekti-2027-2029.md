@@ -20,4 +20,4 @@
 - Službena objava: https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-prijavu-zajednickih-projekata-u-sklopu-znanstveno-tehnicke-suradnje-izmedju-hrvatske-i-austrije-za-2027-2029/8271
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/mzom-hr-austrija-znanstveni-projekti-2027-2029.html
 
-Podaci provjereni 22. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 24. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).

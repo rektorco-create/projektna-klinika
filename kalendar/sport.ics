@@ -11,50 +11,8 @@ X-WR-TIMEZONE:Europe/Zagreb
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:npoo-skolske-sportske-dvorane-grupa-2-rok@projektnaklinika.enter.fit
-DTSTAMP:20261223T081958Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:Rok do 23:59: NPOO – izgradnja i opremanje školskih sportskih dv
- orana (Grupa 2)
-DESCRIPTION:Izgradnja\, rekonstrukcija i opremanje osnovnih škola za potre
- be jednosmjenskog rada i cjelodnevne škole – Grupa 2: školske sportske
-  dvorane (NPOO.C3.1.R1-I2.01)\n\nDavatelj: Ministarstvo znanosti\, obrazov
- anja i mladih – Nacionalni plan oporavka i otpornosti (NPOO)\nRok: 31. 1
- 2. 2026. u 23:59 (otvoreni poziv\; prijave se obrađuju redom zaprimanja\,
-  poziv se obustavlja kad zatraženi iznos dosegne 120 % alokacije)\nIznos:
-  50.000 – 6.000.000 € po projektu\; ukupno 200.877.596 €\nTko se mo
- že prijaviti: jedinice lokalne i područne (regionalne) samouprave kao os
- nivači osnovnih škola (i ministarstva)\; škola je partner\n\nŠto se fi
- nancira:\n– izgradnja i opremanje školskih sportskih dvorana za jednosm
- jenske škole i cjelodnevnu školu\n– zajedničko korištenje dvorane za
-  školu i lokalnu zajednicu donosi bodove\n\nDetalji na Projektnoj klinici
- : https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane-
- grupa-2.html\nSlužbena objava: https://fondovieu.gov.hr/pozivi/114\n\nPom
- oć s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.fit/
- #kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 22. 12. 20
- 26.
-URL:https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane
- -grupa-2.html
-CATEGORIES:Sport
-TRANSP:TRANSPARENT
-STATUS:CONFIRMED
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Za 7 dana ističe rok: NPOO – izgradnja i opremanje školskih
-  sportskih dvorana (Grupa 2)
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Sutra ističe rok: NPOO – izgradnja i opremanje školskih spo
- rtskih dvorana (Grupa 2)
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:erasmus-2027-sport-rok@projektnaklinika.enter.fit
-DTSTAMP:20261223T081958Z
+DTSTAMP:20261224T063910Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
 SUMMARY:Rok do 17:00: Erasmus+ 2027 – sport: lokalna sportska događanja\
@@ -75,7 +33,7 @@ DESCRIPTION:Poziv na podnošenje prijedloga za program Erasmus+ za 2027. go
  html\nSlužbena objava: https://www.ampeu.hr/natjecaji/poziv-na-podnosenje
  -prijedloga-za-program-erasmus-za-2027-godinu\n\nPomoć s prijavom: rektor
  .co@gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan j
- e izvorni tekst poziva. Podaci provjereni 22. 12. 2026.
+ e izvorni tekst poziva. Podaci provjereni 24. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/erasmus-2027-sport.html
 CATEGORIES:Sport
 TRANSP:TRANSPARENT
@@ -90,6 +48,48 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Sutra ističe rok: Erasmus+ 2027 – sport: lokalna sportska do
  gađanja\, mobilnost osoblja\, partnerstva
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:npoo-skolske-sportske-dvorane-grupa-2-rok@projektnaklinika.enter.fit
+DTSTAMP:20261224T063910Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Rok do 23:59: NPOO – izgradnja i opremanje školskih sportskih dv
+ orana (Grupa 2)
+DESCRIPTION:Izgradnja\, rekonstrukcija i opremanje osnovnih škola za potre
+ be jednosmjenskog rada i cjelodnevne škole – Grupa 2: školske sportske
+  dvorane (NPOO.C3.1.R1-I2.01)\n\nDavatelj: Ministarstvo znanosti\, obrazov
+ anja i mladih – Nacionalni plan oporavka i otpornosti (NPOO)\nRok: 31. 3
+ . 2027. u 23:59 (produljeno 15. izmjenom Poziva od 23. 12. 2026.\; otvoren
+ i poziv\, prijave se obrađuju redom zaprimanja\, poziv se obustavlja kad 
+ zatraženi iznos dosegne 120 % alokacije)\nIznos: 50.000 – 6.000.000 €
+  po projektu\; ukupno 210.877.596 €\nTko se može prijaviti: jedinice lo
+ kalne i područne (regionalne) samouprave kao osnivači osnovnih škola (i
+  ministarstva)\; škola je partner\n\nŠto se financira:\n– izgradnja i 
+ opremanje školskih sportskih dvorana za jednosmjenske škole i cjelodnevn
+ u školu\n– zajedničko korištenje dvorane za školu i lokalnu zajednic
+ u donosi bodove\n\nDetalji na Projektnoj klinici: https://projektnaklinika
+ .enter.fit/pozivi/npoo-skolske-sportske-dvorane-grupa-2.html\nSlužbena ob
+ java: https://fondovieu.gov.hr/pozivi/114\n\nPomoć s prijavom: rektor.co@
+ gmail.com · https://projektnaklinika.enter.fit/#kontakt\nMjerodavan je iz
+ vorni tekst poziva. Podaci provjereni 24. 12. 2026.
+URL:https://projektnaklinika.enter.fit/pozivi/npoo-skolske-sportske-dvorane
+ -grupa-2.html
+CATEGORIES:Sport
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Za 7 dana ističe rok: NPOO – izgradnja i opremanje školskih
+  sportskih dvorana (Grupa 2)
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sutra ističe rok: NPOO – izgradnja i opremanje školskih spo
+ rtskih dvorana (Grupa 2)
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
