@@ -1,5 +1,5 @@
 URL: https://fondovieu.gov.hr/pozivi
-Snimljeno: 2026-12-23T08:41:22+00:00
+Snimljeno: 2026-12-24T04:14:22+00:00
 Naslov: Pozivi - NPOO (Nacionalni plan oporavka i otpornosti) - fondovieu.gov.hr
 
 Pozivi - NPOO (Nacionalni plan oporavka i otpornosti) - fondovieu.gov.hr
@@ -59,7 +59,7 @@ Izgradnja, rekonstrukcija i opremanje osnovnih škola za potrebe jednosmjenskog 
 Tip natječaja:
 Otvoreni poziv
 Rok za prijave:
-31.12.26, 23:59.
+31.03.27, 23:59.
 Započni prijavu
 Pogledaj detalje
 Kod poziva:
@@ -70,7 +70,7 @@ Izgradnja, rekonstrukcija i opremanje osnovnih škola za potrebe jednosmjenskog 
 Tip natječaja:
 Otvoreni poziv
 Rok za prijave:
-31.12.26, 23:59.
+31.03.27, 23:59.
 Započni prijavu
 Pogledaj detalje
 Kod poziva:
@@ -147,7 +147,7 @@ Vaučer br.:
 Otvoreni poziv
 07.07.23, 15:00
 07.08.23, 09:00
-31.12.26, 23:59
+31.03.27, 23:59
 Započni prijavu
 Izgradnja, rekonstrukcija i opremanje osnovnih škola za potrebe jednosmjenskog rada i cjelodnevne škole_Grupa 2
 NPOO.C3.1.R1-I2.01
@@ -156,7 +156,7 @@ Vaučer br.:
 Otvoreni poziv
 07.07.23, 15:00
 07.08.23, 09:00
-31.12.26, 23:59
+31.03.27, 23:59
 Započni prijavu
 Razvoj okvira za osiguranje adekvatnih vještina u kontekstu zelenih poslova potrebnih za obnovu nakon potresa
 NPOO.C6.1.R2.01

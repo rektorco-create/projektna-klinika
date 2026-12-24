@@ -1,5 +1,5 @@
 URL: https://aem.hr/
-Snimljeno: 2026-12-23T08:42:51+00:00
+Snimljeno: 2026-12-24T04:15:59+00:00
 Naslov: Agencija za medije
 
 Agencija za medije
@@ -50,7 +50,7 @@ Istraživanja i publikacije
 Međunarodne aktivnosti
 Političko oglašavanje
 Podaci o medijima
-Javno savjetovanje o nacrtu Pravilnika o upisniku pravnih zastupnika pružatelja usluga političkog oglašavanja
+Javno savjetovanje o nacrtu Pravilnika o sadržaju, obliku i načinu izvršenja izvješća o ostvarenim prihodima
 Medijske usluge
 Televizija
 Radio
@@ -71,12 +71,12 @@ Tko smo?
 Što radimo?
 Vijesti
 Pretražite najnovije vijesti
+23/12/2026
+Javno savjetovanje o nacrtu Pravilnika o sadržaju, obliku i na…
+23/12/2026
+Dodijeljena koncesija Super radiju, Radio Vinkovcima i Slavons…
 21/12/2026
 Objavljena Obavijest o namjeri davanja koncesije za obavljanje…
-15/12/2026
-Mišljenje EBMS-a o akviziciji tvrtke Adria News
-10/12/2026
-Vijeće otvorilo ponude temeljem Obavijesti broj 6/26
 Zapisnici sa
 sjednica Vijeća
 Prazan paragraf
@@ -163,13 +163,13 @@ AEM Javna objava informacija o trošenju sredstava | https://aem.hr/aem-javna-ob
 Vijesti | https://aem.hr/vijesti/
 Vijesti | https://aem.hr/vijesti-gradani/
 Podaci o medijima | https://aem.hr/podaci-mediji/
-Javno savjetovanje o nacrtu Pravilnika o upisniku pravnih zastupnika pružatelja usluga političkog oglašavanja | https://aem.hr/blog/2026/12/04/javno-savjetovanje-o-nacrtu-pravilnika-o-upisniku-pravnih-zastupnika-pruzatelja-usluga-politickog-oglasavanja/
+Javno savjetovanje o nacrtu Pravilnika o sadržaju, obliku i načinu izvršenja izvješća o ostvarenim prihodima | https://aem.hr/blog/2026/12/23/javno-savjetovanje-o-pravilniku-o-sadrzaju-obliku-i-nacinu-izvrsenja-izvjesca-o-ostvarenim-prihodima/
 Tko smo? | https://aem.hr/tko-smo/
 Što radimo? | https://aem.hr/sto-radimo/
 Pretražite najnovije vijesti | https://aem.hr/vijesti/
+23/12/2026Javno savjetovanje o nacrtu Pravilnika o sadržaju, obliku i na… | https://aem.hr/blog/2026/12/23/javno-savjetovanje-o-pravilniku-o-sadrzaju-obliku-i-nacinu-izvrsenja-izvjesca-o-ostvarenim-prihodima/
+23/12/2026Dodijeljena koncesija Super radiju, Radio Vinkovcima i Slavons… | https://aem.hr/blog/2026/12/23/dodijeljena-koncesija-super-radiju-radio-vinkovcima-i-slavonskom-radiju/
 21/12/2026Objavljena Obavijest o namjeri davanja koncesije za obavljanje… | https://aem.hr/blog/2026/12/21/objavljena-obavijest-o-namjeri-davanja-koncesije-za-obavljanje-djelatnosti-pruzanja-medijske-usluge-televizije/
-15/12/2026Mišljenje EBMS-a o akviziciji tvrtke Adria News | https://aem.hr/blog/2026/12/15/misljenje-ebms-a-o-akviziciji-adria-news/
-10/12/2026Vijeće otvorilo ponude temeljem Obavijesti broj 6/26 | https://aem.hr/blog/2026/12/10/vijece-otvorilo-ponude-temeljem-obavijesti-broj-6-26/
 Zapisnici sasjednica Vijeća | https://aem.hr/kategorija/sjednice-vijeca/
 AEM | https://www.youtube.com/channel/UC-31kNIVe52GcO-4t8skAxw
 medijskapismenost.hr | https://www.facebook.com/medijskapismenost.hr/

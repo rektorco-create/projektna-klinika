@@ -1,5 +1,5 @@
 URL: https://rrvz.hr/
-Snimljeno: 2026-12-23T08:41:58+00:00
+Snimljeno: 2026-12-24T04:15:03+00:00
 Naslov: JURA
 
 JURA
@@ -67,6 +67,10 @@ Hrvatski
 Hrvatski
 English
 Početna
+Warning: Undefined array key "background_image" in /home/rrvzhr/public_html/wp-content/plugins/elementor/includes/conditions.php on line 87
+Warning: Trying to access array offset on value of type null in /home/rrvzhr/public_html/wp-content/plugins/elementor/includes/conditions.php on line 90
+Warning: Undefined array key "background_image" in /home/rrvzhr/public_html/wp-content/plugins/elementor/includes/conditions.php on line 87
+Warning: Trying to access array offset on value of type null in /home/rrvzhr/public_html/wp-content/plugins/elementor/includes/conditions.php on line 90
 ARBORETUM OPEKA – ODRŽIVA ZELENA DESTINACIJA
 Arboretum Opeka cjelogodišnja turistička destinacija, visoke dodane vrijednosti.
 SAZNAJTE VIŠE
@@ -131,6 +135,12 @@ Objavljeni programi dodjele potpora za provedbu Programa “Zelena tranzicija”
 Odobren Socijalni plan za klimatsku politiku Republike Hrvatske
 16.12.2026.
 NATJEČAJI
+Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II
+23.12.2026.
+PROČITAJTE VIŠE
+Izgradnja, rekonstrukcija i opremanje osnovnih škola za potrebe jednosmjenskog rada i cjelodnevne škole
+23.12.2026.
+PROČITAJTE VIŠE
 Promicanje jednakosti i borba protiv rasizma, ksenofobije i svih drugih oblika diskriminacije za 2027. godinu (CERV-2027-EQUAL)
 22.12.2026.
 PROČITAJTE VIŠE
@@ -141,12 +151,6 @@ Natječaj za prijavu zajedničkih projekata u sklopu znanstveno-tehničke suradn
 21.12.2026.
 PROČITAJTE VIŠE
 Ponovno pokrenuto e-Savjetovanje o Pozivu Modernizacija ustanova za provedbu cjelodnevne škole u osnovnoškolskom obrazovanju
-18.12.2026.
-PROČITAJTE VIŠE
-58.1.h.01. Informiranje – Četvrti poziv
-18.12.2026.
-PROČITAJTE VIŠE
-58.1.k.01. – PROMOWINE – Promidžba – Četvrti poziv
 18.12.2026.
 PROČITAJTE VIŠE
 DOGAĐAJI
@@ -357,12 +361,12 @@ HBOR i HAMAG-BICRO potpisali sporazum o povoljnijem financiranju poljoprivrednik
 Objavljeni programi dodjele potpora za provedbu Programa “Zelena tranzicija” | https://rrvz.hr/objavljeni-programi-dodjele-potpora-za-provedbu-programa-zelena-tranzicija/
 Odobren Socijalni plan za klimatsku politiku Republike Hrvatske | https://rrvz.hr/odobren-socijalni-plan-za-klimatsku-politiku-republike-hrvatske/
 NATJEČAJI | https://rrvz.hr/category/natjecaji/
+PROČITAJTE VIŠE | https://rrvz.hr/inovativne-socijalne-usluge-odmor-od-skrbi-pilot-projekt-faza-ii/
+PROČITAJTE VIŠE | https://rrvz.hr/izgradnja-rekonstrukcija-i-opremanje-osnovnih-skola-za-potrebe-jednosmjenskog-rada-i-cjelodnevne-skole/
 PROČITAJTE VIŠE | https://rrvz.hr/promicanje-jednakosti-i-borba-protiv-rasizma-ksenofobije-i-svih-drugih-oblika-diskriminacije-za-2027-godinu-cerv-2027-equal/
 PROČITAJTE VIŠE | https://rrvz.hr/poziv-za-podnosenje-prijava-za-stambeno-zbrinjavanje-u-2027-godini-sukladno-zakonu-o-stambenom-zbrinjavanju-na-potpomognutim-podrucjima/
 PROČITAJTE VIŠE | https://rrvz.hr/natjecaj-za-prijavu-zajednickih-projekata-u-sklopu-znanstveno-tehnicke-suradnje-izmedu-hrvatske-i-austrije-za-2027-2029/
 PROČITAJTE VIŠE | https://rrvz.hr/ponovno-pokrenuto-e-savjetovanje-o-pozivu-modernizacija-ustanova-za-provedbu-cjelodnevne-skole-u-osnovnoskolskom-obrazovanju/
-PROČITAJTE VIŠE | https://rrvz.hr/58-1-h-01-informiranje-cetvrti-poziv/
-PROČITAJTE VIŠE | https://rrvz.hr/58-1-k-01-promowine-promidzba-cetvrti-poziv/
 DOGAĐAJI | https://rrvz.hr/category/dogadaji/
 10.12.2026. | https://rrvz.hr/2026/12/10/
 PROČITAJTE VIŠE | https://rrvz.hr/odrzano-zavrsno-godisnje-druzenje-s-jura-om-3/

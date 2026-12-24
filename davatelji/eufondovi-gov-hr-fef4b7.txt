@@ -1,5 +1,5 @@
 URL: https://eufondovi.gov.hr/
-Snimljeno: 2026-12-23T08:40:57+00:00
+Snimljeno: 2026-12-24T04:13:54+00:00
 Naslov: EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
 
 EU fondovi Hrvatska – Središnji internetski portal za EU fondove i EU programe u Republici Hrvatskoj
@@ -60,6 +60,9 @@ e-Savjetovanja
 Ulaz u sustav
 Arhiva 2014.-2020.
 Vijesti
+Objavljen Poziv „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II“
+23.12.2026.
+Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike objavilo je 23. prosinca 2026. godine otvoreni (privremeni) Poziv na dostavu projektnih prijedloga…
 Odluka o financiranju u okviru Poziva „Živjeti zdravo“
 18.12.2026.
 Dana 16. prosinca 2026. godine, Ministarstvo zdravstva kao Posredničko tijelo razine 1 Programa „Učinkoviti ljudski potencijali 2021. – 2027.“, u…
@@ -75,9 +78,6 @@ U prostoru Hrvatskog narodnog kazališta u Zagrebu u ponedjeljak 14. prosinca 20
 Održana početna konferenciji programa „Zelena tranzicija“
 12.12.2026.
 Za ulaganja u obnovljive izvore energije, otpornije lokalne energetske sustave, održivu mobilnost i bolje upravljanje zelenom tranzicijom osigurano je 35,65…
-Dodatnih 22 milijuna eura za ulaganja poduzetnika u energetsku učinkovitost
-11.12.2026.
-Ukupni kreditni potencijal financijskog instrumenta „Krediti za energetsku učinkovitost poduzetnika” povećava se s 250 na 272 milijuna eura, a razdoblje…
 Pozivi na dodjelu bespovratnih sredstava
 <br />
 Svi pozivi
@@ -141,12 +141,12 @@ Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr/
 Nabave | https://eufondovi.gov.hr/nabave/
 e-Savjetovanja | https://eufondovi.gov.hr/e-savjetovanja/
 Arhiva 2014.-2020. | https://arhiva.strukturnifondovi.hr
+Objavljen Poziv „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II“ | https://eufondovi.gov.hr/objavljen-poziv-inovativne-socijalne-usluge-odmor-od-skrbi-pilot-projekt-faza-ii/
 Odluka o financiranju u okviru Poziva „Živjeti zdravo“ | https://eufondovi.gov.hr/odluka-o-financiranju-u-okviru-poziva-zivjeti-zdravo/
 Održan webinar o centraliziranim instrumentima i programima Europske unije za dionike regionalne i lokalne razine | https://eufondovi.gov.hr/odrzan-webinar-o-centraliziranim-instrumentima-i-programima-europske-unije-za-dionike-regionalne-i-lokalne-razine/
 Svečano uručeno 50 novih vatrogasnih vozila za gašenje šumskih požara na brdsko-planinskim i potpomognutim područjima | https://eufondovi.gov.hr/svecano-uruceno-50-novih-vatrogasnih-vozila-za-gasenje-sumskih-pozara-na-brdsko-planinskim-i-potpomognutim-podrucjima/
 Druga svečana dodjela ugovora u sklopu Poziva Inkluzivne usluge ustanova u kulturi Ministarstva kulture i medija | https://eufondovi.gov.hr/druga-svecana-dodjela-ugovora-u-sklopu-poziva-inkluzivne-usluge-ustanova-u-kulturi-ministarstva-kulture-i-medija/
 Održana početna konferenciji programa „Zelena tranzicija“ | https://eufondovi.gov.hr/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/
-Dodatnih 22 milijuna eura za ulaganja poduzetnika u energetsku učinkovitost | https://eufondovi.gov.hr/dodatnih-22-milijuna-eura-za-ulaganja-poduzetnika-u-energetsku-ucinkovitost/
 Pozivi na dodjelu bespovratnih sredstava | https://eufondovi.gov.hr/pozivi/
 Svi pozivi | https://eufondovi.gov.hr/pozivi/
 ITU – Integrirana teritorijalna ulaganja | https://eufondovi.gov.hr/itu-integrirana-teritorijalna-ulaganja/

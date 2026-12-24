@@ -1,5 +1,5 @@
 URL: https://razvoj.gov.hr/vijesti/8
-Snimljeno: 2026-12-23T08:42:28+00:00
+Snimljeno: 2026-12-24T04:15:33+00:00
 Naslov: Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
 
 Ministarstvo regionalnoga razvoja i fondova Europske unije - Vijesti
@@ -28,7 +28,8 @@ Sve teme
 Društvo i zajednica EkonomijaEU fondoviFinancijeJednakost, prava i državljanstvoKaznena djela i zakonLokalna upravaMeđunarodna pomoć i razvoj Obrana i vojskaOdgoj i obrazovanjeOkolišPlaniranje i izgradnjaPoduzetništvo i obrtPotrošačka pravaProjekti i investicijePromet i vozilaRad i mirovineRegionalni razvojStambeno zbrinjavanjeTrgovina i investicijeVanjski i europski posloviZnanost i inovacije
 Od:
 Do:
-Pronađeno 3030 vijesti.
+Pronađeno 3031 vijesti.
+Ministrica Mikuš Žigman na završnoj svečanosti obilježavanja 960. obljetnice Šibenika​Ministrica regionalnoga razvoja i fondova Europske unije Nataša Mikuš Žigman sudjelovala je, kao izaslanica predsjednika Vlade, na završnoj svečanosti „Šibenik 960“, održanoj u Hrvatskom narodnom kazalištu u Šibeniku. 23.12.2026. | Pisane vijesti
 Objavljen Javni poziv za sufinanciranje promocije Hrvatskog otočnog proizvodaMinistarstvo regionalnoga razvoja i fondova Europske unije objavilo je Javni poziv za dodjelu bespovratnih sredstava namijenjenih jačanju vidljivosti i promociji proizvoda s oznakom Hrvatski otočni proizvod (HOP) 22.12.2026. | Pisane vijesti
 Objavljen Javni poziv za dodjelu oznake Hrvatski otočni proizvod Ministarstvo regionalnoga razvoja i fondova Europske unije objavilo je Javni poziv za dodjelu oznake Hrvatski otočni proizvod za 2027. godinu, kojom se prepoznaju i promiču kvaliteta, izvornost i tradicija otočnih proizvođača 22.12.2026. | Pisane vijesti
 Javni poziv za poticanje alternativnih i individualnih sustava vodoopskrbe kućanstava na otočnom području u 2027. godiniNa temelju članka 22. Zakona o otocima i Programa poticanja alternativnih i individualnih sustava vodoopskrbe kućanstava na otočnom području od 8. svibnja 2026. godine, objavljen je Javni poziv za poticanje alternativnih i individualnih sustava vodoopskrbe kućanstava na otočnom području u 2027. godini. 22.12.2026. | Pisane vijesti
@@ -38,7 +39,6 @@ Uručeni ugovori za projekte na području Istarske županije U Raši se uređuje
 Svečano uručeno 50 novih vatrogasnih vozila za gašenje šumskih požara na brdsko-planinskim i potpomognutim područjimaProvedbom projekta značajno će se unaprijediti kapaciteti za protupožarnu zaštitu. 16.12.2026. | Pisane vijesti
 U Karlovcu održana 2. sjednica Vijeća za regionalni razvoj Teme su bile budući Višegodišnji financijski okvir Europske unije, novi Zakon o najmu stanova, Središnji registar stanovništva te razvoj socijalne infrastrukture. 15.12.2026. | Pisane vijesti
 Održana početna konferenciji programa „Zelena tranzicija“Za ulaganja u obnovljive izvore energije, otpornije lokalne energetske sustave, održivu mobilnost i bolje upravljanje zelenom tranzicijom osigurano je 35,65 milijuna eura. 11.12.2026. | Pisane vijesti
-Donesena Odluka o dodjeli potpora male vrijednosti otočnim poslodavcima u 2026. godini 11.12.2026. | Pisane vijesti
 « Prethodna
 1
 2
@@ -87,6 +87,7 @@ Dokumenti | https://razvoj.gov.hr/dokumenti/10
 Pristup informacijama | https://razvoj.gov.hr/pristup-informacijama/16
 Istaknute teme | https://razvoj.gov.hr/istaknute-teme/11
 Kontakti | https://razvoj.gov.hr/kontakti-1880/1880
+Ministrica Mikuš Žigman na završnoj svečanosti obilježavanja 960. obljetnice Šibenika | https://razvoj.gov.hr/vijesti/ministrica-mikus-zigman-na-zavrsnoj-svecanosti-obiljezavanja-960-obljetnice-sibenika/6270
 Objavljen Javni poziv za sufinanciranje promocije Hrvatskog otočnog proizvoda | https://razvoj.gov.hr/vijesti/objavljen-javni-poziv-za-sufinanciranje-promocije-hrvatskog-otocnog-proizvoda/6269
 Objavljen Javni poziv za dodjelu oznake Hrvatski otočni proizvod | https://razvoj.gov.hr/vijesti/objavljen-javni-poziv-za-dodjelu-oznake-hrvatski-otocni-proizvod/6267
 Javni poziv za poticanje alternativnih i individualnih sustava vodoopskrbe kućanstava na otočnom području u 2027. godini | https://razvoj.gov.hr/vijesti/javni-poziv-za-poticanje-alternativnih-i-individualnih-sustava-vodoopskrbe-kucanstava-na-otocnom-podrucju-u-2027-godini/6265
@@ -96,7 +97,6 @@ Uručeni ugovori za projekte na području Istarske županije | https://razvoj.go
 Svečano uručeno 50 novih vatrogasnih vozila za gašenje šumskih požara na brdsko-planinskim i potpomognutim područjima | https://razvoj.gov.hr/vijesti/svecano-uruceno-50-novih-vatrogasnih-vozila-za-gasenje-sumskih-pozara-na-brdsko-planinskim-i-potpomognutim-podrucjima/6257
 U Karlovcu održana 2. sjednica Vijeća za regionalni razvoj | https://razvoj.gov.hr/vijesti/u-karlovcu-odrzana-2-sjednica-vijeca-za-regionalni-razvoj/6256
 Održana početna konferenciji programa „Zelena tranzicija“ | https://razvoj.gov.hr/vijesti/odrzana-pocetna-konferenciji-programa-zelena-tranzicija/6253
-Donesena Odluka o dodjeli potpora male vrijednosti otočnim poslodavcima u 2026. godini | https://razvoj.gov.hr/vijesti/donesena-odluka-o-dodjeli-potpora-male-vrijednosti-otocnim-poslodavcima-u-2026-godini/6250
 1 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3
@@ -108,7 +108,7 @@ Donesena Odluka o dodjeli potpora male vrijednosti otočnim poslodavcima u 2026.
 9 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=9
 10 | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=10
 Sljedeća » | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
-»» | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=303
+»» | https://razvoj.gov.hr/vijesti/8?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=304
 e-Građani | https://pretinac.gov.hr/KorisnickiPretinac/eGradani.html
 e-Savjetovanja | https://savjetovanja.gov.hr/
 Portal otvorenih podataka RH | http://data.gov.hr/
