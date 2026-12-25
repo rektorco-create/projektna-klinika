@@ -1,5 +1,5 @@
 URL: https://www.marina.hr/
-Snimljeno: 2026-12-24T08:47:04+00:00
+Snimljeno: 2026-12-25T04:20:31+00:00
 Naslov: Početna stranica - Općina Marina
 
 Početna stranica - Općina Marina
@@ -117,8 +117,8 @@ Page2
 Page3
 Pogledaj sve
 Službeni glasnik 37/2026
-Sri, 23.12.2026
-14:34
+Čet, 24.12.2026
+09:50
 Službeni glasnik 36/2026
 Pet, 04.12.2026
 16:44
@@ -186,8 +186,8 @@ Page3
 Pogledaj sve
 Službeni glasnici
 Službeni glasnik 37/2026
-Sri, 23.12.2026
-14:34
+Čet, 24.12.2026
+09:50
 Službeni glasnik 36/2026
 Pet, 04.12.2026
 16:44
@@ -484,7 +484,7 @@ POZIV NA PRETHODNU PROVJERU ZNANJA I SPOSOBNOSTI (PISANO TESTIRANJE) Sri, 19.08.
 Page2 | https://www.marina.hr/?e-page-8b82c1b=2
 Page3 | https://www.marina.hr/?e-page-8b82c1b=3
 Pogledaj sve | https://www.marina.hr/natjecaji/
-Službeni glasnik 37/2026 Sri, 23.12.2026 14:34 | https://www.marina.hr/sluzbeni-glasnik-37-2026/
+Službeni glasnik 37/2026 Čet, 24.12.2026 09:50 | https://www.marina.hr/sluzbeni-glasnik-37-2026/
 Službeni glasnik 36/2026 Pet, 04.12.2026 16:44 | https://www.marina.hr/sluzbeni-glasnik-36-2026/
 Službeni glasnik 35/2026 Čet, 03.12.2026 12:17 | https://www.marina.hr/sluzbeni-glasnik-35-2026/
 Page2 | https://www.marina.hr/?e-page-60d0224=2
