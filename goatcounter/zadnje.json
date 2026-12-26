@@ -1,88 +1,254 @@
 {
- "dan": "2026-12-24",
- "snimljeno": "2026-12-25T08:53:22+00:00",
+ "dan": "2026-12-25",
+ "snimljeno": "2026-12-26T04:14:15+00:00",
  "razdoblje": {
-  "start": "2026-12-23T23:00:00Z",
-  "end": "2026-12-24T23:00:00Z"
+  "start": "2026-12-24T23:00:00Z",
+  "end": "2026-12-25T23:00:00Z"
  },
  "ukupno": {
-  "total": 0,
-  "total_events": 0,
-  "total_utc": 0,
-  "stats": [
-   {
-    "day": "2026-12-24",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 0
-   },
-   {
-    "day": "2026-12-25",
-    "hourly": [
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0,
-     0
-    ],
-    "daily": 0
-   }
-  ]
+  "total": 4,
+  "izvor": "stats/hits (stats/total: HTTP 404)"
  },
  "stranice": {
-  "hits": [],
-  "total": 0,
+  "hits": [
+   {
+    "count": 2,
+    "path_id": 117256599,
+    "path": "/",
+    "event": false,
+    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-25",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 2,
+      "weekly": 2,
+      "monthly": 2
+     },
+     {
+      "day": "2026-12-26",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   },
+   {
+    "count": 1,
+    "path_id": 120316378,
+    "path": "naslovnica-vodic-mdu-aktivnosti-za-djecu-2026",
+    "event": true,
+    "title": "<div class=\"vg-art\"><svg viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"Ilustracija: knjiga, lopta i note – aktivnosti za djecu\">\n<circle cx=\"160\" cy=\"124\" r=\"104\" fill=\"#fff\" opacity=\".1\"></circle>\n<g ",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-25",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-26",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   },
+   {
+    "count": 1,
+    "path_id": 120291443,
+    "path": "/vodici/mdu-aktivnosti-za-djecu-2026",
+    "event": false,
+    "title": "Kako se prijaviti na MDU poziv za edukativne, kulturne i sportske aktivnosti za djecu 2026. | Projektna klinika",
+    "max": 1,
+    "stats": [
+     {
+      "day": "2026-12-25",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 1,
+      "weekly": 1,
+      "monthly": 1
+     },
+     {
+      "day": "2026-12-26",
+      "hourly": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "daily": 0
+     }
+    ]
+   }
+  ],
+  "total": 4,
   "more": false
  },
  "izvori": {
-  "stats": [],
+  "stats": [
+   {
+    "name": "",
+    "count": 3,
+    "ref_scheme": "o"
+   }
+  ],
   "more": false
  },
  "drzave": {
-  "stats": [],
+  "stats": [
+   {
+    "id": "HR",
+    "name": "Croatia",
+    "count": 4
+   }
+  ],
   "more": false
  }
 }
