@@ -19,4 +19,4 @@
 - Službena objava: https://hrvatiizvanrh.gov.hr/natjecaji-574/javni-natjecaj-za-dodjelu-stipendija-studentima-pripadnicima-hrvatskog-naroda-izvan-republike-hrvatske-za-akademsku-godinu-2026-2027/6591
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/sduhirh-stipendije-studentima-2026-2027.html
 
-Podaci provjereni 24. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 26. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).

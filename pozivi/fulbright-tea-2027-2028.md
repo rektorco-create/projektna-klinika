@@ -18,4 +18,4 @@
 - Službena objava: https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-iz-programa-fulbright-teaching-excellence-and-achievement-za-2027-2028-godinu/8238
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/fulbright-tea-2027-2028.html
 
-Podaci provjereni 24. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 26. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
