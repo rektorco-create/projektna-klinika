@@ -1,5 +1,5 @@
-URL: https://udruge.gov.hr/natjecaji-5503/5503?nid=3505
-Snimljeno: 2026-12-28T09:46:14+00:00
+URL: https://udruge.gov.hr/natjecaji-5503/5503?nid=3507
+Snimljeno: 2026-12-29T04:19:11+00:00
 Naslov: Ured za udruge - Natječaji
 
 Ured za udruge - Natječaji
@@ -95,30 +95,27 @@ Zatvoreni
 Od:
 Do:
 Institucija:
-Grad Karlovac
+Sportska zajednica Grada Poreča
 Razina institucije:
-Jedinice lokalne i područne (regionalne) samouprave
+Ostali davatelji
 Područje provedbe aktivnosti (županija):
-Karlovačka
+Istarska
 Naziv objavljenog natječaja/poziva:
-Podrška organizacijama civilnog društva pri vođenju Centra za mlade u Grabriku u 2027. i 2028. godini
+Natječaj za sufinanciranje Programa javnih potreba u sportu Grada Poreča-Parenzo za 2027. godinu
 Datum objave natječaja/poziva:
 18.12.2026.
 Datum zatvaranja natječaja/poziva:
-18.1.2027.
+19.1.2027.
 Ukupni iznos raspoloživih sredstava:
-64.000,00 €
+610.000,00 €
 Najniži iznos sredstava za financiranje programa/projekta:
-20.000,00 €
+700,00 €
 Najviši iznos sredstava za financiranje programa/projekta:
-32.000,00 €
+105.000,00 €
 Okvirni broj programa/projekta:
-1
+140
 Poveznica na objavljeni natječaj/poziv:
 Poveznica
-Napomena:
-32.000,00 godišnje
-64.000, 00 u razdoblju provedbe od 2 godine
 Središnji državni portal
 O Središnjem državnom portalu
 e-Građani
@@ -144,7 +141,7 @@ Povratak na vrh
 Copyright © 2026 Ured za udruge. Uvjeti korištenja.   Izjava o pristupačnosti
 
 == POVEZNICE ==
-Preskoči na glavni sadržaj | https://udruge.gov.hr/natjecaji-5503/5503?nid=3505
+Preskoči na glavni sadržaj | https://udruge.gov.hr/natjecaji-5503/5503?nid=3507
 English | https://udruge.gov.hr/en
 A | https://udruge.gov.hr/natjecaji-5503/5503?big=0
 A | https://udruge.gov.hr/natjecaji-5503/5503?big=1
@@ -186,7 +183,7 @@ Otvoreni podaci o financiranju udruga | https://udruge.gov.hr/istaknute-teme/fin
 Godišnja Izvješća o financiranju projekata i programa organizacija civilnog društva | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/godisnja-izvjesca-o-financiranju-projekata-i-programa-organizacija-civilnog-drustva/4285
 Sufinanciranje | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/sufinanciranje/321
 Priručnik za primjenu Uredbe o financiranju uz obrasce | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/prirucnik-za-primjenu-uredbe-o-financiranju-uz-obrasce/2960
-Poveznica | https://www.karlovac.hr/natjecaji_pozivi/javni-poziv-grada-karlovca-za-podrsku-organizacijama-civilnog-drustva-pri-vodenju-centra-za-mlade-grabrik/
+Poveznica | https://szgp.hr/javni-pozivi-2027/
 O Središnjem državnom portalu | https://vlada.gov.hr/sredisnji-drzavni-portal/203
 e-Građani | https://vlada.gov.hr/?id=11545
 e-Savjetovanja | https://savjetovanja.gov.hr/

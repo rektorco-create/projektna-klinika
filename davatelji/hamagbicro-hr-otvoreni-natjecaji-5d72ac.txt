@@ -1,5 +1,5 @@
 URL: https://hamagbicro.hr/otvoreni-natjecaji/
-Snimljeno: 2026-12-28T09:42:17+00:00
+Snimljeno: 2026-12-29T04:16:21+00:00
 Naslov: Otvoreni natječaji | HAMAG BICRO
 
 Otvoreni natječaji | HAMAG BICRO
@@ -64,6 +64,9 @@ HAMAGBICRO / Otvoreni natječaji
 Filtriraj prema grupi:
 OTVORENI NATJEČAJI
 SVI NATJEČAJI
+Bespovratne potpore / Eurostars / Otvoreni natječaji / Vijesti i najave
+Otvoren je natječaj za Eurostars 3 – Call 12 za međunarodne suradničke projekte
+28. prosinca 2026.
 Bespovratne potpore / Otvoreni natječaji / SEAS / Vijesti i najave
 SEAS: Otvoren je Poziv za dodjelu bespovratnih sredstava poduzetnicima s pograničnog područja Hrvatske i Italije
 8. listopada 2026.
@@ -121,9 +124,6 @@ Objavljen prvi javni poziv za novi projekt EmBRACE
 Financijski instrumenti / Financijski instrumenti - Otvoreni natječaji / Otvoreni natječaji / Vijesti i najave / Vijesti i najave (naslovna)
 Otvaraju se novi zajmovi za obrtna sredstva iz Strateškog plana Zajedničke poljoprivredne politike
 11. travnja 2024.
-Financijski instrumenti / Financijski instrumenti - Otvoreni natječaji / Otvoreni natječaji / Vijesti i najave / Vijesti i najave (naslovna)
-Poduzetnicima ponovo na raspolaganju zajmovi i jamstva
-20. ožujka 2024.
 1
 2
 →
@@ -232,6 +232,7 @@ Kontakti | https://hamagbicro.hr/kontakti/
 HAMAGBICRO | https://hamagbicro.hr
 OTVORENI NATJEČAJI | https://hamagbicro.hr/otvoreni-natjecaji/
 SVI NATJEČAJI | https://hamagbicro.hr/natjecaji/
+Otvoren je natječaj za Eurostars 3 – Call 12 za međunarodne suradničke projekte | https://hamagbicro.hr/otvoren-je-natjecaj-za-eurostars-3-call-12-za-medunarodne-suradnicke-projekte/
 SEAS: Otvoren je Poziv za dodjelu bespovratnih sredstava poduzetnicima s pograničnog područja Hrvatske i Italije | https://hamagbicro.hr/imate-inovativnu-ideju-ili-razvijate-inovativno-rjesenje-u-podrucju-plave-ekonomije-pretvorite-je-u-trzisni-proizvod-uz-potporu-programa-interreg-italija-hrvatska/
 Najava otvaranja Nacionalnog jamstvenog programa Portfeljno jamstvo za poljoprivredu | https://hamagbicro.hr/najava-otvaranja-nacionalnog-jamstvenog-programa-portfeljno-jamstvo-za-poljoprivredu/
 Inovacije procesa u S3 područjima | https://eufondovi.gov.hr/poziv/?id=9781e871-c264-423a-b706-dc2f1cdb407f
@@ -251,7 +252,6 @@ Objavljen poziv za međunarodne suradničke projekte u programu Eurostars 3 | ht
 Pogledajte video o projektu EmBRACE i prijavite se! | https://hamagbicro.hr/pogledajte-video-o-projektu-embrace-i-prijavite-se/
 Objavljen prvi javni poziv za novi projekt EmBRACE | https://hamagbicro.hr/objavljen-prvi-javni-poziv-za-novi-projekt-embrace/
 Otvaraju se novi zajmovi za obrtna sredstva iz Strateškog plana Zajedničke poljoprivredne politike | https://hamagbicro.hr/otvaraju-se-novi-zajmovi-za-obrtna-sredstva-iz-strateskog-plana-zajednicke-poljoprivredne-politike/
-Poduzetnicima ponovo na raspolaganju zajmovi i jamstva | https://hamagbicro.hr/poduzetnicima-ponovo-na-raspolaganju-zajmovi-i-jamstva/
 1 | https://hamagbicro.hr/otvoreni-natjecaji/
 2 | https://hamagbicro.hr/otvoreni-natjecaji/page/2/
 → | https://hamagbicro.hr/otvoreni-natjecaji/page/2/
