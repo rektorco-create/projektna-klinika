@@ -1,5 +1,5 @@
 URL: https://rrvz.hr/
-Snimljeno: 2026-12-30T04:15:08+00:00
+Snimljeno: 2026-12-30T09:14:55+00:00
 Naslov: JURA
 
 JURA
@@ -128,12 +128,12 @@ SAZNAJTE VIŠE
 NOVOSTI
 Kalendar objave natječaja i poziva Nacionalne zaklade za 2027.
 29.12.2026.
+Donesen Program dodjele državnih potpora za provedbu Integriranog teritorijalnog programa 2021.-2027.- Prioriteti 1. i 3.
+28.12.2026.
 Ponovno pokrenuto e-Savjetovanje o Pozivu Modernizacija ustanova za provedbu cjelodnevne škole u osnovnoškolskom obrazovanju
 18.12.2026.
 HBOR i HAMAG-BICRO potpisali sporazum o povoljnijem financiranju poljoprivrednika
 18.12.2026.
-Objavljeni programi dodjele potpora za provedbu Programa “Zelena tranzicija”
-17.12.2026.
 NATJEČAJI
 Kalendar objave natječaja i poziva Nacionalne zaklade za 2027.
 29.12.2026.
@@ -357,9 +357,9 @@ SAZNAJTE VIŠE | https://rrvz.hr/izgradnja-i-opremanje-nacionalnog-rehabilitacij
 SAZNAJTE VIŠE | https://rrvz.hr/arboretum-opeka-odrziva-zelena-destinacija/
 NOVOSTI | https://rrvz.hr/category/novosti/
 Kalendar objave natječaja i poziva Nacionalne zaklade za 2027. | https://rrvz.hr/kalendar-objave-natjecaja-i-poziva-nacionalne-zaklade-za-2027/
+Donesen Program dodjele državnih potpora za provedbu Integriranog teritorijalnog programa 2021.-2027.- Prioriteti 1. i 3. | https://rrvz.hr/donesen-program-dodjele-drzavnih-potpora-za-provedbu-integriranog-teritorijalnog-programa-2021-2027-prioriteti-1-i-3/
 Ponovno pokrenuto e-Savjetovanje o Pozivu Modernizacija ustanova za provedbu cjelodnevne škole u osnovnoškolskom obrazovanju | https://rrvz.hr/ponovno-pokrenuto-e-savjetovanje-o-pozivu-modernizacija-ustanova-za-provedbu-cjelodnevne-skole-u-osnovnoskolskom-obrazovanju/
 HBOR i HAMAG-BICRO potpisali sporazum o povoljnijem financiranju poljoprivrednika | https://rrvz.hr/hbor-i-hamag-bicro-potpisali-sporazum-o-povoljnijem-financiranju-poljoprivrednika/
-Objavljeni programi dodjele potpora za provedbu Programa “Zelena tranzicija” | https://rrvz.hr/objavljeni-programi-dodjele-potpora-za-provedbu-programa-zelena-tranzicija/
 NATJEČAJI | https://rrvz.hr/category/natjecaji/
 PROČITAJTE VIŠE | https://rrvz.hr/kalendar-objave-natjecaja-i-poziva-nacionalne-zaklade-za-2027/
 PROČITAJTE VIŠE | https://rrvz.hr/poziv-za-iskaz-interesa-za-financiranje-projekata-prema-programu-podrske-brdsko-planinskim-podrucjima-za-2027-godinu/

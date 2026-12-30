@@ -1,5 +1,5 @@
 URL: https://esf.hr/esfplus/naslovnica/
-Snimljeno: 2026-12-30T04:14:14+00:00
+Snimljeno: 2026-12-30T09:13:57+00:00
 Naslov: NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
 
 NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
@@ -63,18 +63,18 @@ Ciljevi prioriteta iz područja obrazovanja usmjereni su na  unapređenje kvali
 Natječaji
 Projekti
 Posljednja novost
+30. prosinca 2026.
+Online informativna radionica za Poziv na dostavu projektnih prijedloga „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II“
+Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike organizira online informativnu radionicu za Poziv „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II, u svrhu detaljnijeg informiranja potencijalnih prijavitelja i/ili partnera o uvjetima Poziva. Online informativna radionica održat će se u četvrtak, 14. siječnja 2027. godine s početkom u 10:00 sati putem […]
+Starije novosti
 29. prosinca 2026.
 Objavljen drugi set Pitanja i odgovora za potencijalne prijavitelje na Program Zaželi
-Ministarstvo rada, mirovinskoga sustava, obitelji i socijalne politike objavilo je drugi set Pitanja i odgovora za potencijalne prijavitelje na Poziv „Program Zaželi – pružanje usluge potpore i podrške“. Pitanja i odgovori dostupni su na sljedećoj poveznici.
-Starije novosti
 29. prosinca 2026.
 Prva izmjena natječajne dokumentacije za Poziv „Program Zaželi – pružanje usluge potpore i podrške”
 24. prosinca 2026.
 Objavljena snimka informativne radionice za Program Zaželi
 23. prosinca 2026.
 Objavljen Poziv „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II“
-21. prosinca 2026.
-Objavljen prvi set Pitanja i odgovora za potencijalne prijavitelje na Program Zaželi
 Arhiva novosti
 Opći uvjeti korištenja mrežne stranice
 Obavijest o obradi osobnih podataka
@@ -235,11 +235,11 @@ Socijalno uključivanje | https://esf.hr/esfplus/socijalno-ukljucivanje/
 29 otvorenih natječaja | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
 Obrazovanje i cjeloživotno učenje | https://esf.hr/esfplus/obrazovanje/
 Natječaji | https://esf.hr/esfplus/natjecaji/obrazovanje/
+Online informativna radionica za Poziv na dostavu projektnih prijedloga „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II“ | https://esf.hr/esfplus/online-informativna-radionica-za-poziv-na-dostavu-projektnih-prijedloga-inovativne-socijalne-usluge-odmor-od-skrbi-pilot-projekt-faza-ii/
 Objavljen drugi set Pitanja i odgovora za potencijalne prijavitelje na Program Zaželi | https://esf.hr/esfplus/objavljen-drugi-set-pitanja-i-odgovora-za-potencijalne-prijavitelje-na-program-zazeli/
 Prva izmjena natječajne dokumentacije za Poziv „Program Zaželi – pružanje usluge potpore i podrške” | https://esf.hr/esfplus/prva-izmjena-natjecajne-dokumentacije-za-poziv-program-zazeli-pruzanje-usluge-potpore-i-podrske/
 Objavljena snimka informativne radionice za Program Zaželi | https://esf.hr/esfplus/objavljena-snimka-informativne-radionice-za-program-zazeli/
 Objavljen Poziv „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II“ | https://esf.hr/esfplus/objavljen-poziv-inovativne-socijalne-usluge-odmor-od-skrbi-pilot-projekt-faza-ii/
-Objavljen prvi set Pitanja i odgovora za potencijalne prijavitelje na Program Zaželi | https://esf.hr/esfplus/objavljen-prvi-set-pitanja-i-odgovora-za-potencijalne-prijavitelje-na-program-zazeli/
 Arhiva novosti | https://esf.hr/esfplus/vijesti/
 Opći uvjeti korištenja mrežne stranice | https://esf.hr/esfplus/opci-uvjeti-koristenja-mrezne-stranice/
 Obavijest o obradi osobnih podataka | https://esf.hr/esfplus/obavijest-o-obradi-osobnih-podataka/
