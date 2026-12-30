@@ -1,5 +1,5 @@
 URL: https://www.solin.hr/natjecaji/
-Snimljeno: 2026-12-29T09:27:27+00:00
+Snimljeno: 2026-12-30T04:17:05+00:00
 Naslov: Natječaji – Grad Solin
 
 Natječaji – Grad Solin
@@ -111,9 +111,6 @@ Javni natječaj za prijam u službu službenika na neodređeno vrijeme – viši
 Natječaji
 Javni natječaj za prijam u službu službenika na neodređeno vrijeme u Upravni odjel za gospodarstvo, zaštitu okoliša i europske fondove
 Natječaji, Razno
-Rješenje o prijmu u službu
-23. prosinca 2025.
-Natječaji
 Poziv za višeg stručnog suradnika za provedbu aktivnosti – vježbenik
 4. prosinca 2025.
 Natječaji
@@ -271,7 +268,6 @@ Javni natječaj za prijam u službu službenika na neodređeno vrijeme u Upravni
 Razno | https://www.solin.hr/razno/
 Javni natječaj za prijam u službu službenika na neodređeno vrijeme – viši stručni suradnik za predškolski odgoj i obrazovanje | https://www.solin.hr/natjecaji/javni-natjecaj-za-prijam-u-sluzbu-sluzbenika-na-neodredeno-vrijeme-visi-strucni-suradnik-za-predskolski-odgoj-i-obrazovanje/
 Javni natječaj za prijam u službu službenika na neodređeno vrijeme u Upravni odjel za gospodarstvo, zaštitu okoliša i europske fondove | https://www.solin.hr/razno/javni-natjecaj-za-prijam-u-sluzbu-sluzbenika-na-neodredeno-vrijeme-u-upravni-odjel-za-gospodarstvo-zastitu-okolisa-i-europske-fondove/
-Rješenje o prijmu u službu | https://www.solin.hr/natjecaji/rjesenje-o-prijmu-u-sluzbu-2/
 Poziv za višeg stručnog suradnika za provedbu aktivnosti – vježbenik | https://www.solin.hr/natjecaji/poziv-za-viseg-strucnog-suradnika-za-provedbu-aktivnosti-vjezbenik/
 Rješenje o prijmu u službu | https://www.solin.hr/natjecaji/rjesenje-o-prijmu-u-sluzbu/
 Rješenje o prijmu u službu – viši stručni suradnik za izgradnju i održavanje | https://www.solin.hr/natjecaji/rjesenje-o-prijmu-u-sluzbu-visi-strucni-suradnik-za-izgradnju-i-odrzavanje/
