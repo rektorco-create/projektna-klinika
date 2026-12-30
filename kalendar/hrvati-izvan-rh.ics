@@ -11,8 +11,55 @@ X-WR-TIMEZONE:Europe/Zagreb
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:sduhirh-hina-servisi-mediji-2027-rok@projektnaklinika.enter.fit
+DTSTAMP:20261230T063942Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Rok: SDUHIRH – Hinini servisi za medijske organizacije Hrvata izv
+ an RH 2027.
+DESCRIPTION:Javni poziv za ostvarivanje prava na korištenje informativnih 
+ servisa Hrvatske izvještajne novinske agencije (Hina) za medijske organiz
+ acije Hrvata izvan Republike Hrvatske za 2027. godinu\n\nDavatelj: Središ
+ nji državni ured za Hrvate izvan Republike Hrvatske\nRok: 18. 1. 2027. (s
+ at nije naveden)\nIznos: nije novčana potpora – pristup Općem servisu 
+ vijesti i Općem foto servisu Hine tijekom 2027.\, troškove snosi Središ
+ nji državni ured (ukupno 20 medijskih organizacija)\nTko se može prijavi
+ ti: Medijske organizacije Hrvata izvan RH sa sjedištem izvan RH koje redo
+ vito objavljuju sadržaje od interesa za hrvatske zajednice (mrežni porta
+ li\, tiskovine\, radijske i televizijske postaje i drugi registrirani medi
+ ji) te udruge\, ustanove\, zaklade i druge pravne osobe koje obavljaju dje
+ latnost javnog informiranja\; registrirane i aktivne najmanje 12 mjeseci\n
+ \nŠto se financira:\n– korištenje Općeg servisa vijesti Hine tijekom 
+ 2027.\n– korištenje Općeg foto servisa Hine tijekom 2027.\n– pristup
+  za ukupno 20 medijskih organizacija Hrvata izvan RH\n\nDetalji na Projekt
+ noj klinici: https://projektnaklinika.enter.fit/pozivi/sduhirh-hina-servis
+ i-mediji-2027.html\nSlužbena objava: https://hrvatiizvanrh.gov.hr/natjeca
+ ji-574/objavljen-javni-poziv-za-ostvarivanje-prava-na-koristenje-informati
+ vnih-servisa-hine-za-medijske-organizacije-hrvata-izvan-republike-hrvatske
+ -za-2027-godinu/6595\n\nPomoć s prijavom: rektor.co@gmail.com · https://
+ projektnaklinika.enter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. P
+ odaci provjereni 30. 12. 2026.
+URL:https://projektnaklinika.enter.fit/pozivi/sduhirh-hina-servisi-mediji-2
+ 027.html
+CATEGORIES:Hrvati izvan RH
+TRANSP:TRANSPARENT
+STATUS:CONFIRMED
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Za 7 dana ističe rok: SDUHIRH – Hinini servisi za medijske o
+ rganizacije Hrvata izvan RH 2027.
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sutra ističe rok: SDUHIRH – Hinini servisi za medijske organ
+ izacije Hrvata izvan RH 2027.
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:sduhirh-stipendije-studentima-2026-2027-rok@projektnaklinika.enter.fit
-DTSTAMP:20261224T063910Z
+DTSTAMP:20261230T063942Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:Rok: SDUHIRH – stipendije studentima\, pripadnicima hrvatskog nar
@@ -34,7 +81,7 @@ DESCRIPTION:Javni natječaj za dodjelu stipendija studentima – pripadnici
  ji-574/javni-natjecaj-za-dodjelu-stipendija-studentima-pripadnicima-hrvats
  kog-naroda-izvan-republike-hrvatske-za-akademsku-godinu-2026-2027/6591\n\n
  Pomoć s prijavom: rektor.co@gmail.com · https://projektnaklinika.enter.f
- it/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 24. 12.
+ it/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 30. 12.
   2026.
 URL:https://projektnaklinika.enter.fit/pozivi/sduhirh-stipendije-studentima
  -2026-2027.html
@@ -57,7 +104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:esf-tematska-mreza-povratak-iseljavanje-2027-rok@projektnaklinika.enter
  .fit
-DTSTAMP:20261224T063910Z
+DTSTAMP:20261230T063942Z
 DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
 SUMMARY:Rok: Ured za udruge / ESF+ – tematska mreža za prevenciju iselja
@@ -82,7 +129,7 @@ DESCRIPTION:SF.3.4.08.31 Tematska mreža za prevenciju iseljavanja\, povrat
  tnih-prijedloga-za-tematske-mreze-za-drustveno-ekonomski-razvoj/#sf-3-4-08
  -31\n\nPomoć s prijavom: rektor.co@gmail.com · https://projektnaklinika.
  enter.fit/#kontakt\nMjerodavan je izvorni tekst poziva. Podaci provjereni 
- 24. 12. 2026.
+ 30. 12. 2026.
 URL:https://projektnaklinika.enter.fit/pozivi/esf-tematska-mreza-povratak-i
  seljavanje-2027.html
 CATEGORIES:Hrvati izvan RH
