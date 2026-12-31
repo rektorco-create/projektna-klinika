@@ -1,5 +1,5 @@
 URL: https://mzom.gov.hr/istaknute-teme/natjecaji-196/196
-Snimljeno: 2026-12-30T09:14:19+00:00
+Snimljeno: 2026-12-31T04:14:40+00:00
 Naslov: Ministarstvo znanosti, obrazovanja i mladih - Natječaji
 
 Ministarstvo znanosti, obrazovanja i mladih - Natječaji
@@ -48,7 +48,10 @@ Pozivi na intervju
 Javna objava rješenja
 Od:
 Do:
-Pronađeno 1581 natječaja.
+Pronađeno 1583 natječaja.
+Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijemeJavni natječaj je objavljen u Centraliziranom sustavu za zapošljavanje dana 11. rujna 2026. godine, šifra natječaja: 1222/N/26/2256, Obavijest o objavljenom Javnom natječaju na neodređeno vrijeme objavljena je u Narodnim novinama, broj 103/26, od 16. rujna 2026. godine te na web stranici Ministarstva znanosti, obrazovanja i mladih, dana 11. rujna 2026. godine. 30.12.2026. | Zapošljavanje u Ministarstvu | Obustave i poništenja
+Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijemeJavni natječaj je objavljen u Centraliziranom sustavu za zapošljavanje dana 11. rujna 2026. godine, šifra natječaja: 1222/N/26/2303, Obavijest o objavljenom Javnom natječaju na neodređeno vrijeme objavljena je u Narodnim novinama, broj 103/26, od 16. rujna 2026. godine te na web stranici Ministarstva znanosti, obrazovanja i mladih, dana 11. rujna 2026. godine. 30.12.2026. | Zapošljavanje u Ministarstvu | Obustave i poništenja
+Javna objava rješenja o prijamu u državnu službu 30.12.2026. | Zapošljavanje u Ministarstvu | Javna objava rješenja
 Natječaj za stipendije Slovačke Republike u akademskoj godini 2027./2028.Rok: 5. ožujka 2027. 29.12.2026. | Natječaji | Međunarodna suradnja
 Javni poziv za prijavu kandidata za predsjednika i članove Upravnog vijeća Agencije za odgoj i obrazovanjeRok: 5. siječnja 2027. 22.12.2026. | Javni pozivi | Stručna i radna tijela i povjerenstva
 Natječaj za prijavu zajedničkih projekata u sklopu znanstveno-tehničke suradnje između Hrvatske i Austrije za 2027. - 2029.Rok: 3. ožujka 2027. 21.12.2026. | Natječaji | Međunarodna suradnja
@@ -56,9 +59,6 @@ Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (T
 Javni poziv za predlaganje članova stručnih povjerenstava za prosudbu udžbenika za osnovnu i srednju školu za šk. god. 2027./2028.Rok: 31. svibnja 2027. 18.12.2026. | Javni pozivi | Stručna i radna tijela i povjerenstva
 Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijemeJavni natječaj je objavljen u Centraliziranom sustavu za zapošljavanje dana 11. rujna 2026. godine, šifra natječaja: 1222/N/26/2266, Obavijest o objavljenom Javnom natječaju na neodređeno vrijeme objavljena je u Narodnim novinama, broj 103/26, od 16. rujna 2026. godine te na web stranici Ministarstva znanosti, obrazovanja i mladih, dana 11. rujna 2026. godine. 18.12.2026. | Natječaji | Obustave i poništenja
 Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijemeJavni natječaj je objavljen u Centraliziranom sustavu za zapošljavanje dana 11. rujna 2026. godine, šifra natječaja: 1222/N/26/2262, Obavijest o objavljenom Javnom natječaju na neodređeno vrijeme objavljena je u Narodnim novinama, broj 103/26, od 16. rujna 2026. godine te na web stranici Ministarstva znanosti, obrazovanja i mladih, dana 11. rujna 2026. godine. 18.12.2026. | Natječaji | Obustave i poništenja
-Obavijest o odobrenoj financijskoj potpori izdavanju znanstvenih knjiga i visokoškolskih udžbenika u tiskanome i elektroničkome obliku u 2026. godini 18.12.2026. | Javni pozivi | Znanost i tehnologija
-Rezultati Javnog poziva za dodjelu državnih stipendija u STEM područjima znanosti za akademsku godinu 2026./2027.Rok: 24. prosinca 2026. do 10 sati 17.12.2026. | Javni pozivi | Stipendije
-Javni poziv za iskaz interesa sektorskih stručnjaka za sudjelovanje u radu povjerenstava za vrednovanje zahtjeva za upis standarda kvalifikacija i skupova ishoda učenja u Registar Hrvatskoga kvalifikacijskog okviraRok: 31. siječnja 2027. 15.12.2026. | Javni pozivi | Odgoj i obrazovanje
 « Prethodna
 1
 2
@@ -109,6 +109,9 @@ Istaknute teme | https://mzom.gov.hr/istaknute-teme/11
 Kontakti | https://mzom.gov.hr/kontakti/177
 Ustanove | https://mzom.gov.hr/ustanove/103
 HITNI KONTAKTI | https://mzom.gov.hr/hitni-kontakti/3611
+Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijeme | https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-obustavi-postupka-javnog-natjecaja-za-prijam-u-drzavnu-sluzbu-na-neodredjeno-vrijeme-8285/8285
+Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijeme | https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-obustavi-postupka-javnog-natjecaja-za-prijam-u-drzavnu-sluzbu-na-neodredjeno-vrijeme-8284/8284
+Javna objava rješenja o prijamu u državnu službu | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javna-objava-rjesenja-o-prijamu-u-drzavnu-sluzbu/483
 Natječaj za stipendije Slovačke Republike u akademskoj godini 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-slovacke-republike-u-akademskoj-godini-2027-2028/8279
 Javni poziv za prijavu kandidata za predsjednika i članove Upravnog vijeća Agencije za odgoj i obrazovanje | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-prijavu-kandidata-za-predsjednika-i-clanove-upravnog-vijeca-agencije-za-odgoj-i-obrazovanje-8274/8274
 Natječaj za prijavu zajedničkih projekata u sklopu znanstveno-tehničke suradnje između Hrvatske i Austrije za 2027. - 2029. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-prijavu-zajednickih-projekata-u-sklopu-znanstveno-tehnicke-suradnje-izmedju-hrvatske-i-austrije-za-2027-2029/8271
@@ -116,9 +119,6 @@ Javni poziv za iskaz interesa za članstvo u Tematskim inovacijskim vijećima (T
 Javni poziv za predlaganje članova stručnih povjerenstava za prosudbu udžbenika za osnovnu i srednju školu za šk. god. 2027./2028. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/javni-poziv-za-predlaganje-clanova-strucnih-povjerenstava-za-prosudbu-udzbenika-za-osnovnu-i-srednju-skolu-za-sk-god-2027-2028/8265
 Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijeme | https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-obustavi-postupka-javnog-natjecaja-za-prijam-u-drzavnu-sluzbu-na-neodredjeno-vrijeme-8267/8267
 Odluka o obustavi postupka Javnog natječaja za prijam u državnu službu na neodređeno vrijeme | https://mzom.gov.hr/istaknute-teme/natjecaji-196/odluka-o-obustavi-postupka-javnog-natjecaja-za-prijam-u-drzavnu-sluzbu-na-neodredjeno-vrijeme-8266/8266
-Obavijest o odobrenoj financijskoj potpori izdavanju znanstvenih knjiga i visokoškolskih udžbenika u tiskanome i elektroničkome obliku u 2026. godini | https://mzom.gov.hr/istaknute-teme/natjecaji-196/obavijest-o-odobrenoj-financijskoj-potpori-izdavanju-znanstvenih-knjiga-i-visokoskolskih-udzbenika-u-tiskanome-i-elektronickome-obliku-u-2026-godini/8262
-Rezultati Javnog poziva za dodjelu državnih stipendija u STEM područjima znanosti za akademsku godinu 2026./2027. | https://mzom.gov.hr/istaknute-teme/natjecaji-196/rezultati-javnog-poziva-za-dodjelu-drzavnih-stipendija-u-stem-podrucjima-znanosti-za-akademsku-godinu-2026-2027/8257
-Javni poziv za iskaz interesa sektorskih stručnjaka za sudjelovanje u radu povjerenstava za vrednovanje zahtjeva za upis standarda kvalifikacija i skupova ishoda učenja u Registar Hrvatskoga kvalifikacijskog okvira | https://mzom.gov.hr/istaknute-teme/natjecaji-196/8249
 1 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=1
 2 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=2
 3 | https://mzom.gov.hr/natjecaji-196/196?trazi=1&tip=&tip2=&tema=&datumod=&datumdo=&pojam=&page=3

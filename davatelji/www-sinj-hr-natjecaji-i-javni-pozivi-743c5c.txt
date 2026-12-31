@@ -1,5 +1,5 @@
 URL: https://www.sinj.hr/natjecaji-i-javni-pozivi/
-Snimljeno: 2026-12-30T09:17:07+00:00
+Snimljeno: 2026-12-31T04:17:15+00:00
 Naslov: Natječaji i javni pozivi - Grad Sinj
 
 Natječaji i javni pozivi - Grad Sinj
@@ -67,14 +67,14 @@ E-pošta: info@sinj.hr
 Službeni glasnik Grada Sinja
 Zadnje novosti
 0
-Gradonačelnik Bulj Omišu i općinama: Pogriješili ste adresu – Mojanka nije odlagalište Bobanova i Šutina nerada
-29. prosinca 2026.
+Grad Sinj stipendira 307 studenata – sutra potpisivanje ugovora o stipendiranju
+30. prosinca 2026.
 0
-15. SJEDNICA GRADSKOG VIJEĆA GRADA SINJA
-29. prosinca 2026.
+Sutra potpisivanje ugovora o stipendiranju srednjoškolaca
+30. prosinca 2026.
 0
-Obavijest građanima o privremenom zatvaranju parkirališta kod IEC-a Sinjska Alka
-28. prosinca 2026.
+Poziv na usmeni intervju
+30. prosinca 2026.
 © 2020-2026 sinj.hr. Sva prava pridržana.
 Hrvatski
 Hrvatski
@@ -218,7 +218,7 @@ Prijavite se za najboljeg hrvatskog mladog poljoprivrednika ili poljoprivrednicu
 GDPR - Opća uredba o zaštiti osobnih podataka | http://www.sinj.hr/gdpr-zastita-osobnih-podataka/
 Pristupačnost mrežnih stranica | http://www.sinj.hr/pristupacnost-mreznih-stranica/
 Grada Sinja | http://www.sinj.hr/sluzbeni-glasnik-grada-sinja/
-0Gradonačelnik Bulj Omišu i općinama: Pogriješili ste adresu – Mojanka nije odlagalište Bobanova i Šutina nerada29. prosinca 2026. | https://www.sinj.hr/gradonacelnik-bulj-omisu-i-opcinama-pogrijesili-ste-adresu-mojanka-nije-odlagaliste-bobanova-i-sutina-nerada/
-015. SJEDNICA GRADSKOG VIJEĆA GRADA SINJA29. prosinca 2026. | https://www.sinj.hr/izvanredna-sjednica-gradskog-vijeca-grada-sinja-4/
-0Obavijest građanima o privremenom zatvaranju parkirališta kod IEC-a Sinjska Alka28. prosinca 2026. | https://www.sinj.hr/obavijest-gradanima-o-privremenom-zatvaranju-parkiralista-kod-iec-a-sinjska-alka/
+0Grad Sinj stipendira 307 studenata – sutra potpisivanje ugovora o stipendiranju30. prosinca 2026. | https://www.sinj.hr/grad-sinj-stipendira-307-studenata-sutra-potpisivanje-ugovora-o-stipendiranju/
+0Sutra potpisivanje ugovora o stipendiranju srednjoškolaca30. prosinca 2026. | https://www.sinj.hr/sutra-potpisivanje-ugovora-o-stipendiranju-srednjoskolaca/
+0Poziv na usmeni intervju30. prosinca 2026. | https://www.sinj.hr/poziv-na-usmeni-intervju-10/
 OneTap | https://wponetap.com/?utm_source=frontend-link&utm_medium=link&utm_campaign=ref-link-toolbar

@@ -1,5 +1,5 @@
 URL: https://udruge.gov.hr/natjecaji-5503/5503
-Snimljeno: 2026-12-30T09:15:36+00:00
+Snimljeno: 2026-12-31T04:15:52+00:00
 Naslov: Ured za udruge - Natječaji
 
 Ured za udruge - Natječaji
@@ -94,7 +94,8 @@ Otvoreni
 Zatvoreni
 Od:
 Do:
-Pronađeno 3365 rezultata.
+Pronađeno 3367 rezultata.
+JAVNI POZIV za financiranje projekata iz područja socijalne skrbi, zdravstva i veterinarstva od interesa za opće dobro koje provode udruge i ostale neprofitne organizacije na području grada Pula – Pola u 2027. godiniGrad Pula30.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Javni natječaj za financiranje programa udruga iz Proračuna Općine Cestica u 2027. godiniOpćina Cestica23.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Javni natječaj za sufinanciranje javnih potreba na području Općine Baška u 2027. godiniOpćina Baška23.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Natječaj za sufinanciranje Programa javnih potreba u sportu Grada Poreča-Parenzo za 2027. godinuSportska zajednica Grada Poreča18.12.2026. | Ostali davatelji | OTVOREN
@@ -103,8 +104,7 @@ JAVNI NATJEČAJ ZA FINANCIRANJE MANIFESTACIJA/PROJEKATA/PROGRAMA OD INTERESA ZA 
 JAVNI NATJEČAJ ZA FINANCIRANJE MANIFESTACIJA/PROJEKATA/PROGRAMA IZ PODRUČJA KULTURE OD INTERESA ZA OPĆE DOBRO IZ PRORAČUNA GRADA MAKARSKE U 2027. GODINIGrad Makarska17.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Javni poziv korisnicima proračuna Grada Čakovca za dostavu prijava za financijske potpore projektima i programima namijenjenim zadovoljavanju javnih potreba u društvenim djelatnostima Grada Čakovca za 2027. godinu u mjesnoj samoupravi (mjesni odbori i gradski kotarevi)Grad Čakovec11.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
 Javni natječaj za dodjelu prostora na području Grada Omiša na korištenje udrugamaGrad Omiš02.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
-Javni natječaj za predlaganje manifestacija u Gradu Crikvenici Grad Crikvenica01.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | OTVOREN
-Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini“Ministarstvo demografije i useljeništva30.11.2026. | Tijela državne uprave | OTVOREN
+Javni natječaj za predlaganje manifestacija u Gradu Crikvenici Grad Crikvenica01.12.2026. | Jedinice lokalne i područne (regionalne) samouprave | ZATVOREN
 « Prethodna
 1
 2
@@ -185,6 +185,7 @@ Otvoreni podaci o financiranju udruga | https://udruge.gov.hr/istaknute-teme/fin
 Godišnja Izvješća o financiranju projekata i programa organizacija civilnog društva | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/godisnja-izvjesca-o-financiranju-projekata-i-programa-organizacija-civilnog-drustva/4285
 Sufinanciranje | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/sufinanciranje/321
 Priručnik za primjenu Uredbe o financiranju uz obrasce | https://udruge.gov.hr/istaknute-teme/financiranje-programa-i-projekata-udruga-iz-javnih-izvora/prirucnik-za-primjenu-uredbe-o-financiranju-uz-obrasce/2960
+JAVNI POZIV za financiranje projekata iz područja socijalne skrbi, zdravstva i veterinarstva od interesa za opće dobro koje provode udruge i ostale neprofitne organizacije na području grada Pula – Pola u 2027. godini | https://udruge.gov.hr/natjecaji-5503/5503?nid=3513
 Javni natječaj za financiranje programa udruga iz Proračuna Općine Cestica u 2027. godini | https://udruge.gov.hr/natjecaji-5503/5503?nid=3511
 Javni natječaj za sufinanciranje javnih potreba na području Općine Baška u 2027. godini | https://udruge.gov.hr/natjecaji-5503/5503?nid=3510
 Natječaj za sufinanciranje Programa javnih potreba u sportu Grada Poreča-Parenzo za 2027. godinu | https://udruge.gov.hr/natjecaji-5503/5503?nid=3507
@@ -194,7 +195,6 @@ JAVNI NATJEČAJ ZA FINANCIRANJE MANIFESTACIJA/PROJEKATA/PROGRAMA IZ PODRUČJA KU
 Javni poziv korisnicima proračuna Grada Čakovca za dostavu prijava za financijske potpore projektima i programima namijenjenim zadovoljavanju javnih potreba u društvenim djelatnostima Grada Čakovca za 2027. godinu u mjesnoj samoupravi (mjesni odbori i gradski kotarevi) | https://udruge.gov.hr/natjecaji-5503/5503?nid=3506
 Javni natječaj za dodjelu prostora na području Grada Omiša na korištenje udrugama | https://udruge.gov.hr/natjecaji-5503/5503?nid=3504
 Javni natječaj za predlaganje manifestacija u Gradu Crikvenici | https://udruge.gov.hr/natjecaji-5503/5503?nid=3282
-Poziv za dodjelu bespovratnih sredstava „Projekti organizacija civilnog društva usmjerenih podršci roditeljstvu u 2027. godini“ | https://udruge.gov.hr/natjecaji-5503/5503?nid=3503
 1 | https://udruge.gov.hr/natjecaji-5503/5503?trazi=1&davatelj=&podrucje=&status=&datumod=&datumdo=&pojam=&page=1
 2 | https://udruge.gov.hr/natjecaji-5503/5503?trazi=1&davatelj=&podrucje=&status=&datumod=&datumdo=&pojam=&page=2
 3 | https://udruge.gov.hr/natjecaji-5503/5503?trazi=1&davatelj=&podrucje=&status=&datumod=&datumdo=&pojam=&page=3
