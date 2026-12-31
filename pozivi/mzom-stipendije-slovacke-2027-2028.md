@@ -20,4 +20,4 @@
 - Službena objava: https://mzom.gov.hr/istaknute-teme/natjecaji-196/natjecaj-za-stipendije-slovacke-republike-u-akademskoj-godini-2027-2028/8279
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/mzom-stipendije-slovacke-2027-2028.html
 
-Podaci provjereni 30. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 31. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
