@@ -1,5 +1,5 @@
 URL: https://esf.hr/esfplus/naslovnica/
-Snimljeno: 2026-12-31T09:16:28+00:00
+Snimljeno: 2027-01-01T04:14:09+00:00
 Naslov: NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
 
 NAJAVA: Poziv za dostavu projektnih prijedloga „Umjetnost i kultura za mlade“ - Europski socijalni fond
@@ -56,7 +56,7 @@ Natječaji
 Projekti
 Socijalno uključivanje
 Posebna se važnost pridaje projektima koje doprinose višoj razini zapošljivosti, te stvaranju boljih uvjeta za zapošljavane skupina u nepovoljnom položaju, kao i većoj dostupnosti socijalnih usluga.
-29 otvorenih natječaja
+28 otvorenih natječaja
 Projekti
 Obrazovanje i cjeloživotno učenje
 Ciljevi prioriteta iz područja obrazovanja usmjereni su na  unapređenje kvalitete cjelokupnoga sustava odgoja i obrazovanja i znanosti, kao i poboljšanje njegove učinkovitosti te usklađenosti s potrebama na tržištu rada.
@@ -232,7 +232,7 @@ Inkluzivno tržište rada i poticanje zapošljavanja | https://esf.hr/esfplus/za
 Natječaji | https://esf.hr/esfplus/natjecaji/zaposljavanje/
 Projekti | https://esf.hr/esfplus/projekti/
 Socijalno uključivanje | https://esf.hr/esfplus/socijalno-ukljucivanje/
-29 otvorenih natječaja | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
+28 otvorenih natječaja | https://esf.hr/esfplus/natjecaji/socijalno-ukljucivanje/
 Obrazovanje i cjeloživotno učenje | https://esf.hr/esfplus/obrazovanje/
 Natječaji | https://esf.hr/esfplus/natjecaji/obrazovanje/
 Online informativna radionica za Poziv na dostavu projektnih prijedloga „Inovativne socijalne usluge – odmor od skrbi (pilot projekt) – faza II“ | https://esf.hr/esfplus/online-informativna-radionica-za-poziv-na-dostavu-projektnih-prijedloga-inovativne-socijalne-usluge-odmor-od-skrbi-pilot-projekt-faza-ii/

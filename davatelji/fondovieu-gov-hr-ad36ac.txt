@@ -1,5 +1,5 @@
 URL: https://fondovieu.gov.hr/
-Snimljeno: 2026-12-31T09:16:43+00:00
+Snimljeno: 2027-01-01T04:14:21+00:00
 Naslov: Portal - NPOO (Nacionalni plan oporavka i otpornosti) - fondovieu.gov.hr
 
 Portal - NPOO (Nacionalni plan oporavka i otpornosti) - fondovieu.gov.hr
@@ -27,9 +27,7 @@ Upute
 Najčešća pitanja
 Informiranje i vidljivost
 Tehnička podrška
-Sustav elektroničke prijave projekata
-eNPOO je informacijski sustav namijenjen za zabilježbu, pohranu i obradu podataka nužnih za financijsko praćenje i praćenje provedbe projekata financiranih iz Nacionalnog plana oporavka i otpornosti za razdoblje 2021.-2026.
-Pregledaj pozive
+Sustav NPOO fondovieu bit će privremeno nedostupan do 4. siječnja 2027. godine zbog redovnog održavanja.
 Najnoviji pozivi
 Važna napomena:
 Prijaviteljima se skreće pozornost na stavak (8) članka 10.
@@ -77,21 +75,20 @@ Prijelaz na euro
 Tehnička podrška
 Obavijesti
 Lista sto najvećih korisnika
-© 2026 fondovieu. Sva prava pridržana.
+© 2027 fondovieu. Sva prava pridržana.
 
 == POVEZNICE ==
-Pozivi | https://fondovieu.gov.hr/pozivi
-Nabave | https://fondovieu.gov.hr/nabave
-EU fondovi | https://fondovieu.gov.hr/eu-fondovi
-Upute | https://fondovieu.gov.hr/upute
-Najčešća pitanja | https://fondovieu.gov.hr/najcesca-pitanja
-Informiranje i vidljivost | https://fondovieu.gov.hr/informiranje-i-vidljivost
-Prijava u sustav | https://fondovieu.gov.hr/prijava-odabir?redirectUrl=%2F
+Pozivi | https://fondovieu.gov.hr/
+Nabave | https://fondovieu.gov.hr/
+EU fondovi | https://fondovieu.gov.hr/
+Upute | https://fondovieu.gov.hr/
+Najčešća pitanja | https://fondovieu.gov.hr/
+Informiranje i vidljivost | https://fondovieu.gov.hr/
+Prijava u sustav | https://fondovieu.gov.hr/
 Tehnička podrška | https://fondovieu.gov.hr/prijava-odabir?redirectUrl=%2F%3FpostaviTehnickoPitanje%3Dtrue
-Pregledaj pozive | https://fondovieu.gov.hr/pozivi
 Općih uvjeta korištenja | https://fondovieu.gov.hr/opci-uvjeti-koristenja
-Dokumenti | https://fondovieu.gov.hr/korisni-dokumenti
-O EU fondovima | https://fondovieu.gov.hr/eu-fondovi
+Dokumenti | https://fondovieu.gov.hr/
+O EU fondovima | https://fondovieu.gov.hr/
 Nacionalni planovi oporavka i otpornosti država članica EU | https://ec.europa.eu/info/business-economy-euro/recovery-coronavirus/recovery-and-resilience-facility_en
 Europski zeleni plan | https://ec.europa.eu/info/strategy/priorities-2019-2024/european-green-deal_hr
 Europa spremna za digitalno doba | https://ec.europa.eu/info/strategy/priorities-2019-2024/europe-fit-digital-age_hr

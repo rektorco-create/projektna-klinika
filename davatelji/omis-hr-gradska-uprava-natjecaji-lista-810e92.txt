@@ -1,5 +1,5 @@
 URL: https://omis.hr/gradska-uprava/natjecaji-lista/
-Snimljeno: 2026-12-31T09:19:36+00:00
+Snimljeno: 2027-01-01T04:17:23+00:00
 Naslov: Natječaji – Grad Omiš
 
 Natječaji – Grad Omiš
@@ -239,7 +239,7 @@ Pravo na pristup informacijama
 Pravo na pristup informacijama
 Odgovori na najčešće postavljena pitanja
 Mapa stranice
-© 2026 All rights reserved
+© 2027 All rights reserved
 
 == POVEZNICE ==
 A+ Povećati font | https://omis.hr/wp-content/themes/omis_tmpl/stylechanger.php?font=bigger

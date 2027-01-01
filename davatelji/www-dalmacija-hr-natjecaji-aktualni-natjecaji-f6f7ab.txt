@@ -1,5 +1,5 @@
 URL: https://www.dalmacija.hr/natjecaji/otvoreni-natjecaji
-Snimljeno: 2026-12-31T09:18:25+00:00
+Snimljeno: 2027-01-01T04:16:17+00:00
 Naslov: Splitsko-dalmatinska županija > Natječaji > Otvoreni natječaji
 
 Splitsko-dalmatinska županija > Natječaji > Otvoreni natječaji
@@ -196,6 +196,16 @@ Arhiva natječaja
 Natječaji za zaposlenje
 Obavijesti i rezultati
 Traži
+prosinac
+31.
+2026.
+OTVOREN
+Prijave traju od
+31.12.2026.
+do
+28.2.2027.
+Javni poziv za podnošenje ponuda za prodaju dionica društva REGIONALNA VELETRŽNICA SPLIT d.d.
+NATJEČAJI, Kabinet župana
 travanj
 21.
 2026.
@@ -249,7 +259,7 @@ Kontakt
 Izdvojeni linkovi
 Uvjeti korištenja
 Izjava o privatnosti
-Sva prava pridržana Splitsko-dalmatinska županija 2026
+Sva prava pridržana Splitsko-dalmatinska županija 2027
 Implementacija i dizajn: Sistemi.hr
 
 == POVEZNICE ==
