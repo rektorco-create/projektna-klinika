@@ -20,4 +20,4 @@
 - Službena objava: https://hrvatiizvanrh.gov.hr/natjecaji-574/objavljen-javni-poziv-za-ostvarivanje-prava-na-koristenje-informativnih-servisa-hine-za-medijske-organizacije-hrvata-izvan-republike-hrvatske-za-2027-godinu/6595
 - Stranica na Projektnoj klinici: https://projektnaklinika.enter.fit/pozivi/sduhirh-hina-servisi-mediji-2027.html
 
-Podaci provjereni 31. 12. 2026. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
+Podaci provjereni 1. 1. 2027. Mjerodavan je izvorni tekst poziva. Pomoć s prijavom: rektor.co@gmail.com (Projektna klinika, https://projektnaklinika.enter.fit/#kontakt).
