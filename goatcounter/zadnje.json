@@ -1,171 +1,94 @@
 {
- "dan": "2026-12-31",
- "snimljeno": "2027-01-01T09:38:39+00:00",
+ "dan": "2027-01-01",
+ "snimljeno": "2027-01-02T04:13:45+00:00",
  "razdoblje": {
-  "start": "2026-12-30T23:00:00Z",
-  "end": "2026-12-31T23:00:00Z"
+  "start": "2026-12-31T23:00:00Z",
+  "end": "2027-01-01T23:00:00Z"
  },
  "ukupno": {
-  "total": 4,
-  "izvor": "stats/hits (stats/total: HTTP 404)"
+  "total": 1,
+  "total_events": 0,
+  "total_utc": 1,
+  "stats": [
+   {
+    "day": "2027-01-01",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "daily": 1,
+    "weekly": 1,
+    "monthly": 1
+   },
+   {
+    "day": "2027-01-02",
+    "hourly": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "daily": 0
+   }
+  ]
  },
  "stranice": {
   "hits": [
    {
     "count": 1,
-    "path_id": 140872304,
-    "path": "/pozivi/mzom-hrvatsko-madarski-projekti-2027-2029.html",
+    "path_id": 117256599,
+    "path": "/",
     "event": false,
-    "title": "MZOM – hrvatsko-mađarski znanstveni projekti 2027.–2029. – rok 15. 1. 2027. | Projektna klinika",
+    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
     "max": 1,
     "stats": [
-     {
-      "day": "2026-12-31",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
      {
       "day": "2027-01-01",
       "hourly": [
        0,
        0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 140872131,
-    "path": "/pozivi/sduhirh-stipendije-studentima-2026-2027.html",
-    "event": false,
-    "title": "SDUHIRH – stipendije studentima, pripadnicima hrvatskog naroda izvan RH 2026./2027. – rok 20. 1. 2027. | Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-31",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2027-01-01",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 140818035,
-    "path": "/pozivi/mzom-pk-1-1-20-potporna-infrastruktura-studenti-istrazivaci.html",
-    "event": false,
-    "title": "Stranica nije pronađena – Projektna klinika",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-31",
-      "hourly": [
        0,
        0,
        0,
@@ -187,8 +110,6 @@
        1,
        0,
        0,
-       0,
-       0,
        0
       ],
       "daily": 1,
@@ -196,79 +117,7 @@
       "monthly": 1
      },
      {
-      "day": "2027-01-01",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0
-      ],
-      "daily": 0
-     }
-    ]
-   },
-   {
-    "count": 1,
-    "path_id": 117256599,
-    "path": "/",
-    "event": false,
-    "title": "Projektna klinika – otvoreni natječaji i EU fondovi za škole, sport i Hrvate izvan RH",
-    "max": 1,
-    "stats": [
-     {
-      "day": "2026-12-31",
-      "hourly": [
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       0,
-       1
-      ],
-      "daily": 1,
-      "weekly": 1,
-      "monthly": 1
-     },
-     {
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "hourly": [
        0,
        0,
@@ -300,7 +149,7 @@
     ]
    }
   ],
-  "total": 4,
+  "total": 1,
   "more": false
  },
  "izvori": {
@@ -309,12 +158,6 @@
     "name": "",
     "count": 1,
     "ref_scheme": "o"
-   },
-   {
-    "id": "Google",
-    "name": "Google",
-    "count": 1,
-    "ref_scheme": "g"
    }
   ],
   "more": false
@@ -324,11 +167,6 @@
    {
     "id": "BA",
     "name": "Bosnia and Herzegovina",
-    "count": 3
-   },
-   {
-    "id": "HR",
-    "name": "Croatia",
     "count": 1
    }
   ],
